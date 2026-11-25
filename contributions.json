@@ -4,7 +4,7 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-11-24T17:28:16-08:00",
+  "generated_at": "2026-11-24T18:22:24-08:00",
   "summary": {
     "total": 38,
     "by_contribution_type": {
@@ -257,7 +257,7 @@
         "search"
       ],
       "related": [],
-      "notes": "Proposal he filed; pratham-bhatnagar answered his questions (issuecomment-7135128423) and on 2026-11-24 he replied with a revised shape (issuecomment-7138691442, match goes on the product). The thread has comments, so the Page's \"no comments yet\" is stale."
+      "notes": "Proposal he filed; pratham-bhatnagar answered his questions (issuecomment-7135128423) and on 2026-11-24 he replied with a revised shape (issuecomment-7138691442, match goes on the product). On 2026-11-25 pratham-bhatnagar replied (issuecomment-7149761978): the revised shape works for them (Business-side generator); they proposed tagged matched entries (path/option/term), that reason SHOULD NOT restate price/availability, and placement in core catalog search rather than the #1097 extension. Agreement from a participant, not an adoption by a maintainer or thread author, so status stays open. The thread has comments, so the Page's \"no comments yet\" is stale."
     },
     {
       "id": "ucp-conformance-pr-130",
