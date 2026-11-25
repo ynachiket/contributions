@@ -4,30 +4,30 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-11-24T13:43:44-08:00",
+  "generated_at": "2026-11-24T17:28:16-08:00",
   "summary": {
-    "total": 37,
+    "total": 38,
     "by_contribution_type": {
       "review_approve": 3,
+      "authored_pr": 7,
+      "review_comment": 4,
       "comment": 19,
-      "issue_opened": 5,
-      "authored_pr": 6,
-      "review_comment": 4
+      "issue_opened": 5
     },
     "by_status": {
       "adopted": 9,
+      "draft": 2,
       "open": 18,
       "merged": 3,
-      "draft": 1,
       "closed": 4,
       "pending": 2
     },
     "by_thread_type": {
-      "pr": 21,
+      "pr": 22,
       "issue": 16
     },
     "by_repo": {
-      "Universal-Commerce-Protocol/ucp": 21,
+      "Universal-Commerce-Protocol/ucp": 22,
       "Universal-Commerce-Protocol/conformance": 2,
       "personal-agent-protocol/personal-agent-protocol": 12,
       "igrigorik/ucp-contributors": 1,
@@ -47,10 +47,11 @@
       "role": "reviewer",
       "contribution_type": "review_approve",
       "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#pullrequestreview-6032161606"
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#pullrequestreview-6032161606",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#issuecomment-7149464223"
       ],
       "date_first": "2026-11-24",
-      "date_last": "2026-11-24",
+      "date_last": "2026-11-25",
       "status": "adopted",
       "thread_state": "open",
       "outcome": "Author carried his physical-goods guidance on the condition field into docs and schema description; missing condition stays \"not stated\".",
@@ -61,7 +62,11 @@
       "credited_by": [
         "jamesandersen"
       ],
-      "collaborators_credited": [],
+      "collaborators_credited": [
+        "jamesandersen",
+        "pratham-bhatnagar",
+        "alex-jansen"
+      ],
       "maintainer_engagement": [
         "damaz91",
         "jamesandersen"
@@ -71,7 +76,115 @@
         "condition"
       ],
       "related": [],
-      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24."
+      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific)."
+    },
+    {
+      "id": "ucp-conformance-pr-136",
+      "repo": "Universal-Commerce-Protocol/conformance",
+      "number": 136,
+      "thread_type": "pr",
+      "thread_title": "test(payments): add AP2 order receipt conformance vectors",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/conformance/pull/136",
+      "thread_author": "ynachiket",
+      "role": "author",
+      "contribution_type": "authored_pr",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7014386628",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7045222575",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7046365276",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7053696435",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7066204410",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7082126452",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7090385139",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7145284836",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7149464570"
+      ],
+      "date_first": "2026-11-18",
+      "date_last": "2026-11-25",
+      "status": "draft",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [
+        "parag2507"
+      ],
+      "collaborators_credited": [
+        "parag2507",
+        "hheskihoran",
+        "Flyingmiata-droid"
+      ],
+      "maintainer_engagement": [
+        "damaz91"
+      ],
+      "topics": [
+        "conformance",
+        "payments",
+        "receipts",
+        "ap2"
+      ],
+      "related": [
+        "ucp-pr-1109",
+        "ucp-issue-1063"
+      ],
+      "notes": "Draft companion conformance PR for the receipt spec in ucp#1109. His 2026-11-23 comment states vectors follow ucp#1109 at c21cdc3, 223 tests pass, 2 skipped (live). hheskihoran independently ran the fixtures through a separate reader. parag2507 credited the conformance#136 points in ucp#1109 comments. Not merged. On 2026-11-24 Flyingmiata-droid independently re-ran 19 hand-built Stripe chains on 714f50b: 19/19 clean (issuecomment-7145284836); he thanked them in issuecomment-7149464570 (2026-11-25T01:21Z UTC)."
+    },
+    {
+      "id": "ucp-pr-1109",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1109,
+      "thread_type": "pr",
+      "thread_title": "feat(ap2): add signed, mandate-bound order receipts",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109",
+      "thread_author": "parag2507",
+      "role": "reviewer",
+      "contribution_type": "review_comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#pullrequestreview-5959425532",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278172",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278198",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278249",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278266",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278282",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278294",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#issuecomment-7014387438",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#issuecomment-7021801668",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#issuecomment-7149465046"
+      ],
+      "date_first": "2026-11-18",
+      "date_last": "2026-11-25",
+      "status": "adopted",
+      "thread_state": "open",
+      "outcome": "Author adopted his review points in the receipt spec (totals recomputation, receipt_totals_mismatch, gap handling, new receipt_capture_exceeds_authorization outcome).",
+      "adopted_in": [
+        "14a11e67203ea52211da9ae4bbb81052197f1613",
+        "7ee97b039c77420a6ada98b8f357ed84d31f88ce",
+        "fc59727630571a1fbc589a9651212c1226995db4",
+        "89600e566a1a49fa3ac89abe84197fc163ffeb66",
+        "0110eac99f138ead1772aef0326db14e28a2b6eb",
+        "9a019d1288e72862c30278c9d8a969fef6cf2407",
+        "c21cdc30f43cac8b4d64214c62d5c23b25fe70ec"
+      ],
+      "credited_by": [
+        "parag2507"
+      ],
+      "collaborators_credited": [
+        "parag2507",
+        "hheskihoran",
+        "Flyingmiata-droid"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "payments",
+        "receipts",
+        "ap2",
+        "conformance"
+      ],
+      "related": [
+        "ucp-issue-1063",
+        "ucp-conformance-pr-136"
+      ],
+      "notes": "PR still open. Commits cited in parag2507 comments of 2026-11-19, 11-21 and 11-22. His 2026-11-25T01:21Z UTC note (issuecomment-7149465046) reports Flyingmiata-droid's independent 19/19 run against conformance#136."
     },
     {
       "id": "ucp-pr-1069",
@@ -91,7 +204,7 @@
       "date_last": "2026-11-24",
       "status": "open",
       "thread_state": "open",
-      "outcome": null,
+      "outcome": "Maintainer-author asked him to open his brand.url suggestion as a separate PR to keep this one light; he opened it as ucp#1154.",
       "adopted_in": [],
       "credited_by": [
         "jamesandersen"
@@ -108,8 +221,11 @@
         "brand",
         "barcodes"
       ],
-      "related": [],
-      "notes": "Added from sweep detail: on 2026-11-24 jamesandersen thanked him for the brand.url suggestion (\"a good example of why brand is an object\") and asked him to open the separate PR he offered; no commit adopting it."
+      "related": [
+        "ucp-pr-1154",
+        "ucp-pr-1020"
+      ],
+      "notes": "On 2026-11-24 he asked jamesandersen whether to keep this PR as is and send brand.url separately (issuecomment-7144866729). jamesandersen's review at 2026-11-24T21:25Z thanked him for the brand.url suggestion (\"a good example of why brand is an object\") and asked him to open the separate PR; no commit adopting it here. Follow-up: ucp#1154 (draft)."
     },
     {
       "id": "ucp-issue-1108",
@@ -141,7 +257,7 @@
         "search"
       ],
       "related": [],
-      "notes": "Proposal he filed; pratham-bhatnagar answered his questions and on 2026-11-24 he posted a revised shape (the Page says no comments yet, which is now stale)."
+      "notes": "Proposal he filed; pratham-bhatnagar answered his questions (issuecomment-7135128423) and on 2026-11-24 he replied with a revised shape (issuecomment-7138691442, match goes on the product). The thread has comments, so the Page's \"no comments yet\" is stale."
     },
     {
       "id": "ucp-conformance-pr-130",
@@ -188,52 +304,40 @@
       "notes": "damaz91 requested changes on 2026-11-20 then approved the same day; carolinerg1 approved 2026-11-23; merged by damaz91 2026-11-24. williammacarini closed his own duplicate #132 in favor of this PR and supplied real-server run numbers."
     },
     {
-      "id": "ucp-conformance-pr-136",
-      "repo": "Universal-Commerce-Protocol/conformance",
-      "number": 136,
+      "id": "ucp-pr-1154",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1154,
       "thread_type": "pr",
-      "thread_title": "test(payments): add AP2 order receipt conformance vectors",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/conformance/pull/136",
+      "thread_title": "feat(catalog): add optional brand url",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1154",
       "thread_author": "ynachiket",
       "role": "author",
       "contribution_type": "authored_pr",
       "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7014386628",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7045222575",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7046365276",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7053696435",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7066204410",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7082126452",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7090385139"
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1154"
       ],
-      "date_first": "2026-11-18",
-      "date_last": "2026-11-23",
+      "date_first": "2026-11-24",
+      "date_last": "2026-11-24",
       "status": "draft",
       "thread_state": "open",
-      "outcome": null,
+      "outcome": "Draft PR stacked on ucp#1069 adding an optional brand.url, opened at jamesandersen's request.",
       "adopted_in": [],
-      "credited_by": [
-        "parag2507"
-      ],
+      "credited_by": [],
       "collaborators_credited": [
-        "parag2507",
-        "hheskihoran"
+        "jamesandersen",
+        "uzay-eth"
       ],
-      "maintainer_engagement": [
-        "damaz91"
-      ],
+      "maintainer_engagement": [],
       "topics": [
-        "conformance",
-        "payments",
-        "receipts",
-        "ap2"
+        "catalog",
+        "brand",
+        "attestations"
       ],
       "related": [
-        "ucp-pr-1109",
-        "ucp-issue-1063"
+        "ucp-pr-1069",
+        "ucp-pr-1020"
       ],
-      "notes": "Draft companion conformance PR for the receipt spec in ucp#1109. His 2026-11-23 comment states vectors follow ucp#1109 at c21cdc3, 223 tests pass, 2 skipped (live). hheskihoran independently ran the fixtures through a separate reader. parag2507 credited the conformance#136 points in ucp#1109 comments. Not merged."
+      "notes": "Draft, stacked on #1069 (base is its branch; retarget to main after #1069 lands). Single new commit 56f698b on top of #1069's commits. Opened 2026-11-24T22:52Z after jamesandersen asked for a separate PR. Not merged."
     },
     {
       "id": "poppy-issue-68",
@@ -400,61 +504,6 @@
       ],
       "related": [],
       "notes": "Added from sweep: comment backing the proposed split between payment handler kinds."
-    },
-    {
-      "id": "ucp-pr-1109",
-      "repo": "Universal-Commerce-Protocol/ucp",
-      "number": 1109,
-      "thread_type": "pr",
-      "thread_title": "feat(ap2): add signed, mandate-bound order receipts",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109",
-      "thread_author": "parag2507",
-      "role": "reviewer",
-      "contribution_type": "review_comment",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#pullrequestreview-5959425532",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278172",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278198",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278249",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278266",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278282",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278294",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#issuecomment-7014387438",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#issuecomment-7021801668"
-      ],
-      "date_first": "2026-11-18",
-      "date_last": "2026-11-19",
-      "status": "adopted",
-      "thread_state": "open",
-      "outcome": "Author adopted his review points in the receipt spec (totals recomputation, receipt_totals_mismatch, gap handling, new receipt_capture_exceeds_authorization outcome).",
-      "adopted_in": [
-        "14a11e67203ea52211da9ae4bbb81052197f1613",
-        "7ee97b039c77420a6ada98b8f357ed84d31f88ce",
-        "fc59727630571a1fbc589a9651212c1226995db4",
-        "89600e566a1a49fa3ac89abe84197fc163ffeb66",
-        "0110eac99f138ead1772aef0326db14e28a2b6eb",
-        "9a019d1288e72862c30278c9d8a969fef6cf2407",
-        "c21cdc30f43cac8b4d64214c62d5c23b25fe70ec"
-      ],
-      "credited_by": [
-        "parag2507"
-      ],
-      "collaborators_credited": [
-        "parag2507",
-        "hheskihoran"
-      ],
-      "maintainer_engagement": [],
-      "topics": [
-        "payments",
-        "receipts",
-        "ap2",
-        "conformance"
-      ],
-      "related": [
-        "ucp-issue-1063",
-        "ucp-conformance-pr-136"
-      ],
-      "notes": "PR still open. Commits cited in parag2507 comments of 2026-11-19, 11-21 and 11-22."
     },
     {
       "id": "ucp-pr-1104",
