@@ -1,0 +1,1382 @@
+{
+  "schema_version": "1.0",
+  "person": {
+    "github": "ynachiket",
+    "capacity": "independent"
+  },
+  "generated_at": "2026-11-24T13:43:44-08:00",
+  "summary": {
+    "total": 37,
+    "by_contribution_type": {
+      "review_approve": 3,
+      "comment": 19,
+      "issue_opened": 5,
+      "authored_pr": 6,
+      "review_comment": 4
+    },
+    "by_status": {
+      "adopted": 9,
+      "open": 18,
+      "merged": 3,
+      "draft": 1,
+      "closed": 4,
+      "pending": 2
+    },
+    "by_thread_type": {
+      "pr": 21,
+      "issue": 16
+    },
+    "by_repo": {
+      "Universal-Commerce-Protocol/ucp": 21,
+      "Universal-Commerce-Protocol/conformance": 2,
+      "personal-agent-protocol/personal-agent-protocol": 12,
+      "igrigorik/ucp-contributors": 1,
+      "Universal-Commerce-Protocol/samples": 1
+    },
+    "merged_prs": 3
+  },
+  "contributions": [
+    {
+      "id": "ucp-pr-1070",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1070,
+      "thread_type": "pr",
+      "thread_title": "feat(catalog): add variant condition",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070",
+      "thread_author": "jamesandersen",
+      "role": "reviewer",
+      "contribution_type": "review_approve",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#pullrequestreview-6032161606"
+      ],
+      "date_first": "2026-11-24",
+      "date_last": "2026-11-24",
+      "status": "adopted",
+      "thread_state": "open",
+      "outcome": "Author carried his physical-goods guidance on the condition field into docs and schema description; missing condition stays \"not stated\".",
+      "adopted_in": [
+        "7dab7e6589def7d47f02f5517e5faf43bc9f6986",
+        "db5c18f4199de750b12c28b9a1bd4305e323bb4c"
+      ],
+      "credited_by": [
+        "jamesandersen"
+      ],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "damaz91",
+        "jamesandersen"
+      ],
+      "topics": [
+        "catalog",
+        "condition"
+      ],
+      "related": [],
+      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24."
+    },
+    {
+      "id": "ucp-pr-1069",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1069,
+      "thread_type": "pr",
+      "thread_title": "feat(catalog): add product brand and variant mpn, clarify barcodes",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1069",
+      "thread_author": "jamesandersen",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1069#issuecomment-6859840168",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1069#issuecomment-7144866729"
+      ],
+      "date_first": "2026-11-13",
+      "date_last": "2026-11-24",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [
+        "jamesandersen"
+      ],
+      "collaborators_credited": [
+        "jamesandersen"
+      ],
+      "maintainer_engagement": [
+        "damaz91",
+        "jamesandersen"
+      ],
+      "topics": [
+        "catalog",
+        "brand",
+        "barcodes"
+      ],
+      "related": [],
+      "notes": "Added from sweep detail: on 2026-11-24 jamesandersen thanked him for the brand.url suggestion (\"a good example of why brand is an object\") and asked him to open the separate PR he offered; no commit adopting it."
+    },
+    {
+      "id": "ucp-issue-1108",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1108,
+      "thread_type": "issue",
+      "thread_title": "[Proposal]: Optional match reason on catalog search results",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108",
+      "thread_author": "ynachiket",
+      "role": "proposer",
+      "contribution_type": "issue_opened",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108#issuecomment-7138691442"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-11-24",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "pratham-bhatnagar"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "catalog",
+        "search"
+      ],
+      "related": [],
+      "notes": "Proposal he filed; pratham-bhatnagar answered his questions and on 2026-11-24 he posted a revised shape (the Page says no comments yet, which is now stale)."
+    },
+    {
+      "id": "ucp-conformance-pr-130",
+      "repo": "Universal-Commerce-Protocol/conformance",
+      "number": 130,
+      "thread_type": "pr",
+      "thread_title": "fix: send Content-Digest and drop the removed request-signature header",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/conformance/pull/130",
+      "thread_author": "ynachiket",
+      "role": "author",
+      "contribution_type": "authored_pr",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/130",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/130#issuecomment-6950653931",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/130#issuecomment-7045223401",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/130#issuecomment-7118523139"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-11-24",
+      "status": "merged",
+      "thread_state": "merged",
+      "outcome": "Conformance suite now sends Content-Digest on signed request bodies and drops the removed request-signature header.",
+      "adopted_in": [
+        "31759ee27dbb1b66eaadebd5196894760046afb3"
+      ],
+      "credited_by": [
+        "carolinerg1",
+        "williammacarini"
+      ],
+      "collaborators_credited": [
+        "williammacarini",
+        "carolinerg1",
+        "damaz91"
+      ],
+      "maintainer_engagement": [
+        "carolinerg1",
+        "damaz91"
+      ],
+      "topics": [
+        "conformance",
+        "signatures"
+      ],
+      "related": [],
+      "notes": "damaz91 requested changes on 2026-11-20 then approved the same day; carolinerg1 approved 2026-11-23; merged by damaz91 2026-11-24. williammacarini closed his own duplicate #132 in favor of this PR and supplied real-server run numbers."
+    },
+    {
+      "id": "ucp-conformance-pr-136",
+      "repo": "Universal-Commerce-Protocol/conformance",
+      "number": 136,
+      "thread_type": "pr",
+      "thread_title": "test(payments): add AP2 order receipt conformance vectors",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/conformance/pull/136",
+      "thread_author": "ynachiket",
+      "role": "author",
+      "contribution_type": "authored_pr",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7014386628",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7045222575",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7046365276",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7053696435",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7066204410",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7082126452",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7090385139"
+      ],
+      "date_first": "2026-11-18",
+      "date_last": "2026-11-23",
+      "status": "draft",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [
+        "parag2507"
+      ],
+      "collaborators_credited": [
+        "parag2507",
+        "hheskihoran"
+      ],
+      "maintainer_engagement": [
+        "damaz91"
+      ],
+      "topics": [
+        "conformance",
+        "payments",
+        "receipts",
+        "ap2"
+      ],
+      "related": [
+        "ucp-pr-1109",
+        "ucp-issue-1063"
+      ],
+      "notes": "Draft companion conformance PR for the receipt spec in ucp#1109. His 2026-11-23 comment states vectors follow ucp#1109 at c21cdc3, 223 tests pass, 2 skipped (live). hheskihoran independently ran the fixtures through a separate reader. parag2507 credited the conformance#136 points in ucp#1109 comments. Not merged."
+    },
+    {
+      "id": "poppy-issue-68",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 68,
+      "thread_type": "issue",
+      "thread_title": "Checkout and payment handoff: connecting a PAP session to UCP / ACP checkout while the merchant stays Merchant of Record",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/68",
+      "thread_author": "agentbankmcp",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/68#issuecomment-6676349390",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/68#issuecomment-6885715119",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/68#issuecomment-7025264236",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/68#issuecomment-7048093707",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/68#issuecomment-7082126723"
+      ],
+      "date_first": "2026-11-06",
+      "date_last": "2026-11-22",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [],
+      "topics": [
+        "checkout",
+        "payments",
+        "merchant-of-record"
+      ],
+      "related": [
+        "poppy-issue-69"
+      ],
+      "notes": "Five comments, last a draft guide update after getscelto worked example. No maintainer reply."
+    },
+    {
+      "id": "poppy-issue-22",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 22,
+      "thread_type": "issue",
+      "thread_title": "Extensions proposal: Push notifications extension - let a Company tell the Personal Agent something happened",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22",
+      "thread_author": "RyanAmos",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-6955056479",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-6967416459",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7053696747"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-11-21",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "getscelto"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "notifications",
+        "extensions",
+        "retail"
+      ],
+      "related": [],
+      "notes": "Added from sweep: three comments; ArielSmoliar referenced his subscription suggestions in a question to the author."
+    },
+    {
+      "id": "poppy-issue-114",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 114,
+      "thread_type": "issue",
+      "thread_title": "1.1 proposal: let an agent register its own key with a Company, so identity doesn't need a public URL",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114",
+      "thread_author": "ynachiket",
+      "role": "proposer",
+      "contribution_type": "issue_opened",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7055226274"
+      ],
+      "date_first": "2026-11-18",
+      "date_last": "2026-11-21",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "JettNguyen"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "identity",
+        "keys",
+        "1.1"
+      ],
+      "related": [],
+      "notes": "Proposal he filed; JettNguyen replied; no maintainer reply."
+    },
+    {
+      "id": "ucp-pr-1111",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1111,
+      "thread_type": "pr",
+      "thread_title": "docs(schema-authoring): encourage anyOf const pattern for open enumerations",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1111",
+      "thread_author": "gsmith85",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1111#issuecomment-7046255484"
+      ],
+      "date_first": "2026-11-20",
+      "date_last": "2026-11-20",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "gsmith85"
+      ],
+      "maintainer_engagement": [
+        "gsmith85"
+      ],
+      "topics": [
+        "schema-authoring",
+        "extensions"
+      ],
+      "related": [],
+      "notes": "Added from sweep: comment supporting gsmith85 on open-enumeration pattern and the extension token collision case."
+    },
+    {
+      "id": "ucp-pr-1075",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1075,
+      "thread_type": "pr",
+      "thread_title": "feat(payments): add offsite payment handler",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1075",
+      "thread_author": "rosew",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1075#issuecomment-7046254899"
+      ],
+      "date_first": "2026-11-20",
+      "date_last": "2026-11-20",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [],
+      "topics": [
+        "payments",
+        "offsite-handler",
+        "merchant-of-record"
+      ],
+      "related": [],
+      "notes": "Added from sweep: comment backing the proposed split between payment handler kinds."
+    },
+    {
+      "id": "ucp-pr-1109",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1109,
+      "thread_type": "pr",
+      "thread_title": "feat(ap2): add signed, mandate-bound order receipts",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109",
+      "thread_author": "parag2507",
+      "role": "reviewer",
+      "contribution_type": "review_comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#pullrequestreview-5959425532",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278172",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278198",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278249",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278266",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278282",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#discussion_r4616278294",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#issuecomment-7014387438",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109#issuecomment-7021801668"
+      ],
+      "date_first": "2026-11-18",
+      "date_last": "2026-11-19",
+      "status": "adopted",
+      "thread_state": "open",
+      "outcome": "Author adopted his review points in the receipt spec (totals recomputation, receipt_totals_mismatch, gap handling, new receipt_capture_exceeds_authorization outcome).",
+      "adopted_in": [
+        "14a11e67203ea52211da9ae4bbb81052197f1613",
+        "7ee97b039c77420a6ada98b8f357ed84d31f88ce",
+        "fc59727630571a1fbc589a9651212c1226995db4",
+        "89600e566a1a49fa3ac89abe84197fc163ffeb66",
+        "0110eac99f138ead1772aef0326db14e28a2b6eb",
+        "9a019d1288e72862c30278c9d8a969fef6cf2407",
+        "c21cdc30f43cac8b4d64214c62d5c23b25fe70ec"
+      ],
+      "credited_by": [
+        "parag2507"
+      ],
+      "collaborators_credited": [
+        "parag2507",
+        "hheskihoran"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "payments",
+        "receipts",
+        "ap2",
+        "conformance"
+      ],
+      "related": [
+        "ucp-issue-1063",
+        "ucp-conformance-pr-136"
+      ],
+      "notes": "PR still open. Commits cited in parag2507 comments of 2026-11-19, 11-21 and 11-22."
+    },
+    {
+      "id": "ucp-pr-1104",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1104,
+      "thread_type": "pr",
+      "thread_title": "review(recommendations): policy-driven limits, messages on 200, point at the catalog contract",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104",
+      "thread_author": "igrigorik",
+      "role": "reviewer",
+      "contribution_type": "review_comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#pullrequestreview-5980845456",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#discussion_r4633184439",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#discussion_r4633184447"
+      ],
+      "date_first": "2026-11-19",
+      "date_last": "2026-11-19",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "amithanda",
+        "igrigorik",
+        "jamesandersen"
+      ],
+      "topics": [
+        "catalog",
+        "recommendations"
+      ],
+      "related": [
+        "ucp-pr-974",
+        "Universal-Commerce-Protocol/ucp#1097"
+      ],
+      "notes": "amithanda (Tech Council roster) opened a follow-up review comment on the search side of his point 1. No author change attributed to him is verified."
+    },
+    {
+      "id": "ucp-pr-1071",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1071,
+      "thread_type": "pr",
+      "thread_title": "feat(catalog): add stable key to product options",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1071",
+      "thread_author": "jamesandersen",
+      "role": "reviewer",
+      "contribution_type": "review_approve",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1071#issuecomment-6830583925",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1071#pullrequestreview-5980846363"
+      ],
+      "date_first": "2026-11-12",
+      "date_last": "2026-11-19",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "damaz91",
+        "jamesandersen",
+        "uddhav"
+      ],
+      "topics": [
+        "catalog",
+        "options"
+      ],
+      "related": [],
+      "notes": "Approved by him 2026-11-19 and by uddhav 2026-11-20; still open."
+    },
+    {
+      "id": "ucp-pr-866",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 866,
+      "thread_type": "pr",
+      "thread_title": "feat: feed capability for bulk catalog access",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/866",
+      "thread_author": "igrigorik",
+      "role": "reviewer",
+      "contribution_type": "review_approve",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#pullrequestreview-5947184123",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#discussion_r4606245057",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#discussion_r4606245065",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#pullrequestreview-5950052917",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#discussion_r4608563566",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#pullrequestreview-5959426495"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-11-18",
+      "status": "adopted",
+      "thread_state": "open",
+      "outcome": "Bulk catalog feed spec now pins one consistent snapshot across feeds and composed feeds inherit the base feed filters (price filters in base currency).",
+      "adopted_in": [
+        "3b657f9f50dc60f7b84e32364da40846074187ce"
+      ],
+      "credited_by": [
+        "igrigorik"
+      ],
+      "collaborators_credited": [
+        "igrigorik"
+      ],
+      "maintainer_engagement": [
+        "damaz91",
+        "gsmith85",
+        "igrigorik",
+        "jamesandersen"
+      ],
+      "topics": [
+        "catalog",
+        "feeds",
+        "pricing"
+      ],
+      "related": [],
+      "notes": "He approved the PR 2026-11-18 after the commit. PR still open."
+    },
+    {
+      "id": "ucp-pr-1092",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1092,
+      "thread_type": "pr",
+      "thread_title": "feat(ask): Operator extension for Ask capability",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1092",
+      "thread_author": "igrigorik",
+      "role": "reviewer",
+      "contribution_type": "review_comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1092#issuecomment-6871963731",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1092#pullrequestreview-5940100491",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1092#discussion_r4600819119",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1092#pullrequestreview-5947111338",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1092#discussion_r4606186511",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1092#issuecomment-6967417180"
+      ],
+      "date_first": "2026-11-14",
+      "date_last": "2026-11-18",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": "Author replied that links[] already covers the use case he raised and updated the example; no new field was added.",
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "amithanda"
+      ],
+      "maintainer_engagement": [
+        "amithanda",
+        "igrigorik"
+      ],
+      "topics": [
+        "ask",
+        "operator",
+        "extensions"
+      ],
+      "related": [],
+      "notes": "Reply: https://github.com/Universal-Commerce-Protocol/ucp/pull/1092#issuecomment-6955956383"
+    },
+    {
+      "id": "ucp-pr-1020",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1020,
+      "thread_type": "pr",
+      "thread_title": "feat(common): [RFC] Verifiable Attestations",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1020",
+      "thread_author": "gsmith85",
+      "role": "reviewer",
+      "contribution_type": "review_comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1020#pullrequestreview-5961355034"
+      ],
+      "date_first": "2026-11-18",
+      "date_last": "2026-11-18",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "gsmith85"
+      ],
+      "topics": [
+        "attestations",
+        "catalog"
+      ],
+      "related": [],
+      "notes": "Added from sweep: one review (COMMENTED) on 2026-11-18 on authorized-retailer mark claims; no reply to it by other participants was found."
+    },
+    {
+      "id": "ucp-issue-1063",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1063,
+      "thread_type": "issue",
+      "thread_title": "[Proposal]: AP2 Mandates — signed, mandate-bound receipts for every charge and refund after checkout",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063",
+      "thread_author": "parag2507",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6773886250",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6842617913",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6885714846",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6919466703",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6967415632"
+      ],
+      "date_first": "2026-11-10",
+      "date_last": "2026-11-18",
+      "status": "adopted",
+      "thread_state": "open",
+      "outcome": "Author folded his three signing rules and marketplace vectors 9-10 into the proposal, added a per-seller rule, credited him in the issue body, and invited him to own the conformance checks.",
+      "adopted_in": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6804401524",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6904594921",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6971999397",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109"
+      ],
+      "credited_by": [
+        "parag2507"
+      ],
+      "collaborators_credited": [],
+      "maintainer_engagement": [],
+      "topics": [
+        "payments",
+        "receipts",
+        "marketplace",
+        "ap2",
+        "conformance"
+      ],
+      "related": [
+        "ucp-pr-1109",
+        "ucp-conformance-pr-136"
+      ],
+      "notes": "Issue body states \"Marketplace vectors 9-10 were contributed by @ynachiket\"; Implementation History credits the 2026-11-11 and 2026-11-15 updates."
+    },
+    {
+      "id": "poppy-pr-110",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 110,
+      "thread_type": "pr",
+      "thread_title": "[xs] Let API and Company Agent entries link their terms of service",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/pull/110",
+      "thread_author": "usikder",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/pull/110#issuecomment-6985571545"
+      ],
+      "date_first": "2026-11-18",
+      "date_last": "2026-11-18",
+      "status": "adopted",
+      "thread_state": "open",
+      "outcome": "Draft author took his four suggestions (including APIs tos_uri and a signed-out MCP catalog example).",
+      "adopted_in": [],
+      "credited_by": [
+        "usikder"
+      ],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "arya"
+      ],
+      "topics": [
+        "terms-of-service",
+        "poppy.json"
+      ],
+      "related": [],
+      "notes": "PR is a draft by usikder; adoption stated in usikder comment 2026-11-20; no commit SHA cited."
+    },
+    {
+      "id": "poppy-issue-42",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 42,
+      "thread_type": "issue",
+      "thread_title": "Agents that run on the user's own computer: signing without the publisher's server",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/42",
+      "thread_author": "JettNguyen",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/42#issuecomment-6802385466",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/42#issuecomment-6880734782",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/42#issuecomment-6920211699",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/42#issuecomment-6950655522",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/42#issuecomment-6961859871",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/42#issuecomment-6991533740"
+      ],
+      "date_first": "2026-11-11",
+      "date_last": "2026-11-18",
+      "status": "adopted",
+      "thread_state": "open",
+      "outcome": "Key-size range (2048-4096 bits) went into the guides; an implementer team adopted his redirect option (b) and asked for his guides text. Two other points were not adopted.",
+      "adopted_in": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/42#issuecomment-6860391251",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/42#issuecomment-6900679107"
+      ],
+      "credited_by": [
+        "arya",
+        "jpelaez-23blocks"
+      ],
+      "collaborators_credited": [
+        "jpelaez-23blocks",
+        "pirj",
+        "JettNguyen"
+      ],
+      "maintainer_engagement": [
+        "arya"
+      ],
+      "topics": [
+        "identity",
+        "signatures",
+        "self-hosted"
+      ],
+      "related": [],
+      "notes": "Partial outcome. PS384 requirement came from the maintainer, not from him."
+    },
+    {
+      "id": "poppy-issue-107",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 107,
+      "thread_type": "issue",
+      "thread_title": "Optional suggested_tasks hint on agent.protocols entries, to help choose between entries",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/107",
+      "thread_author": "ynachiket",
+      "role": "proposer",
+      "contribution_type": "issue_opened",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/107",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/107#issuecomment-6954433655",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/107#issuecomment-6967416787",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/107#issuecomment-6982766309"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-11-18",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "ArielSmoliar",
+        "danieledinun"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "discovery",
+        "agent-selection"
+      ],
+      "related": [],
+      "notes": "Proposal he filed; community testing by ArielSmoliar and getscelto replies; no maintainer reply."
+    },
+    {
+      "id": "ucp-issue-957",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 957,
+      "thread_type": "issue",
+      "thread_title": "[Proposal]: Invoice (pay-by-invoice / bank transfer) payment instrument type",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/957",
+      "thread_author": "doejon",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/957#issuecomment-6956541433"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-11-17",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "damaz91"
+      ],
+      "topics": [
+        "payments",
+        "invoice",
+        "tax-id"
+      ],
+      "related": [
+        "ucp-pr-1072"
+      ],
+      "notes": "Added from sweep: comment recommending reuse of common/types/legal_identification.json from #1072."
+    },
+    {
+      "id": "ucp-contributors-pr-1",
+      "repo": "igrigorik/ucp-contributors",
+      "number": 1,
+      "thread_type": "pr",
+      "thread_title": "data: record ynachiket (Nachiket Torwekar) as independent",
+      "thread_url": "https://github.com/igrigorik/ucp-contributors/pull/1",
+      "thread_author": "ynachiket",
+      "role": "author",
+      "contribution_type": "authored_pr",
+      "contribution_urls": [
+        "https://github.com/igrigorik/ucp-contributors/pull/1"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-11-17",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [],
+      "topics": [
+        "contributors",
+        "attribution"
+      ],
+      "related": [],
+      "notes": "Data PR correcting his own contributor record (adds GitHub login and sets affiliation independent). No reviews or comments yet."
+    },
+    {
+      "id": "ucp-pr-1081",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1081,
+      "thread_type": "pr",
+      "thread_title": "feat: add subscription capability with Get and List Subscriptions",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1081",
+      "thread_author": "jcdan3",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1081#issuecomment-6923354420"
+      ],
+      "date_first": "2026-11-16",
+      "date_last": "2026-11-16",
+      "status": "closed",
+      "thread_state": "closed",
+      "outcome": "Author closed the PR the same day to build subscriptions as a hosted extension first (#1091); no change attributed to his comment.",
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [],
+      "topics": [
+        "subscriptions"
+      ],
+      "related": [
+        "Universal-Commerce-Protocol/ucp#1091"
+      ],
+      "notes": null
+    },
+    {
+      "id": "ucp-issue-1101",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1101,
+      "thread_type": "issue",
+      "thread_title": "[Proposal]: Fair allocation of constrained inventory when buyers act through agents",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/1101",
+      "thread_author": "ynachiket",
+      "role": "proposer",
+      "contribution_type": "issue_opened",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1101"
+      ],
+      "date_first": "2026-11-16",
+      "date_last": "2026-11-16",
+      "status": "pending",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [],
+      "topics": [
+        "inventory",
+        "fairness",
+        "agents"
+      ],
+      "related": [],
+      "notes": "Proposal he filed; no comments yet."
+    },
+    {
+      "id": "poppy-issue-91",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 91,
+      "thread_type": "issue",
+      "thread_title": "Platform-generated poppy.json: let apps the merchant installed add agent entries",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/91",
+      "thread_author": "getscelto",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/91#issuecomment-6924433537"
+      ],
+      "date_first": "2026-11-16",
+      "date_last": "2026-11-16",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "igrigorik"
+      ],
+      "topics": [
+        "poppy.json",
+        "extensions"
+      ],
+      "related": [],
+      "notes": "igrigorik also commented on the thread; no reply from the Poppy maintainer."
+    },
+    {
+      "id": "ucp-pr-1072",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1072,
+      "thread_type": "pr",
+      "thread_title": "feat(payments): add optional payer identification to payment instruments",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1072",
+      "thread_author": "williammacarini",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1072#issuecomment-6802384891",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1072#issuecomment-6828072369",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1072#issuecomment-6885714592"
+      ],
+      "date_first": "2026-11-11",
+      "date_last": "2026-11-14",
+      "status": "adopted",
+      "thread_state": "open",
+      "outcome": "Payer tax ID number became write-only, the identity shape was extracted as a shared type, and an optional masked last_digits hint (max 4 chars) was added.",
+      "adopted_in": [
+        "37a2916a8bcf542b9cdbb5f6bc0697dbbd19a1da",
+        "5cf8bdbd556aa1d1010a09e0e16337b579b3fa2e"
+      ],
+      "credited_by": [
+        "williammacarini"
+      ],
+      "collaborators_credited": [],
+      "maintainer_engagement": [],
+      "topics": [
+        "payments",
+        "privacy",
+        "tax-id",
+        "pix"
+      ],
+      "related": [
+        "ucp-issue-957"
+      ],
+      "notes": "The Page cites commit 2999106 for the first adoption; both 2999106 and 37a2916 resolve in the repo with identical message and timestamp, and the author comment cites 37a2916. PR still open. williammacarini also reused the type in ucp#957."
+    },
+    {
+      "id": "poppy-issue-69",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 69,
+      "thread_type": "issue",
+      "thread_title": "EU deployments: GDPR roles and PSD2 strong customer authentication for write-scope purchases",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/69",
+      "thread_author": "agentbankmcp",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/69#issuecomment-6676640752",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/69#issuecomment-6885715336"
+      ],
+      "date_first": "2026-11-06",
+      "date_last": "2026-11-14",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [],
+      "topics": [
+        "payments",
+        "psd2",
+        "sca"
+      ],
+      "related": [
+        "poppy-issue-68"
+      ],
+      "notes": "Proposed transaction-bound step-up for EU/UK payments. atakedemo replied; no maintainer reply to the later comment."
+    },
+    {
+      "id": "poppy-issue-25",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 25,
+      "thread_type": "issue",
+      "thread_title": "A verified human signal for sessions",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/25",
+      "thread_author": "kerwell-persona",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/25#issuecomment-6859836324"
+      ],
+      "date_first": "2026-11-13",
+      "date_last": "2026-11-13",
+      "status": "pending",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "arya"
+      ],
+      "topics": [
+        "limits",
+        "abuse",
+        "identity"
+      ],
+      "related": [],
+      "notes": "One comment 2026-11-13; no later replies."
+    },
+    {
+      "id": "ucp-pr-974",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 974,
+      "thread_type": "pr",
+      "thread_title": "feat(catalog): similarity search, recommendations & substitute discovery",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/974",
+      "thread_author": "igrigorik",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/974#issuecomment-6830584701"
+      ],
+      "date_first": "2026-11-12",
+      "date_last": "2026-11-12",
+      "status": "closed",
+      "thread_state": "closed",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "amithanda",
+        "damaz91",
+        "igrigorik"
+      ],
+      "topics": [
+        "catalog",
+        "recommendations"
+      ],
+      "related": [
+        "Universal-Commerce-Protocol/ucp#1097",
+        "ucp-pr-1104"
+      ],
+      "notes": "Added from sweep: the Page names #974 only inside a rollup; GitHub search missed it, found via repo-wide comment scan. PR closed 2026-11-16; continued in ucp#1097 (by amithanda)."
+    },
+    {
+      "id": "ucp-pr-1018",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1018,
+      "thread_type": "pr",
+      "thread_title": "feat(shopping): add seller attribution to cart, checkout, and order",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1018",
+      "thread_author": "gsmith85",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1018#issuecomment-6676488996",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1018#issuecomment-6836761069"
+      ],
+      "date_first": "2026-11-06",
+      "date_last": "2026-11-12",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "damaz91",
+        "gsmith85"
+      ],
+      "topics": [
+        "seller-attribution",
+        "marketplace",
+        "payments"
+      ],
+      "related": [],
+      "notes": "His question on seller vs merchant of record was answered by williammacarini with marketplace practice; he agreed and described line_items[].seller_id semantics. No PR change attributed to him. Discussed in Shopping TC minutes 2026-11-06."
+    },
+    {
+      "id": "poppy-issue-80",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 80,
+      "thread_type": "issue",
+      "thread_title": "Clarify browser_session_endpoint domain(s) subdomain possibilities",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/80",
+      "thread_author": "thiskevinwang",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/80#issuecomment-6773889954"
+      ],
+      "date_first": "2026-11-10",
+      "date_last": "2026-11-10",
+      "status": "adopted",
+      "thread_state": "closed",
+      "outcome": "Poppy 0.4 guides now explain scoping the cookie Domain when the browser_session_endpoint is on a different host.",
+      "adopted_in": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/80#issuecomment-6801231206"
+      ],
+      "credited_by": [
+        "arya"
+      ],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "arya"
+      ],
+      "topics": [
+        "sessions",
+        "cookies",
+        "security"
+      ],
+      "related": [],
+      "notes": "A stricter same-domain rule was not adopted."
+    },
+    {
+      "id": "poppy-issue-73",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 73,
+      "thread_type": "issue",
+      "thread_title": "Counterparty identity: `organization` binds a domain, not a company",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/73",
+      "thread_author": "jdenes",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/73#issuecomment-6746419219",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/73#issuecomment-6756748407"
+      ],
+      "date_first": "2026-11-09",
+      "date_last": "2026-11-10",
+      "status": "adopted",
+      "thread_state": "closed",
+      "outcome": "Binding to a legal entity was declined; a security note on unverified organization.name was added to the 1.0 draft changelog instead.",
+      "adopted_in": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/73#issuecomment-6800891610"
+      ],
+      "credited_by": [
+        "arya"
+      ],
+      "collaborators_credited": [
+        "thiva-k"
+      ],
+      "maintainer_engagement": [
+        "arya"
+      ],
+      "topics": [
+        "identity",
+        "security",
+        "lookalike-domains"
+      ],
+      "related": [],
+      "notes": "Partial, shared outcome; arya thanked jdenes, ynachiket and thiva-k together. Changelog entries \"Lookalike domains\" and \"Unconfirmed company names\" verified in content/shared/changelog.mdx."
+    },
+    {
+      "id": "poppy-issue-61",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 61,
+      "thread_type": "issue",
+      "thread_title": "Proposal: payments extension (Payment Provider role, bound credentials, signed approval attestations)",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/61",
+      "thread_author": "vocalise",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/61#issuecomment-6676641091"
+      ],
+      "date_first": "2026-11-06",
+      "date_last": "2026-11-06",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [],
+      "topics": [
+        "payments",
+        "extensions",
+        "mandates"
+      ],
+      "related": [],
+      "notes": "Added from sweep: one cross-reference comment to #69."
+    },
+    {
+      "id": "ucp-samples-pr-90",
+      "repo": "Universal-Commerce-Protocol/samples",
+      "number": 90,
+      "thread_type": "pr",
+      "thread_title": "fix(client): resolve REST endpoint from discovery profile",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/samples/pull/90",
+      "thread_author": "ynachiket",
+      "role": "author",
+      "contribution_type": "authored_pr",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/samples/pull/90"
+      ],
+      "date_first": "2026-04-23",
+      "date_last": "2026-07-20",
+      "status": "closed",
+      "thread_state": "closed",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "damaz91"
+      ],
+      "topics": [
+        "samples",
+        "discovery"
+      ],
+      "related": [],
+      "notes": "damaz91 called it a valuable change, asked for conflict resolution, then closed it for inactivity on 2026-07-20 and invited a reopen. Repo is outside the four named repos but listed on the Page."
+    },
+    {
+      "id": "ucp-pr-370",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 370,
+      "thread_type": "pr",
+      "thread_title": "fix: add missing signature response headers to get_order",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/370",
+      "thread_author": "ynachiket",
+      "role": "author",
+      "contribution_type": "authored_pr",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/370"
+      ],
+      "date_first": "2026-04-21",
+      "date_last": "2026-06-12",
+      "status": "merged",
+      "thread_state": "merged",
+      "outcome": "get_order now declares the Signature, Signature-Input and Content-Digest response headers like the other shopping calls.",
+      "adopted_in": [
+        "bef87dd0383fb83138d633d4971458bf166b4256"
+      ],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "damaz91",
+        "drewolson-google",
+        "igrigorik",
+        "jingyli"
+      ],
+      "topics": [
+        "signatures",
+        "orders",
+        "openapi"
+      ],
+      "related": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/364",
+        "ucp-pr-503"
+      ],
+      "notes": "Closes issue #364 (opened by pjordan). ucp#503 by Mubeen-Fatima proposed a byte-identical fix and noted this PR has chronological priority. Merged by igrigorik."
+    },
+    {
+      "id": "ucp-issue-374",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 374,
+      "thread_type": "issue",
+      "thread_title": "[Bug]: Google UCP profile guide references incorrect schema filename",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/374",
+      "thread_author": "ynachiket",
+      "role": "proposer",
+      "contribution_type": "issue_opened",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/374",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/374#issuecomment-4300310994"
+      ],
+      "date_first": "2026-04-21",
+      "date_last": "2026-04-22",
+      "status": "closed",
+      "thread_state": "closed",
+      "outcome": "Maintainer damaz91 closed the issue the next day, saying a fix to the UCP profile guide would be pushed within 24 hours.",
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "damaz91"
+      ],
+      "topics": [
+        "docs",
+        "discovery",
+        "profile"
+      ],
+      "related": [],
+      "notes": "Live state of the guide was not independently verified (outside GitHub)."
+    },
+    {
+      "id": "ucp-pr-352",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 352,
+      "thread_type": "pr",
+      "thread_title": "fix: render Total and Totals fields on schema reference page",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/352",
+      "thread_author": "ynachiket",
+      "role": "author",
+      "contribution_type": "authored_pr",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/352"
+      ],
+      "date_first": "2026-04-10",
+      "date_last": "2026-04-20",
+      "status": "merged",
+      "thread_state": "merged",
+      "outcome": "Total and Totals fields now render on the UCP schema reference page instead of empty tables.",
+      "adopted_in": [
+        "536285c3ab89a2050dfe099345ab0d9c468076e0"
+      ],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "wry-ry"
+      ],
+      "topics": [
+        "docs",
+        "schema",
+        "payments"
+      ],
+      "related": [],
+      "notes": "Merged by wry-ry."
+    }
+  ]
+}
