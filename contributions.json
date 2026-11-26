@@ -4,15 +4,15 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-11-24T18:22:24-08:00",
+  "generated_at": "2026-11-25T18:20:38-08:00",
   "summary": {
     "total": 38,
     "by_contribution_type": {
       "review_approve": 3,
       "authored_pr": 7,
       "review_comment": 4,
-      "comment": 19,
-      "issue_opened": 5
+      "issue_opened": 5,
+      "comment": 19
     },
     "by_status": {
       "adopted": 9,
@@ -48,7 +48,8 @@
       "contribution_type": "review_approve",
       "contribution_urls": [
         "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#pullrequestreview-6032161606",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#issuecomment-7149464223"
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#issuecomment-7149464223",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#issuecomment-7152035509"
       ],
       "date_first": "2026-11-24",
       "date_last": "2026-11-25",
@@ -76,7 +77,7 @@
         "condition"
       ],
       "related": [],
-      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific)."
+      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific). On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035509) agreeing to land #1070 as is and offering a follow-up PR or suggestion for pratham-bhatnagar's scoped MAY wording on importer defaults (pratham-bhatnagar, issuecomment-7149763461, had advised keeping it). No new replies after that."
     },
     {
       "id": "ucp-conformance-pr-136",
@@ -187,6 +188,73 @@
       "notes": "PR still open. Commits cited in parag2507 comments of 2026-11-19, 11-21 and 11-22. His 2026-11-25T01:21Z UTC note (issuecomment-7149465046) reports Flyingmiata-droid's independent 19/19 run against conformance#136."
     },
     {
+      "id": "ucp-issue-1108",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1108,
+      "thread_type": "issue",
+      "thread_title": "[Proposal]: Optional match reason on catalog search results",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108",
+      "thread_author": "ynachiket",
+      "role": "proposer",
+      "contribution_type": "issue_opened",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108#issuecomment-7138691442",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108#issuecomment-7152034826"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-11-25",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "pratham-bhatnagar"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "catalog",
+        "search"
+      ],
+      "related": [],
+      "notes": "Proposal he filed; pratham-bhatnagar answered his questions (issuecomment-7135128423) and on 2026-11-24 he replied with a revised shape (issuecomment-7138691442, match goes on the product). On 2026-11-25 pratham-bhatnagar replied (issuecomment-7149761978): the revised shape works for them (Business-side generator); they proposed tagged matched entries (path/option/term), that reason SHOULD NOT restate price/availability, and placement in core catalog search rather than the #1097 extension. Agreement from a participant, not an adoption by a maintainer or thread author, so status stays open. The thread has comments, so the Page's \"no comments yet\" is stale. On 2026-11-25 (03:34Z) he commented again (issuecomment-7152034826) adopting pratham-bhatnagar's tagged matched entries and the no-price/availability rule, and asked igrigorik, damaz91 and amithanda whether optional match belongs in core catalog search or the #1097 extension; no maintainer reply yet."
+    },
+    {
+      "id": "ucp-pr-1075",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1075,
+      "thread_type": "pr",
+      "thread_title": "feat(payments): add offsite payment handler",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1075",
+      "thread_author": "rosew",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1075#issuecomment-7046254899",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1075#issuecomment-7152035189"
+      ],
+      "date_first": "2026-11-20",
+      "date_last": "2026-11-25",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "pratham-bhatnagar",
+        "getscelto"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "payments",
+        "offsite-handler",
+        "merchant-of-record"
+      ],
+      "related": [],
+      "notes": "Added from sweep: comment backing the proposed split between payment handler kinds. On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035189) summarising the payment-action expiry rules pratham-bhatnagar and getscelto agreed (amount-bound action, expires_at, return to ready_for_complete, old action MUST NOT settle) and asked rosew and jose-adyen whether the deferred/pay-now split should land first. Those two had referred to his split (issuecomment-7149762664, issuecomment-7149965841), but neither credits him by name beyond that; no new replies after his comment."
+    },
+    {
       "id": "ucp-pr-1069",
       "repo": "Universal-Commerce-Protocol/ucp",
       "number": 1069,
@@ -226,38 +294,6 @@
         "ucp-pr-1020"
       ],
       "notes": "On 2026-11-24 he asked jamesandersen whether to keep this PR as is and send brand.url separately (issuecomment-7144866729). jamesandersen's review at 2026-11-24T21:25Z thanked him for the brand.url suggestion (\"a good example of why brand is an object\") and asked him to open the separate PR; no commit adopting it here. Follow-up: ucp#1154 (draft)."
-    },
-    {
-      "id": "ucp-issue-1108",
-      "repo": "Universal-Commerce-Protocol/ucp",
-      "number": 1108,
-      "thread_type": "issue",
-      "thread_title": "[Proposal]: Optional match reason on catalog search results",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108",
-      "thread_author": "ynachiket",
-      "role": "proposer",
-      "contribution_type": "issue_opened",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108#issuecomment-7138691442"
-      ],
-      "date_first": "2026-11-17",
-      "date_last": "2026-11-24",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
-      "collaborators_credited": [
-        "pratham-bhatnagar"
-      ],
-      "maintainer_engagement": [],
-      "topics": [
-        "catalog",
-        "search"
-      ],
-      "related": [],
-      "notes": "Proposal he filed; pratham-bhatnagar answered his questions (issuecomment-7135128423) and on 2026-11-24 he replied with a revised shape (issuecomment-7138691442, match goes on the product). On 2026-11-25 pratham-bhatnagar replied (issuecomment-7149761978): the revised shape works for them (Business-side generator); they proposed tagged matched entries (path/option/term), that reason SHOULD NOT restate price/availability, and placement in core catalog search rather than the #1097 extension. Agreement from a participant, not an adoption by a maintainer or thread author, so status stays open. The thread has comments, so the Page's \"no comments yet\" is stale."
     },
     {
       "id": "ucp-conformance-pr-130",
@@ -474,36 +510,6 @@
       ],
       "related": [],
       "notes": "Added from sweep: comment supporting gsmith85 on open-enumeration pattern and the extension token collision case."
-    },
-    {
-      "id": "ucp-pr-1075",
-      "repo": "Universal-Commerce-Protocol/ucp",
-      "number": 1075,
-      "thread_type": "pr",
-      "thread_title": "feat(payments): add offsite payment handler",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1075",
-      "thread_author": "rosew",
-      "role": "commenter",
-      "contribution_type": "comment",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1075#issuecomment-7046254899"
-      ],
-      "date_first": "2026-11-20",
-      "date_last": "2026-11-20",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
-      "collaborators_credited": [],
-      "maintainer_engagement": [],
-      "topics": [
-        "payments",
-        "offsite-handler",
-        "merchant-of-record"
-      ],
-      "related": [],
-      "notes": "Added from sweep: comment backing the proposed split between payment handler kinds."
     },
     {
       "id": "ucp-pr-1104",
@@ -1287,7 +1293,7 @@
         "mandates"
       ],
       "related": [],
-      "notes": "Added from sweep: one cross-reference comment to #69."
+      "notes": "Added from sweep: one cross-reference comment to #69. Later replies from others (vocalise issuecomment-7161528347 and getscelto issuecomment-7169059610, both 2026-11-25) continue the revision 4 discussion on AP2 v0.2 alignment and virtual_card; they do not mention him or his #69 cross-reference, so no credit recorded and his own activity dates are unchanged."
     },
     {
       "id": "ucp-samples-pr-90",
