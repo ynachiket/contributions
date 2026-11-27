@@ -4,7 +4,7 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-11-25T18:20:38-08:00",
+  "generated_at": "2026-11-26T18:19:31-08:00",
   "summary": {
     "total": 38,
     "by_contribution_type": {
@@ -36,6 +36,49 @@
     "merged_prs": 3
   },
   "contributions": [
+    {
+      "id": "poppy-issue-114",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 114,
+      "thread_type": "issue",
+      "thread_title": "1.1 proposal: let an agent register its own key with a Company, so identity doesn't need a public URL",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114",
+      "thread_author": "ynachiket",
+      "role": "proposer",
+      "contribution_type": "issue_opened",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7055226274",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7198716952",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7202207510"
+      ],
+      "date_first": "2026-11-18",
+      "date_last": "2026-11-26",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [
+        "ayshsandu"
+      ],
+      "collaborators_credited": [
+        "JettNguyen",
+        "ayshsandu",
+        "pirj",
+        "hellohanchen",
+        "jpelaez-23blocks",
+        "ChuckJonas",
+        "h0ds"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "identity",
+        "keys",
+        "1.1"
+      ],
+      "related": [],
+      "notes": "Proposal he filed. JettNguyen replied 2026-11-20 and he answered 2026-11-21. On 2026-11-26 ayshsandu (Choreo Labs, implements Poppy in ThunderID #77) thanked him for pulling the issue together (issuecomment-7186053617) and suggested keeping CIMD as default with additional onboarding paths advertised in poppy.json (protected registration, portal pre-registration, organization IdP provisioning), offering to prototype. He replied (issuecomment-7198716952) crediting pirj, JettNguyen, hellohanchen, jpelaez-23blocks, ChuckJonas and h0ds, and said he would keep options 1 and 2 in scope and treat option 3 as a follow-up. JettNguyen (issuecomment-7198813648) said option 1 fits Archie and asked that a Company offering registration SHOULD offer option 1. He agreed (issuecomment-7202207510, 2026-11-26T20:01Z) and said he would hold the text changes until arya weighs in. No maintainer reply and no change to the proposal text yet, so status stays open with no outcome."
+    },
     {
       "id": "ucp-pr-1070",
       "repo": "Universal-Commerce-Protocol/ucp",
@@ -77,7 +120,7 @@
         "condition"
       ],
       "related": [],
-      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific). On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035509) agreeing to land #1070 as is and offering a follow-up PR or suggestion for pratham-bhatnagar's scoped MAY wording on importer defaults (pratham-bhatnagar, issuecomment-7149763461, had advised keeping it). No new replies after that."
+      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific). On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035509) agreeing to land #1070 as is and offering a follow-up PR or suggestion for pratham-bhatnagar's scoped MAY wording on importer defaults (pratham-bhatnagar, issuecomment-7149763461, had advised keeping it). No new replies after that. On 2026-11-26 (05:48Z) mangelmartinezfer-hue, who raised the as-sold boundary in review, commented (issuecomment-7183824814) that db5c18f4 is what they wanted and thanked jamesandersen, pratham-bhatnagar and him; this is not a new adoption of his points. PR still open."
     },
     {
       "id": "ucp-conformance-pr-136",
@@ -446,39 +489,6 @@
       "notes": "Added from sweep: three comments; ArielSmoliar referenced his subscription suggestions in a question to the author."
     },
     {
-      "id": "poppy-issue-114",
-      "repo": "personal-agent-protocol/personal-agent-protocol",
-      "number": 114,
-      "thread_type": "issue",
-      "thread_title": "1.1 proposal: let an agent register its own key with a Company, so identity doesn't need a public URL",
-      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114",
-      "thread_author": "ynachiket",
-      "role": "proposer",
-      "contribution_type": "issue_opened",
-      "contribution_urls": [
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7055226274"
-      ],
-      "date_first": "2026-11-18",
-      "date_last": "2026-11-21",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
-      "collaborators_credited": [
-        "JettNguyen"
-      ],
-      "maintainer_engagement": [],
-      "topics": [
-        "identity",
-        "keys",
-        "1.1"
-      ],
-      "related": [],
-      "notes": "Proposal he filed; JettNguyen replied; no maintainer reply."
-    },
-    {
       "id": "ucp-pr-1111",
       "repo": "Universal-Commerce-Protocol/ucp",
       "number": 1111,
@@ -581,7 +591,7 @@
         "options"
       ],
       "related": [],
-      "notes": "Approved by him 2026-11-19 and by uddhav 2026-11-20; still open."
+      "notes": "Approved by him 2026-11-19 and by uddhav 2026-11-20; still open. gsmith85 approved 2026-11-25 (not mentioning him); still open."
     },
     {
       "id": "ucp-pr-866",
@@ -627,7 +637,7 @@
         "pricing"
       ],
       "related": [],
-      "notes": "He approved the PR 2026-11-18 after the commit. PR still open."
+      "notes": "He approved the PR 2026-11-18 after the commit. PR still open. Checked 2026-11-26: no new comment by czgroup found on this PR; latest others' activity (getscelto 2026-11-24, gsmith85 approval 2026-11-24) does not mention him."
     },
     {
       "id": "ucp-pr-1092",
@@ -688,7 +698,9 @@
       "thread_state": "open",
       "outcome": null,
       "adopted_in": [],
-      "credited_by": [],
+      "credited_by": [
+        "czgroup"
+      ],
       "collaborators_credited": [],
       "maintainer_engagement": [
         "gsmith85"
@@ -698,7 +710,7 @@
         "catalog"
       ],
       "related": [],
-      "notes": "Added from sweep: one review (COMMENTED) on 2026-11-18 on authorized-retailer mark claims; no reply to it by other participants was found."
+      "notes": "Added from sweep: one review (COMMENTED) on 2026-11-18 on authorized-retailer mark claims; no reply to it by other participants was found. On 2026-11-26 czgroup (not the PR author) replied on the thread (discussion_r4709545337, review 6075578520), citing his point that scope claims should be compared with identifiers the catalog already carries as the basis for a holder field on registrations. That is credit from a participant, not adoption by the author or a maintainer, so status stays open. His own activity dates are unchanged."
     },
     {
       "id": "ucp-issue-1063",
