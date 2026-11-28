@@ -4,32 +4,32 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-11-26T18:19:31-08:00",
+  "generated_at": "2026-11-27T18:24:19-08:00",
   "summary": {
     "total": 38,
     "by_contribution_type": {
+      "issue_opened": 5,
       "review_approve": 3,
       "authored_pr": 7,
       "review_comment": 4,
-      "issue_opened": 5,
       "comment": 19
     },
     "by_status": {
+      "open": 18,
       "adopted": 9,
       "draft": 2,
-      "open": 18,
       "merged": 3,
       "closed": 4,
       "pending": 2
     },
     "by_thread_type": {
-      "pr": 22,
-      "issue": 16
+      "issue": 16,
+      "pr": 22
     },
     "by_repo": {
+      "personal-agent-protocol/personal-agent-protocol": 12,
       "Universal-Commerce-Protocol/ucp": 22,
       "Universal-Commerce-Protocol/conformance": 2,
-      "personal-agent-protocol/personal-agent-protocol": 12,
       "igrigorik/ucp-contributors": 1,
       "Universal-Commerce-Protocol/samples": 1
     },
@@ -50,10 +50,11 @@
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114",
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7055226274",
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7198716952",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7202207510"
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7202207510",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7224166415"
       ],
       "date_first": "2026-11-18",
-      "date_last": "2026-11-26",
+      "date_last": "2026-11-27",
       "status": "open",
       "thread_state": "open",
       "outcome": null,
@@ -77,7 +78,7 @@
         "1.1"
       ],
       "related": [],
-      "notes": "Proposal he filed. JettNguyen replied 2026-11-20 and he answered 2026-11-21. On 2026-11-26 ayshsandu (Choreo Labs, implements Poppy in ThunderID #77) thanked him for pulling the issue together (issuecomment-7186053617) and suggested keeping CIMD as default with additional onboarding paths advertised in poppy.json (protected registration, portal pre-registration, organization IdP provisioning), offering to prototype. He replied (issuecomment-7198716952) crediting pirj, JettNguyen, hellohanchen, jpelaez-23blocks, ChuckJonas and h0ds, and said he would keep options 1 and 2 in scope and treat option 3 as a follow-up. JettNguyen (issuecomment-7198813648) said option 1 fits Archie and asked that a Company offering registration SHOULD offer option 1. He agreed (issuecomment-7202207510, 2026-11-26T20:01Z) and said he would hold the text changes until arya weighs in. No maintainer reply and no change to the proposal text yet, so status stays open with no outcome."
+      "notes": "Proposal he filed. JettNguyen replied 2026-11-20 and he answered 2026-11-21. On 2026-11-26 ayshsandu (Choreo Labs, implements Poppy in ThunderID #77) thanked him for pulling the issue together (issuecomment-7186053617) and suggested keeping CIMD as default with additional onboarding paths advertised in poppy.json (protected registration, portal pre-registration, organization IdP provisioning), offering to prototype. He replied (issuecomment-7198716952) crediting pirj, JettNguyen, hellohanchen, jpelaez-23blocks, ChuckJonas and h0ds, and said he would keep options 1 and 2 in scope and treat option 3 as a follow-up. JettNguyen (issuecomment-7198813648) said option 1 fits Archie and asked that a Company offering registration SHOULD offer option 1. He agreed (issuecomment-7202207510, 2026-11-26T20:01Z) and said he would hold the text changes until arya weighs in.On 2026-11-27 ayshsandu (issuecomment-7211161257, 06:02Z) agreed on option 1 as the SHOULD baseline with option 2 optional, said option 3 will be a separate issue he will open, noted option 1 needs no new poppy.json field (registration_endpoint, RFC 8414), and proposed two approval paths: (a) agents with a publisher identity, (b) agents with no public URL via a short code on the Company's page. He then posted a revised proposal (issuecomment-7224166415, 17:13Z) and edited the issue body with a section 'Revised proposal (Nov 27)': SHOULD support protected registration (RFC 7591) via registration_endpoint, both approval paths, portal pre-registration optional, organization-IdP provisioning out of scope. He credited ayshsandu, JettNguyen, pirj, hellohanchen, jpelaez-23blocks, and ChuckJonas / h0ds (#42), and deferred shape, scope and normative keywords to arya. Replies after that: pirj (issuecomment-7226447680, 19:21Z) prefers MUST support both paths; JettNguyen (issuecomment-7229364760, 22:29Z) +1 to requiring both, and asks for (b) if only one; lukefacesign (issuecomment-7229926899, 23:10Z) found the revised text clear, suggested RFC 8628 s5.4 protections for path (b) and that a Company MAY refuse at approval, and +1 to requiring both. These replies are on his proposal, not credits to him. No maintainer reply yet (checked 2026-11-27), issue still open, so status stays open with no outcome."
     },
     {
       "id": "ucp-pr-1070",
