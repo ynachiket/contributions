@@ -4,38 +4,132 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-11-27T18:24:19-08:00",
+  "generated_at": "2026-12-01T18:24:32-08:00",
   "summary": {
     "total": 38,
     "by_contribution_type": {
-      "issue_opened": 5,
       "review_approve": 3,
+      "comment": 19,
+      "issue_opened": 5,
       "authored_pr": 7,
-      "review_comment": 4,
-      "comment": 19
+      "review_comment": 4
     },
     "by_status": {
-      "open": 18,
       "adopted": 9,
+      "open": 17,
+      "merged": 4,
       "draft": 2,
-      "merged": 3,
       "closed": 4,
       "pending": 2
     },
     "by_thread_type": {
-      "issue": 16,
-      "pr": 22
+      "pr": 22,
+      "issue": 16
     },
     "by_repo": {
-      "personal-agent-protocol/personal-agent-protocol": 12,
       "Universal-Commerce-Protocol/ucp": 22,
-      "Universal-Commerce-Protocol/conformance": 2,
+      "personal-agent-protocol/personal-agent-protocol": 12,
       "igrigorik/ucp-contributors": 1,
+      "Universal-Commerce-Protocol/conformance": 2,
       "Universal-Commerce-Protocol/samples": 1
     },
-    "merged_prs": 3
+    "merged_prs": 4
   },
   "contributions": [
+    {
+      "id": "ucp-pr-866",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 866,
+      "thread_type": "pr",
+      "thread_title": "feat: feed capability for bulk catalog access",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/866",
+      "thread_author": "igrigorik",
+      "role": "reviewer",
+      "contribution_type": "review_approve",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#pullrequestreview-5947184123",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#discussion_r4606245057",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#discussion_r4606245065",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#pullrequestreview-5950052917",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#discussion_r4608563566",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#pullrequestreview-5959426495",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#issuecomment-7320824856"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-12-01",
+      "status": "adopted",
+      "thread_state": "open",
+      "outcome": "Bulk catalog feed spec now pins one consistent snapshot across feeds and composed feeds inherit the base feed filters (price filters in base currency).",
+      "adopted_in": [
+        "3b657f9f50dc60f7b84e32364da40846074187ce"
+      ],
+      "credited_by": [
+        "igrigorik"
+      ],
+      "collaborators_credited": [
+        "igrigorik"
+      ],
+      "maintainer_engagement": [
+        "damaz91",
+        "gsmith85",
+        "igrigorik",
+        "jamesandersen"
+      ],
+      "topics": [
+        "catalog",
+        "feeds",
+        "pricing"
+      ],
+      "related": [],
+      "notes": "He approved the PR 2026-11-18 after the commit. PR still open. Checked 2026-11-26: no new comment by czgroup found on this PR; latest others' activity (getscelto 2026-11-24, gsmith85 approval 2026-11-24) does not mention him. On 2026-12-01 he commented (issuecomment-7320824856) thanking igrigorik for taking the currency-safety and composed-feed filter points in 3b657f9, and all reviewers and testers. PR still open."
+    },
+    {
+      "id": "ucp-issue-1063",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1063,
+      "thread_type": "issue",
+      "thread_title": "[Proposal]: AP2 Mandates — signed, mandate-bound receipts for every charge and refund after checkout",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063",
+      "thread_author": "parag2507",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6773886250",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6842617913",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6885714846",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6919466703",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6967415632",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-7301795111"
+      ],
+      "date_first": "2026-11-10",
+      "date_last": "2026-12-01",
+      "status": "adopted",
+      "thread_state": "open",
+      "outcome": "Author folded his three signing rules and marketplace vectors 9-10 into the proposal, added a per-seller rule, credited him in the issue body, and invited him to own the conformance checks.",
+      "adopted_in": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6804401524",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6904594921",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6971999397",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109"
+      ],
+      "credited_by": [
+        "parag2507"
+      ],
+      "collaborators_credited": [],
+      "maintainer_engagement": [],
+      "topics": [
+        "payments",
+        "receipts",
+        "marketplace",
+        "ap2",
+        "conformance"
+      ],
+      "related": [
+        "ucp-pr-1109",
+        "ucp-conformance-pr-136"
+      ],
+      "notes": "Issue body states \"Marketplace vectors 9-10 were contributed by @ynachiket\"; Implementation History credits the 2026-11-11 and 2026-11-15 updates. On 2026-12-01 he replied to parag2507 (issuecomment-7301795111; context: parag2507 issuecomment-7301430055 added items in #1109 f76a64f, arian-gogani issuecomment-7285132998) that a processor-side fixture pair belongs in a separate follow-up PR and conformance#136 stays scoped to platform verification vectors. conformance#136 is still open."
+    },
     {
       "id": "poppy-issue-114",
       "repo": "personal-agent-protocol/personal-agent-protocol",
@@ -51,10 +145,11 @@
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7055226274",
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7198716952",
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7202207510",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7224166415"
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7224166415",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7301657980"
       ],
       "date_first": "2026-11-18",
-      "date_last": "2026-11-27",
+      "date_last": "2026-12-01",
       "status": "open",
       "thread_state": "open",
       "outcome": null,
@@ -78,7 +173,38 @@
         "1.1"
       ],
       "related": [],
-      "notes": "Proposal he filed. JettNguyen replied 2026-11-20 and he answered 2026-11-21. On 2026-11-26 ayshsandu (Choreo Labs, implements Poppy in ThunderID #77) thanked him for pulling the issue together (issuecomment-7186053617) and suggested keeping CIMD as default with additional onboarding paths advertised in poppy.json (protected registration, portal pre-registration, organization IdP provisioning), offering to prototype. He replied (issuecomment-7198716952) crediting pirj, JettNguyen, hellohanchen, jpelaez-23blocks, ChuckJonas and h0ds, and said he would keep options 1 and 2 in scope and treat option 3 as a follow-up. JettNguyen (issuecomment-7198813648) said option 1 fits Archie and asked that a Company offering registration SHOULD offer option 1. He agreed (issuecomment-7202207510, 2026-11-26T20:01Z) and said he would hold the text changes until arya weighs in.On 2026-11-27 ayshsandu (issuecomment-7211161257, 06:02Z) agreed on option 1 as the SHOULD baseline with option 2 optional, said option 3 will be a separate issue he will open, noted option 1 needs no new poppy.json field (registration_endpoint, RFC 8414), and proposed two approval paths: (a) agents with a publisher identity, (b) agents with no public URL via a short code on the Company's page. He then posted a revised proposal (issuecomment-7224166415, 17:13Z) and edited the issue body with a section 'Revised proposal (Nov 27)': SHOULD support protected registration (RFC 7591) via registration_endpoint, both approval paths, portal pre-registration optional, organization-IdP provisioning out of scope. He credited ayshsandu, JettNguyen, pirj, hellohanchen, jpelaez-23blocks, and ChuckJonas / h0ds (#42), and deferred shape, scope and normative keywords to arya. Replies after that: pirj (issuecomment-7226447680, 19:21Z) prefers MUST support both paths; JettNguyen (issuecomment-7229364760, 22:29Z) +1 to requiring both, and asks for (b) if only one; lukefacesign (issuecomment-7229926899, 23:10Z) found the revised text clear, suggested RFC 8628 s5.4 protections for path (b) and that a Company MAY refuse at approval, and +1 to requiring both. These replies are on his proposal, not credits to him. No maintainer reply yet (checked 2026-11-27), issue still open, so status stays open with no outcome."
+      "notes": "Proposal he filed. JettNguyen replied 2026-11-20 and he answered 2026-11-21. On 2026-11-26 ayshsandu (Choreo Labs, implements Poppy in ThunderID #77) thanked him for pulling the issue together (issuecomment-7186053617) and suggested keeping CIMD as default with additional onboarding paths advertised in poppy.json (protected registration, portal pre-registration, organization IdP provisioning), offering to prototype. He replied (issuecomment-7198716952) crediting pirj, JettNguyen, hellohanchen, jpelaez-23blocks, ChuckJonas and h0ds, and said he would keep options 1 and 2 in scope and treat option 3 as a follow-up. JettNguyen (issuecomment-7198813648) said option 1 fits Archie and asked that a Company offering registration SHOULD offer option 1. He agreed (issuecomment-7202207510, 2026-11-26T20:01Z) and said he would hold the text changes until arya weighs in.On 2026-11-27 ayshsandu (issuecomment-7211161257, 06:02Z) agreed on option 1 as the SHOULD baseline with option 2 optional, said option 3 will be a separate issue he will open, noted option 1 needs no new poppy.json field (registration_endpoint, RFC 8414), and proposed two approval paths: (a) agents with a publisher identity, (b) agents with no public URL via a short code on the Company's page. He then posted a revised proposal (issuecomment-7224166415, 17:13Z) and edited the issue body with a section 'Revised proposal (Nov 27)': SHOULD support protected registration (RFC 7591) via registration_endpoint, both approval paths, portal pre-registration optional, organization-IdP provisioning out of scope. He credited ayshsandu, JettNguyen, pirj, hellohanchen, jpelaez-23blocks, and ChuckJonas / h0ds (#42), and deferred shape, scope and normative keywords to arya. Replies after that: pirj (issuecomment-7226447680, 19:21Z) prefers MUST support both paths; JettNguyen (issuecomment-7229364760, 22:29Z) +1 to requiring both, and asks for (b) if only one; lukefacesign (issuecomment-7229926899, 23:10Z) found the revised text clear, suggested RFC 8628 s5.4 protections for path (b) and that a Company MAY refuse at approval, and +1 to requiring both. These replies are on his proposal, not credits to him. No maintainer reply yet (checked 2026-11-27), issue still open, so status stays open with no outcome. On 2026-12-01 he commented (issuecomment-7301657980) responding to pirj, JettNguyen (7229364760) and lukefacesign (7229926899) on approval paths (a)/(b). Status unchanged."
+    },
+    {
+      "id": "ucp-contributors-pr-1",
+      "repo": "igrigorik/ucp-contributors",
+      "number": 1,
+      "thread_type": "pr",
+      "thread_title": "data: record ynachiket (Nachiket Torwekar) as independent",
+      "thread_url": "https://github.com/igrigorik/ucp-contributors/pull/1",
+      "thread_author": "ynachiket",
+      "role": "author",
+      "contribution_type": "authored_pr",
+      "contribution_urls": [
+        "https://github.com/igrigorik/ucp-contributors/pull/1"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-12-01",
+      "status": "merged",
+      "thread_state": "merged",
+      "outcome": "Contributor record for ynachiket (independent) merged into igrigorik/ucp-contributors.",
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [
+        "igrigorik"
+      ],
+      "topics": [
+        "contributors",
+        "attribution"
+      ],
+      "related": [],
+      "notes": "Data PR correcting his own contributor record (adds GitHub login and sets affiliation independent). Merged 2026-12-01T05:33Z."
     },
     {
       "id": "ucp-pr-1070",
@@ -595,52 +721,6 @@
       "notes": "Approved by him 2026-11-19 and by uddhav 2026-11-20; still open. gsmith85 approved 2026-11-25 (not mentioning him); still open."
     },
     {
-      "id": "ucp-pr-866",
-      "repo": "Universal-Commerce-Protocol/ucp",
-      "number": 866,
-      "thread_type": "pr",
-      "thread_title": "feat: feed capability for bulk catalog access",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/866",
-      "thread_author": "igrigorik",
-      "role": "reviewer",
-      "contribution_type": "review_approve",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#pullrequestreview-5947184123",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#discussion_r4606245057",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#discussion_r4606245065",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#pullrequestreview-5950052917",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#discussion_r4608563566",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/866#pullrequestreview-5959426495"
-      ],
-      "date_first": "2026-11-17",
-      "date_last": "2026-11-18",
-      "status": "adopted",
-      "thread_state": "open",
-      "outcome": "Bulk catalog feed spec now pins one consistent snapshot across feeds and composed feeds inherit the base feed filters (price filters in base currency).",
-      "adopted_in": [
-        "3b657f9f50dc60f7b84e32364da40846074187ce"
-      ],
-      "credited_by": [
-        "igrigorik"
-      ],
-      "collaborators_credited": [
-        "igrigorik"
-      ],
-      "maintainer_engagement": [
-        "damaz91",
-        "gsmith85",
-        "igrigorik",
-        "jamesandersen"
-      ],
-      "topics": [
-        "catalog",
-        "feeds",
-        "pricing"
-      ],
-      "related": [],
-      "notes": "He approved the PR 2026-11-18 after the commit. PR still open. Checked 2026-11-26: no new comment by czgroup found on this PR; latest others' activity (getscelto 2026-11-24, gsmith85 approval 2026-11-24) does not mention him."
-    },
-    {
       "id": "ucp-pr-1092",
       "repo": "Universal-Commerce-Protocol/ucp",
       "number": 1092,
@@ -712,52 +792,6 @@
       ],
       "related": [],
       "notes": "Added from sweep: one review (COMMENTED) on 2026-11-18 on authorized-retailer mark claims; no reply to it by other participants was found. On 2026-11-26 czgroup (not the PR author) replied on the thread (discussion_r4709545337, review 6075578520), citing his point that scope claims should be compared with identifiers the catalog already carries as the basis for a holder field on registrations. That is credit from a participant, not adoption by the author or a maintainer, so status stays open. His own activity dates are unchanged."
-    },
-    {
-      "id": "ucp-issue-1063",
-      "repo": "Universal-Commerce-Protocol/ucp",
-      "number": 1063,
-      "thread_type": "issue",
-      "thread_title": "[Proposal]: AP2 Mandates — signed, mandate-bound receipts for every charge and refund after checkout",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063",
-      "thread_author": "parag2507",
-      "role": "commenter",
-      "contribution_type": "comment",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6773886250",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6842617913",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6885714846",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6919466703",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6967415632"
-      ],
-      "date_first": "2026-11-10",
-      "date_last": "2026-11-18",
-      "status": "adopted",
-      "thread_state": "open",
-      "outcome": "Author folded his three signing rules and marketplace vectors 9-10 into the proposal, added a per-seller rule, credited him in the issue body, and invited him to own the conformance checks.",
-      "adopted_in": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6804401524",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6904594921",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6971999397",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109"
-      ],
-      "credited_by": [
-        "parag2507"
-      ],
-      "collaborators_credited": [],
-      "maintainer_engagement": [],
-      "topics": [
-        "payments",
-        "receipts",
-        "marketplace",
-        "ap2",
-        "conformance"
-      ],
-      "related": [
-        "ucp-pr-1109",
-        "ucp-conformance-pr-136"
-      ],
-      "notes": "Issue body states \"Marketplace vectors 9-10 were contributed by @ynachiket\"; Implementation History credits the 2026-11-11 and 2026-11-15 updates."
     },
     {
       "id": "poppy-pr-110",
@@ -907,35 +941,6 @@
         "ucp-pr-1072"
       ],
       "notes": "Added from sweep: comment recommending reuse of common/types/legal_identification.json from #1072."
-    },
-    {
-      "id": "ucp-contributors-pr-1",
-      "repo": "igrigorik/ucp-contributors",
-      "number": 1,
-      "thread_type": "pr",
-      "thread_title": "data: record ynachiket (Nachiket Torwekar) as independent",
-      "thread_url": "https://github.com/igrigorik/ucp-contributors/pull/1",
-      "thread_author": "ynachiket",
-      "role": "author",
-      "contribution_type": "authored_pr",
-      "contribution_urls": [
-        "https://github.com/igrigorik/ucp-contributors/pull/1"
-      ],
-      "date_first": "2026-11-17",
-      "date_last": "2026-11-17",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
-      "collaborators_credited": [],
-      "maintainer_engagement": [],
-      "topics": [
-        "contributors",
-        "attribution"
-      ],
-      "related": [],
-      "notes": "Data PR correcting his own contributor record (adds GitHub login and sets affiliation independent). No reviews or comments yet."
     },
     {
       "id": "ucp-pr-1081",
@@ -1306,7 +1311,7 @@
         "mandates"
       ],
       "related": [],
-      "notes": "Added from sweep: one cross-reference comment to #69. Later replies from others (vocalise issuecomment-7161528347 and getscelto issuecomment-7169059610, both 2026-11-25) continue the revision 4 discussion on AP2 v0.2 alignment and virtual_card; they do not mention him or his #69 cross-reference, so no credit recorded and his own activity dates are unchanged."
+      "notes": "Added from sweep: one cross-reference comment to #69. Later replies from others (vocalise issuecomment-7161528347 and getscelto issuecomment-7169059610, both 2026-11-25) continue the revision 4 discussion on AP2 v0.2 alignment and virtual_card; they do not mention him or his #69 cross-reference, so no credit recorded and his own activity dates are unchanged. Further replies from others on this thread (vocalise issuecomment-7237563947, getscelto issuecomment-7244126191, lukefacesign issuecomment-7247058764) do not credit him; his own activity dates are unchanged."
     },
     {
       "id": "ucp-samples-pr-90",
