@@ -4,7 +4,7 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-01T18:24:32-08:00",
+  "generated_at": "2026-12-03T12:48:37-08:00",
   "summary": {
     "total": 38,
     "by_contribution_type": {
@@ -36,6 +36,155 @@
     "merged_prs": 4
   },
   "contributions": [
+    {
+      "id": "poppy-issue-114",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 114,
+      "thread_type": "issue",
+      "thread_title": "1.1 proposal: let an agent register its own key with a Company, so identity doesn't need a public URL",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114",
+      "thread_author": "ynachiket",
+      "role": "proposer",
+      "contribution_type": "issue_opened",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7055226274",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7198716952",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7202207510",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7224166415",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7301657980",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7391748389"
+      ],
+      "date_first": "2026-11-18",
+      "date_last": "2026-12-03",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [
+        "ayshsandu"
+      ],
+      "collaborators_credited": [
+        "JettNguyen",
+        "ayshsandu",
+        "pirj",
+        "hellohanchen",
+        "jpelaez-23blocks",
+        "ChuckJonas",
+        "h0ds",
+        "lukefacesign"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "identity",
+        "keys",
+        "1.1"
+      ],
+      "related": [],
+      "notes": "Proposal he filed. JettNguyen replied 2026-11-20 and he answered 2026-11-21. On 2026-11-26 ayshsandu (Choreo Labs, implements Poppy in ThunderID #77) thanked him for pulling the issue together (issuecomment-7186053617) and suggested keeping CIMD as default with additional onboarding paths advertised in poppy.json (protected registration, portal pre-registration, organization IdP provisioning), offering to prototype. He replied (issuecomment-7198716952) crediting pirj, JettNguyen, hellohanchen, jpelaez-23blocks, ChuckJonas and h0ds, and said he would keep options 1 and 2 in scope and treat option 3 as a follow-up. JettNguyen (issuecomment-7198813648) said option 1 fits Archie and asked that a Company offering registration SHOULD offer option 1. He agreed (issuecomment-7202207510, 2026-11-26T20:01Z) and said he would hold the text changes until arya weighs in.On 2026-11-27 ayshsandu (issuecomment-7211161257, 06:02Z) agreed on option 1 as the SHOULD baseline with option 2 optional, said option 3 will be a separate issue he will open, noted option 1 needs no new poppy.json field (registration_endpoint, RFC 8414), and proposed two approval paths: (a) agents with a publisher identity, (b) agents with no public URL via a short code on the Company's page. He then posted a revised proposal (issuecomment-7224166415, 17:13Z) and edited the issue body with a section 'Revised proposal (Nov 27)': SHOULD support protected registration (RFC 7591) via registration_endpoint, both approval paths, portal pre-registration optional, organization-IdP provisioning out of scope. He credited ayshsandu, JettNguyen, pirj, hellohanchen, jpelaez-23blocks, and ChuckJonas / h0ds (#42), and deferred shape, scope and normative keywords to arya. Replies after that: pirj (issuecomment-7226447680, 19:21Z) prefers MUST support both paths; JettNguyen (issuecomment-7229364760, 22:29Z) +1 to requiring both, and asks for (b) if only one; lukefacesign (issuecomment-7229926899, 23:10Z) found the revised text clear, suggested RFC 8628 s5.4 protections for path (b) and that a Company MAY refuse at approval, and +1 to requiring both. These replies are on his proposal, not credits to him. No maintainer reply yet (checked 2026-11-27), issue still open, so status stays open with no outcome. On 2026-12-01 he commented (issuecomment-7301657980) responding to pirj, JettNguyen (7229364760) and lukefacesign (7229926899) on approval paths (a)/(b). Status unchanged. On 2026-12-03 (20:45Z) he commented (issuecomment-7391748389) pointing arya at the written-up 1.1 spec text on his fork: commit c0fd01e (c0fd01eb8300e264e297f8603fa3dc541cc0bbad) on ynachiket/personal-agent-protocol, branch feat/agent-key-registration-114 (compare: https://github.com/personal-agent-protocol/personal-agent-protocol/compare/main...ynachiket:personal-agent-protocol:feat/agent-key-registration-114?expand=1). He explained that upstream only lets collaborators open PRs, so he could not open one from the fork, and asked arya either to grant access so he can open it as a PR or to pull the commit in himself. He credited pirj, JettNguyen, ayshsandu, lukefacesign, hellohanchen and jpelaez-23blocks. No maintainer reply and no PR opened; status unchanged."
+    },
+    {
+      "id": "ucp-issue-1063",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1063,
+      "thread_type": "issue",
+      "thread_title": "[Proposal]: AP2 Mandates — signed, mandate-bound receipts for every charge and refund after checkout",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063",
+      "thread_author": "parag2507",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6773886250",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6842617913",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6885714846",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6919466703",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6967415632",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-7301795111",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-7384823487"
+      ],
+      "date_first": "2026-11-10",
+      "date_last": "2026-12-03",
+      "status": "adopted",
+      "thread_state": "open",
+      "outcome": "Author folded his three signing rules and marketplace vectors 9-10 into the proposal, added a per-seller rule, credited him in the issue body, and invited him to own the conformance checks.",
+      "adopted_in": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6804401524",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6904594921",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6971999397",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109"
+      ],
+      "credited_by": [
+        "parag2507"
+      ],
+      "collaborators_credited": [
+        "arjun2075",
+        "parag2507"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "payments",
+        "receipts",
+        "marketplace",
+        "ap2",
+        "conformance"
+      ],
+      "related": [
+        "ucp-pr-1109",
+        "ucp-conformance-pr-136"
+      ],
+      "notes": "Issue body states \"Marketplace vectors 9-10 were contributed by @ynachiket\"; Implementation History credits the 2026-11-11 and 2026-11-15 updates. On 2026-12-01 he replied to parag2507 (issuecomment-7301795111; context: parag2507 issuecomment-7301430055 added items in #1109 f76a64f, arian-gogani issuecomment-7285132998) that a processor-side fixture pair belongs in a separate follow-up PR and conformance#136 stays scoped to platform verification vectors. conformance#136 is still open. On 2026-12-03 he replied (issuecomment-7384823487, 16:25Z), thanking arjun2075 for the case and parag2507 for the outcome, and said the receipt_authorization_after_mandate_expiry vectors against c40b662 were pushed to conformance#136 as 448a67b."
+    },
+    {
+      "id": "ucp-conformance-pr-136",
+      "repo": "Universal-Commerce-Protocol/conformance",
+      "number": 136,
+      "thread_type": "pr",
+      "thread_title": "test(payments): add AP2 order receipt conformance vectors",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/conformance/pull/136",
+      "thread_author": "ynachiket",
+      "role": "author",
+      "contribution_type": "authored_pr",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7014386628",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7045222575",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7046365276",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7053696435",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7066204410",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7082126452",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7090385139",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7145284836",
+        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7149464570"
+      ],
+      "date_first": "2026-11-18",
+      "date_last": "2026-12-03",
+      "status": "draft",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [
+        "parag2507"
+      ],
+      "collaborators_credited": [
+        "parag2507",
+        "hheskihoran",
+        "Flyingmiata-droid"
+      ],
+      "maintainer_engagement": [
+        "damaz91"
+      ],
+      "topics": [
+        "conformance",
+        "payments",
+        "receipts",
+        "ap2"
+      ],
+      "related": [
+        "ucp-pr-1109",
+        "ucp-issue-1063"
+      ],
+      "notes": "Draft companion conformance PR for the receipt spec in ucp#1109. His 2026-11-23 comment states vectors follow ucp#1109 at c21cdc3, 223 tests pass, 2 skipped (live). hheskihoran independently ran the fixtures through a separate reader. parag2507 credited the conformance#136 points in ucp#1109 comments. Not merged. On 2026-11-24 Flyingmiata-droid independently re-ran 19 hand-built Stripe chains on 714f50b: 19/19 clean (issuecomment-7145284836); he thanked them in issuecomment-7149464570 (2026-11-25T01:21Z UTC). On 2026-12-03 (16:23Z) he pushed 448a67b (448a67bc1d55cd2d7ebedf1fe1574005dc58e1f7), 'test(ap2): add receipt_authorization_after_mandate_expiry per ucp#1109 c40b662', adding three vectors: a release then a re-authorization dated after a verified exp reports it; the same chain with no exp reports nothing; and an authorization_adjustment after exp (reported) next to a capture after exp (not checked). PR remains draft and open (head feat/ap2-receipt-vectors-1063)."
+    },
     {
       "id": "ucp-pr-866",
       "repo": "Universal-Commerce-Protocol/ucp",
@@ -82,98 +231,6 @@
       ],
       "related": [],
       "notes": "He approved the PR 2026-11-18 after the commit. PR still open. Checked 2026-11-26: no new comment by czgroup found on this PR; latest others' activity (getscelto 2026-11-24, gsmith85 approval 2026-11-24) does not mention him. On 2026-12-01 he commented (issuecomment-7320824856) thanking igrigorik for taking the currency-safety and composed-feed filter points in 3b657f9, and all reviewers and testers. PR still open."
-    },
-    {
-      "id": "ucp-issue-1063",
-      "repo": "Universal-Commerce-Protocol/ucp",
-      "number": 1063,
-      "thread_type": "issue",
-      "thread_title": "[Proposal]: AP2 Mandates — signed, mandate-bound receipts for every charge and refund after checkout",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063",
-      "thread_author": "parag2507",
-      "role": "commenter",
-      "contribution_type": "comment",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6773886250",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6842617913",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6885714846",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6919466703",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6967415632",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-7301795111"
-      ],
-      "date_first": "2026-11-10",
-      "date_last": "2026-12-01",
-      "status": "adopted",
-      "thread_state": "open",
-      "outcome": "Author folded his three signing rules and marketplace vectors 9-10 into the proposal, added a per-seller rule, credited him in the issue body, and invited him to own the conformance checks.",
-      "adopted_in": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6804401524",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6904594921",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1063#issuecomment-6971999397",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1109"
-      ],
-      "credited_by": [
-        "parag2507"
-      ],
-      "collaborators_credited": [],
-      "maintainer_engagement": [],
-      "topics": [
-        "payments",
-        "receipts",
-        "marketplace",
-        "ap2",
-        "conformance"
-      ],
-      "related": [
-        "ucp-pr-1109",
-        "ucp-conformance-pr-136"
-      ],
-      "notes": "Issue body states \"Marketplace vectors 9-10 were contributed by @ynachiket\"; Implementation History credits the 2026-11-11 and 2026-11-15 updates. On 2026-12-01 he replied to parag2507 (issuecomment-7301795111; context: parag2507 issuecomment-7301430055 added items in #1109 f76a64f, arian-gogani issuecomment-7285132998) that a processor-side fixture pair belongs in a separate follow-up PR and conformance#136 stays scoped to platform verification vectors. conformance#136 is still open."
-    },
-    {
-      "id": "poppy-issue-114",
-      "repo": "personal-agent-protocol/personal-agent-protocol",
-      "number": 114,
-      "thread_type": "issue",
-      "thread_title": "1.1 proposal: let an agent register its own key with a Company, so identity doesn't need a public URL",
-      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114",
-      "thread_author": "ynachiket",
-      "role": "proposer",
-      "contribution_type": "issue_opened",
-      "contribution_urls": [
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7055226274",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7198716952",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7202207510",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7224166415",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7301657980"
-      ],
-      "date_first": "2026-11-18",
-      "date_last": "2026-12-01",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [
-        "ayshsandu"
-      ],
-      "collaborators_credited": [
-        "JettNguyen",
-        "ayshsandu",
-        "pirj",
-        "hellohanchen",
-        "jpelaez-23blocks",
-        "ChuckJonas",
-        "h0ds"
-      ],
-      "maintainer_engagement": [],
-      "topics": [
-        "identity",
-        "keys",
-        "1.1"
-      ],
-      "related": [],
-      "notes": "Proposal he filed. JettNguyen replied 2026-11-20 and he answered 2026-11-21. On 2026-11-26 ayshsandu (Choreo Labs, implements Poppy in ThunderID #77) thanked him for pulling the issue together (issuecomment-7186053617) and suggested keeping CIMD as default with additional onboarding paths advertised in poppy.json (protected registration, portal pre-registration, organization IdP provisioning), offering to prototype. He replied (issuecomment-7198716952) crediting pirj, JettNguyen, hellohanchen, jpelaez-23blocks, ChuckJonas and h0ds, and said he would keep options 1 and 2 in scope and treat option 3 as a follow-up. JettNguyen (issuecomment-7198813648) said option 1 fits Archie and asked that a Company offering registration SHOULD offer option 1. He agreed (issuecomment-7202207510, 2026-11-26T20:01Z) and said he would hold the text changes until arya weighs in.On 2026-11-27 ayshsandu (issuecomment-7211161257, 06:02Z) agreed on option 1 as the SHOULD baseline with option 2 optional, said option 3 will be a separate issue he will open, noted option 1 needs no new poppy.json field (registration_endpoint, RFC 8414), and proposed two approval paths: (a) agents with a publisher identity, (b) agents with no public URL via a short code on the Company's page. He then posted a revised proposal (issuecomment-7224166415, 17:13Z) and edited the issue body with a section 'Revised proposal (Nov 27)': SHOULD support protected registration (RFC 7591) via registration_endpoint, both approval paths, portal pre-registration optional, organization-IdP provisioning out of scope. He credited ayshsandu, JettNguyen, pirj, hellohanchen, jpelaez-23blocks, and ChuckJonas / h0ds (#42), and deferred shape, scope and normative keywords to arya. Replies after that: pirj (issuecomment-7226447680, 19:21Z) prefers MUST support both paths; JettNguyen (issuecomment-7229364760, 22:29Z) +1 to requiring both, and asks for (b) if only one; lukefacesign (issuecomment-7229926899, 23:10Z) found the revised text clear, suggested RFC 8628 s5.4 protections for path (b) and that a Company MAY refuse at approval, and +1 to requiring both. These replies are on his proposal, not credits to him. No maintainer reply yet (checked 2026-11-27), issue still open, so status stays open with no outcome. On 2026-12-01 he commented (issuecomment-7301657980) responding to pirj, JettNguyen (7229364760) and lukefacesign (7229926899) on approval paths (a)/(b). Status unchanged."
     },
     {
       "id": "ucp-contributors-pr-1",
@@ -248,57 +305,6 @@
       ],
       "related": [],
       "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific). On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035509) agreeing to land #1070 as is and offering a follow-up PR or suggestion for pratham-bhatnagar's scoped MAY wording on importer defaults (pratham-bhatnagar, issuecomment-7149763461, had advised keeping it). No new replies after that. On 2026-11-26 (05:48Z) mangelmartinezfer-hue, who raised the as-sold boundary in review, commented (issuecomment-7183824814) that db5c18f4 is what they wanted and thanked jamesandersen, pratham-bhatnagar and him; this is not a new adoption of his points. PR still open."
-    },
-    {
-      "id": "ucp-conformance-pr-136",
-      "repo": "Universal-Commerce-Protocol/conformance",
-      "number": 136,
-      "thread_type": "pr",
-      "thread_title": "test(payments): add AP2 order receipt conformance vectors",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/conformance/pull/136",
-      "thread_author": "ynachiket",
-      "role": "author",
-      "contribution_type": "authored_pr",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7014386628",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7045222575",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7046365276",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7053696435",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7066204410",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7082126452",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7090385139",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7145284836",
-        "https://github.com/Universal-Commerce-Protocol/conformance/pull/136#issuecomment-7149464570"
-      ],
-      "date_first": "2026-11-18",
-      "date_last": "2026-11-25",
-      "status": "draft",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [
-        "parag2507"
-      ],
-      "collaborators_credited": [
-        "parag2507",
-        "hheskihoran",
-        "Flyingmiata-droid"
-      ],
-      "maintainer_engagement": [
-        "damaz91"
-      ],
-      "topics": [
-        "conformance",
-        "payments",
-        "receipts",
-        "ap2"
-      ],
-      "related": [
-        "ucp-pr-1109",
-        "ucp-issue-1063"
-      ],
-      "notes": "Draft companion conformance PR for the receipt spec in ucp#1109. His 2026-11-23 comment states vectors follow ucp#1109 at c21cdc3, 223 tests pass, 2 skipped (live). hheskihoran independently ran the fixtures through a separate reader. parag2507 credited the conformance#136 points in ucp#1109 comments. Not merged. On 2026-11-24 Flyingmiata-droid independently re-ran 19 hand-built Stripe chains on 714f50b: 19/19 clean (issuecomment-7145284836); he thanked them in issuecomment-7149464570 (2026-11-25T01:21Z UTC)."
     },
     {
       "id": "ucp-pr-1109",
