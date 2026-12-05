@@ -4,7 +4,7 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-03T12:48:37-08:00",
+  "generated_at": "2026-12-04T18:26:13-08:00",
   "summary": {
     "total": 38,
     "by_contribution_type": {
@@ -15,8 +15,8 @@
       "review_comment": 4
     },
     "by_status": {
-      "adopted": 9,
-      "open": 17,
+      "adopted": 10,
+      "open": 16,
       "merged": 4,
       "draft": 2,
       "closed": 4,
@@ -53,10 +53,11 @@
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7202207510",
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7224166415",
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7301657980",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7391748389"
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7391748389",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7428668737"
       ],
       "date_first": "2026-11-18",
-      "date_last": "2026-12-03",
+      "date_last": "2026-12-05",
       "status": "open",
       "thread_state": "open",
       "outcome": null,
@@ -81,7 +82,82 @@
         "1.1"
       ],
       "related": [],
-      "notes": "Proposal he filed. JettNguyen replied 2026-11-20 and he answered 2026-11-21. On 2026-11-26 ayshsandu (Choreo Labs, implements Poppy in ThunderID #77) thanked him for pulling the issue together (issuecomment-7186053617) and suggested keeping CIMD as default with additional onboarding paths advertised in poppy.json (protected registration, portal pre-registration, organization IdP provisioning), offering to prototype. He replied (issuecomment-7198716952) crediting pirj, JettNguyen, hellohanchen, jpelaez-23blocks, ChuckJonas and h0ds, and said he would keep options 1 and 2 in scope and treat option 3 as a follow-up. JettNguyen (issuecomment-7198813648) said option 1 fits Archie and asked that a Company offering registration SHOULD offer option 1. He agreed (issuecomment-7202207510, 2026-11-26T20:01Z) and said he would hold the text changes until arya weighs in.On 2026-11-27 ayshsandu (issuecomment-7211161257, 06:02Z) agreed on option 1 as the SHOULD baseline with option 2 optional, said option 3 will be a separate issue he will open, noted option 1 needs no new poppy.json field (registration_endpoint, RFC 8414), and proposed two approval paths: (a) agents with a publisher identity, (b) agents with no public URL via a short code on the Company's page. He then posted a revised proposal (issuecomment-7224166415, 17:13Z) and edited the issue body with a section 'Revised proposal (Nov 27)': SHOULD support protected registration (RFC 7591) via registration_endpoint, both approval paths, portal pre-registration optional, organization-IdP provisioning out of scope. He credited ayshsandu, JettNguyen, pirj, hellohanchen, jpelaez-23blocks, and ChuckJonas / h0ds (#42), and deferred shape, scope and normative keywords to arya. Replies after that: pirj (issuecomment-7226447680, 19:21Z) prefers MUST support both paths; JettNguyen (issuecomment-7229364760, 22:29Z) +1 to requiring both, and asks for (b) if only one; lukefacesign (issuecomment-7229926899, 23:10Z) found the revised text clear, suggested RFC 8628 s5.4 protections for path (b) and that a Company MAY refuse at approval, and +1 to requiring both. These replies are on his proposal, not credits to him. No maintainer reply yet (checked 2026-11-27), issue still open, so status stays open with no outcome. On 2026-12-01 he commented (issuecomment-7301657980) responding to pirj, JettNguyen (7229364760) and lukefacesign (7229926899) on approval paths (a)/(b). Status unchanged. On 2026-12-03 (20:45Z) he commented (issuecomment-7391748389) pointing arya at the written-up 1.1 spec text on his fork: commit c0fd01e (c0fd01eb8300e264e297f8603fa3dc541cc0bbad) on ynachiket/personal-agent-protocol, branch feat/agent-key-registration-114 (compare: https://github.com/personal-agent-protocol/personal-agent-protocol/compare/main...ynachiket:personal-agent-protocol:feat/agent-key-registration-114?expand=1). He explained that upstream only lets collaborators open PRs, so he could not open one from the fork, and asked arya either to grant access so he can open it as a PR or to pull the commit in himself. He credited pirj, JettNguyen, ayshsandu, lukefacesign, hellohanchen and jpelaez-23blocks. No maintainer reply and no PR opened; status unchanged."
+      "notes": "Proposal he filed. JettNguyen replied 2026-11-20 and he answered 2026-11-21. On 2026-11-26 ayshsandu (Choreo Labs, implements Poppy in ThunderID #77) thanked him for pulling the issue together (issuecomment-7186053617) and suggested keeping CIMD as default with additional onboarding paths advertised in poppy.json (protected registration, portal pre-registration, organization IdP provisioning), offering to prototype. He replied (issuecomment-7198716952) crediting pirj, JettNguyen, hellohanchen, jpelaez-23blocks, ChuckJonas and h0ds, and said he would keep options 1 and 2 in scope and treat option 3 as a follow-up. JettNguyen (issuecomment-7198813648) said option 1 fits Archie and asked that a Company offering registration SHOULD offer option 1. He agreed (issuecomment-7202207510, 2026-11-26T20:01Z) and said he would hold the text changes until arya weighs in.On 2026-11-27 ayshsandu (issuecomment-7211161257, 06:02Z) agreed on option 1 as the SHOULD baseline with option 2 optional, said option 3 will be a separate issue he will open, noted option 1 needs no new poppy.json field (registration_endpoint, RFC 8414), and proposed two approval paths: (a) agents with a publisher identity, (b) agents with no public URL via a short code on the Company's page. He then posted a revised proposal (issuecomment-7224166415, 17:13Z) and edited the issue body with a section 'Revised proposal (Nov 27)': SHOULD support protected registration (RFC 7591) via registration_endpoint, both approval paths, portal pre-registration optional, organization-IdP provisioning out of scope. He credited ayshsandu, JettNguyen, pirj, hellohanchen, jpelaez-23blocks, and ChuckJonas / h0ds (#42), and deferred shape, scope and normative keywords to arya. Replies after that: pirj (issuecomment-7226447680, 19:21Z) prefers MUST support both paths; JettNguyen (issuecomment-7229364760, 22:29Z) +1 to requiring both, and asks for (b) if only one; lukefacesign (issuecomment-7229926899, 23:10Z) found the revised text clear, suggested RFC 8628 s5.4 protections for path (b) and that a Company MAY refuse at approval, and +1 to requiring both. These replies are on his proposal, not credits to him. No maintainer reply yet (checked 2026-11-27), issue still open, so status stays open with no outcome. On 2026-12-01 he commented (issuecomment-7301657980) responding to pirj, JettNguyen (7229364760) and lukefacesign (7229926899) on approval paths (a)/(b). Status unchanged. On 2026-12-03 (20:45Z) he commented (issuecomment-7391748389) pointing arya at the written-up 1.1 spec text on his fork: commit c0fd01e (c0fd01eb8300e264e297f8603fa3dc541cc0bbad) on ynachiket/personal-agent-protocol, branch feat/agent-key-registration-114 (compare: https://github.com/personal-agent-protocol/personal-agent-protocol/compare/main...ynachiket:personal-agent-protocol:feat/agent-key-registration-114?expand=1). He explained that upstream only lets collaborators open PRs, so he could not open one from the fork, and asked arya either to grant access so he can open it as a PR or to pull the commit in himself. He credited pirj, JettNguyen, ayshsandu, lukefacesign, hellohanchen and jpelaez-23blocks. No maintainer reply and no PR opened; status unchanged. On 2026-12-04 JettNguyen (issuecomment-7424691204, 21:26Z) said the written-up text reads right and that making both paths a MUST is what they asked for, and asked that path 2's registration response carry user_code, verification_uri and interval (RFC 8628 s3.2) with the install polling for authorization_pending; this is feedback on his proposal, not a credit. On 2026-12-05 (00:49Z) he replied (issuecomment-7428668737), thanking JettNguyen, saying path 2 now uses the RFC 8628 shapes (user_code, verification_uri, interval, plus device_code and expires_in) with polling, and linking commit cbb81c192a3e614b9eb0f487ec238e0ae0ed98f0 on his fork; path 1's token handoff stays open. No maintainer reply and no PR opened; status unchanged."
+    },
+    {
+      "id": "poppy-issue-22",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 22,
+      "thread_type": "issue",
+      "thread_title": "Extensions proposal: Push notifications extension - let a Company tell the Personal Agent something happened",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22",
+      "thread_author": "RyanAmos",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-6955056479",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-6967416459",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7053696747",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7424332958"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-12-04",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [
+        "RyanAmos"
+      ],
+      "collaborators_credited": [
+        "getscelto"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "notifications",
+        "extensions",
+        "retail"
+      ],
+      "related": [],
+      "notes": "Added from sweep: three comments; ArielSmoliar referenced his subscription suggestions in a question to the author. On 2026-12-04 RyanAmos posted a revised proposal (issuecomment-7422820168, 20:05Z) and credited ynachiket by name in the change table: with ArielSmoliar and tryngl for rethinking filters and expiry, and with healdgar, JettNguyen and stevysmith for requiring RFC 8291 encryption. Later that day he commented (issuecomment-7424332958, 21:10Z) that the object reference reads right and asked to keep an optional expires_at on the subscription, since a signed-out subscription never ends otherwise. Replies from getscelto (7424285504) and JettNguyen (7424691582) are on the proposal, not credits to him. Status stays open; the proposal text, not his expires_at ask, is what RyanAmos adopted."
+    },
+    {
+      "id": "ucp-issue-957",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 957,
+      "thread_type": "issue",
+      "thread_title": "[Proposal]: Invoice (pay-by-invoice / bank transfer) payment instrument type",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/957",
+      "thread_author": "doejon",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/957#issuecomment-6956541433",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/957#issuecomment-7424333387"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-12-04",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "gbhuoo",
+        "KomalSrinivasan"
+      ],
+      "maintainer_engagement": [
+        "damaz91"
+      ],
+      "topics": [
+        "payments",
+        "invoice",
+        "tax-id"
+      ],
+      "related": [
+        "ucp-pr-1072"
+      ],
+      "notes": "Added from sweep: comment recommending reuse of common/types/legal_identification.json from #1072. On 2026-12-04 gbhuoo (issuecomment-7404462785) agreed with his #1072 reuse and proposed cn.uscc, and KomalSrinivasan (issuecomment-7406278985) proposed in.gstin; gbhuoo's comment names him as agreeing. He replied (issuecomment-7424333387, 21:10Z) agreeing both belong as entries in the #1072 legal_identification registry and asking williammacarini to add them. No maintainer reply; status unchanged."
     },
     {
       "id": "ucp-issue-1063",
@@ -183,7 +259,7 @@
         "ucp-pr-1109",
         "ucp-issue-1063"
       ],
-      "notes": "Draft companion conformance PR for the receipt spec in ucp#1109. His 2026-11-23 comment states vectors follow ucp#1109 at c21cdc3, 223 tests pass, 2 skipped (live). hheskihoran independently ran the fixtures through a separate reader. parag2507 credited the conformance#136 points in ucp#1109 comments. Not merged. On 2026-11-24 Flyingmiata-droid independently re-ran 19 hand-built Stripe chains on 714f50b: 19/19 clean (issuecomment-7145284836); he thanked them in issuecomment-7149464570 (2026-11-25T01:21Z UTC). On 2026-12-03 (16:23Z) he pushed 448a67b (448a67bc1d55cd2d7ebedf1fe1574005dc58e1f7), 'test(ap2): add receipt_authorization_after_mandate_expiry per ucp#1109 c40b662', adding three vectors: a release then a re-authorization dated after a verified exp reports it; the same chain with no exp reports nothing; and an authorization_adjustment after exp (reported) next to a capture after exp (not checked). PR remains draft and open (head feat/ap2-receipt-vectors-1063)."
+      "notes": "Draft companion conformance PR for the receipt spec in ucp#1109. His 2026-11-23 comment states vectors follow ucp#1109 at c21cdc3, 223 tests pass, 2 skipped (live). hheskihoran independently ran the fixtures through a separate reader. parag2507 credited the conformance#136 points in ucp#1109 comments. Not merged. On 2026-11-24 Flyingmiata-droid independently re-ran 19 hand-built Stripe chains on 714f50b: 19/19 clean (issuecomment-7145284836); he thanked them in issuecomment-7149464570 (2026-11-25T01:21Z UTC). On 2026-12-03 (16:23Z) he pushed 448a67b (448a67bc1d55cd2d7ebedf1fe1574005dc58e1f7), 'test(ap2): add receipt_authorization_after_mandate_expiry per ucp#1109 c40b662', adding three vectors: a release then a re-authorization dated after a verified exp reports it; the same chain with no exp reports nothing; and an authorization_adjustment after exp (reported) next to a capture after exp (not checked). PR remains draft and open (head feat/ap2-receipt-vectors-1063). On 2026-12-03 arian-gogani commented (issuecomment-7385247010) that a processor-reconciliation follow-up is up as conformance#174, branched from this PR's head; not a credit. PR remains draft and open at 448a67b."
     },
     {
       "id": "ucp-pr-866",
@@ -588,40 +664,6 @@
       "notes": "Five comments, last a draft guide update after getscelto worked example. No maintainer reply."
     },
     {
-      "id": "poppy-issue-22",
-      "repo": "personal-agent-protocol/personal-agent-protocol",
-      "number": 22,
-      "thread_type": "issue",
-      "thread_title": "Extensions proposal: Push notifications extension - let a Company tell the Personal Agent something happened",
-      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22",
-      "thread_author": "RyanAmos",
-      "role": "commenter",
-      "contribution_type": "comment",
-      "contribution_urls": [
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-6955056479",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-6967416459",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7053696747"
-      ],
-      "date_first": "2026-11-17",
-      "date_last": "2026-11-21",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
-      "collaborators_credited": [
-        "getscelto"
-      ],
-      "maintainer_engagement": [],
-      "topics": [
-        "notifications",
-        "extensions",
-        "retail"
-      ],
-      "related": [],
-      "notes": "Added from sweep: three comments; ArielSmoliar referenced his subscription suggestions in a question to the author."
-    },
-    {
       "id": "ucp-pr-1111",
       "repo": "Universal-Commerce-Protocol/ucp",
       "number": 1111,
@@ -690,7 +732,7 @@
         "ucp-pr-974",
         "Universal-Commerce-Protocol/ucp#1097"
       ],
-      "notes": "amithanda (Tech Council roster) opened a follow-up review comment on the search side of his point 1. No author change attributed to him is verified."
+      "notes": "amithanda (Tech Council roster) opened a follow-up review comment on the search side of his point 1. No author change attributed to him is verified. On 2026-12-04 igrigorik pushed follow-up commits and replied to amithanda, ynachiket, jamesandersen and gsmith85 (issuecomment-7425926140) that feedback was addressed; his review comments are not singled out and no change is attributed to him. PR still open."
     },
     {
       "id": "ucp-pr-1071",
@@ -724,7 +766,7 @@
         "options"
       ],
       "related": [],
-      "notes": "Approved by him 2026-11-19 and by uddhav 2026-11-20; still open. gsmith85 approved 2026-11-25 (not mentioning him); still open."
+      "notes": "Approved by him 2026-11-19 and by uddhav 2026-11-20; still open. gsmith85 approved 2026-11-25 (not mentioning him); still open. On 2026-12-03 the author (jamesandersen) pushed e450edf6 adding detail_product_option in response to a gsmith85 comment; it does not mention him. PR still open, no credit recorded."
     },
     {
       "id": "ucp-pr-1092",
@@ -897,56 +939,28 @@
       ],
       "date_first": "2026-11-17",
       "date_last": "2026-11-18",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
+      "status": "adopted",
+      "thread_state": "closed",
+      "outcome": "Maintainer closed the issue as completed on 2026-12-04, going with guide text instead of a new field: the draft 1.1 guides now advise Companies to name handled tasks in each agent.protocols description, and to return policy conditions rather than a summary and link.",
+      "adopted_in": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/107#issuecomment-7413961453"
+      ],
+      "credited_by": [
+        "arya"
+      ],
       "collaborators_credited": [
         "ArielSmoliar",
         "danieledinun"
       ],
-      "maintainer_engagement": [],
+      "maintainer_engagement": [
+        "arya"
+      ],
       "topics": [
         "discovery",
         "agent-selection"
       ],
       "related": [],
-      "notes": "Proposal he filed; community testing by ArielSmoliar and getscelto replies; no maintainer reply."
-    },
-    {
-      "id": "ucp-issue-957",
-      "repo": "Universal-Commerce-Protocol/ucp",
-      "number": 957,
-      "thread_type": "issue",
-      "thread_title": "[Proposal]: Invoice (pay-by-invoice / bank transfer) payment instrument type",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/957",
-      "thread_author": "doejon",
-      "role": "commenter",
-      "contribution_type": "comment",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/957#issuecomment-6956541433"
-      ],
-      "date_first": "2026-11-17",
-      "date_last": "2026-11-17",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
-      "collaborators_credited": [],
-      "maintainer_engagement": [
-        "damaz91"
-      ],
-      "topics": [
-        "payments",
-        "invoice",
-        "tax-id"
-      ],
-      "related": [
-        "ucp-pr-1072"
-      ],
-      "notes": "Added from sweep: comment recommending reuse of common/types/legal_identification.json from #1072."
+      "notes": "Proposal he filed; community testing by ArielSmoliar and getscelto replies; no maintainer reply. On 2026-12-04 arya (issuecomment-7413961453, 14:11Z) thanked ynachiket, ArielSmoliar and getscelto for the testing, said both result sets pointed to guide text rather than a new suggested_tasks field, linked the draft 1.1 guides sections (Conversations, Describing APIs), moved the point about generated ucp entries with no description to #91, and closed the issue (state_reason completed), inviting a reopen if labels help where descriptions cannot. His proposed field was not added; the guide text is the adopted outcome. His own activity dates are unchanged."
     },
     {
       "id": "ucp-pr-1081",
@@ -1037,7 +1051,7 @@
         "extensions"
       ],
       "related": [],
-      "notes": "igrigorik also commented on the thread; no reply from the Poppy maintainer."
+      "notes": "igrigorik also commented on the thread; no reply from the Poppy maintainer. Activity from others through 2026-12-04 (getscelto, piiiico, SayemW) concerns session verification traces; none mention him, and arya's 2026-12-04 note in #107 moved the generated ucp entries point to this thread. No credit recorded."
     },
     {
       "id": "ucp-pr-1072",
@@ -1317,7 +1331,7 @@
         "mandates"
       ],
       "related": [],
-      "notes": "Added from sweep: one cross-reference comment to #69. Later replies from others (vocalise issuecomment-7161528347 and getscelto issuecomment-7169059610, both 2026-11-25) continue the revision 4 discussion on AP2 v0.2 alignment and virtual_card; they do not mention him or his #69 cross-reference, so no credit recorded and his own activity dates are unchanged. Further replies from others on this thread (vocalise issuecomment-7237563947, getscelto issuecomment-7244126191, lukefacesign issuecomment-7247058764) do not credit him; his own activity dates are unchanged."
+      "notes": "Added from sweep: one cross-reference comment to #69. Later replies from others (vocalise issuecomment-7161528347 and getscelto issuecomment-7169059610, both 2026-11-25) continue the revision 4 discussion on AP2 v0.2 alignment and virtual_card; they do not mention him or his #69 cross-reference, so no credit recorded and his own activity dates are unchanged. Further replies from others on this thread (vocalise issuecomment-7237563947, getscelto issuecomment-7244126191, lukefacesign issuecomment-7247058764) do not credit him; his own activity dates are unchanged. Further getscelto reply on 2026-12-04 (issuecomment-7422051478) does not mention him; no credit recorded."
     },
     {
       "id": "ucp-samples-pr-90",
