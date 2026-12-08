@@ -4,33 +4,33 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-04T18:26:13-08:00",
+  "generated_at": "2026-12-07T18:38:00-08:00",
   "summary": {
     "total": 38,
     "by_contribution_type": {
-      "review_approve": 3,
-      "comment": 19,
       "issue_opened": 5,
+      "comment": 19,
+      "review_approve": 4,
       "authored_pr": 7,
-      "review_comment": 4
+      "review_comment": 3
     },
     "by_status": {
-      "adopted": 10,
       "open": 16,
-      "merged": 4,
+      "adopted": 10,
       "draft": 2,
+      "merged": 4,
       "closed": 4,
       "pending": 2
     },
     "by_thread_type": {
-      "pr": 22,
-      "issue": 16
+      "issue": 16,
+      "pr": 22
     },
     "by_repo": {
-      "Universal-Commerce-Protocol/ucp": 22,
       "personal-agent-protocol/personal-agent-protocol": 12,
-      "igrigorik/ucp-contributors": 1,
+      "Universal-Commerce-Protocol/ucp": 22,
       "Universal-Commerce-Protocol/conformance": 2,
+      "igrigorik/ucp-contributors": 1,
       "Universal-Commerce-Protocol/samples": 1
     },
     "merged_prs": 4
@@ -54,10 +54,11 @@
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7224166415",
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7301657980",
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7391748389",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7428668737"
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7428668737",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/114#issuecomment-7500685216"
       ],
       "date_first": "2026-11-18",
-      "date_last": "2026-12-05",
+      "date_last": "2026-12-08",
       "status": "open",
       "thread_state": "open",
       "outcome": null,
@@ -82,7 +83,7 @@
         "1.1"
       ],
       "related": [],
-      "notes": "Proposal he filed. JettNguyen replied 2026-11-20 and he answered 2026-11-21. On 2026-11-26 ayshsandu (Choreo Labs, implements Poppy in ThunderID #77) thanked him for pulling the issue together (issuecomment-7186053617) and suggested keeping CIMD as default with additional onboarding paths advertised in poppy.json (protected registration, portal pre-registration, organization IdP provisioning), offering to prototype. He replied (issuecomment-7198716952) crediting pirj, JettNguyen, hellohanchen, jpelaez-23blocks, ChuckJonas and h0ds, and said he would keep options 1 and 2 in scope and treat option 3 as a follow-up. JettNguyen (issuecomment-7198813648) said option 1 fits Archie and asked that a Company offering registration SHOULD offer option 1. He agreed (issuecomment-7202207510, 2026-11-26T20:01Z) and said he would hold the text changes until arya weighs in.On 2026-11-27 ayshsandu (issuecomment-7211161257, 06:02Z) agreed on option 1 as the SHOULD baseline with option 2 optional, said option 3 will be a separate issue he will open, noted option 1 needs no new poppy.json field (registration_endpoint, RFC 8414), and proposed two approval paths: (a) agents with a publisher identity, (b) agents with no public URL via a short code on the Company's page. He then posted a revised proposal (issuecomment-7224166415, 17:13Z) and edited the issue body with a section 'Revised proposal (Nov 27)': SHOULD support protected registration (RFC 7591) via registration_endpoint, both approval paths, portal pre-registration optional, organization-IdP provisioning out of scope. He credited ayshsandu, JettNguyen, pirj, hellohanchen, jpelaez-23blocks, and ChuckJonas / h0ds (#42), and deferred shape, scope and normative keywords to arya. Replies after that: pirj (issuecomment-7226447680, 19:21Z) prefers MUST support both paths; JettNguyen (issuecomment-7229364760, 22:29Z) +1 to requiring both, and asks for (b) if only one; lukefacesign (issuecomment-7229926899, 23:10Z) found the revised text clear, suggested RFC 8628 s5.4 protections for path (b) and that a Company MAY refuse at approval, and +1 to requiring both. These replies are on his proposal, not credits to him. No maintainer reply yet (checked 2026-11-27), issue still open, so status stays open with no outcome. On 2026-12-01 he commented (issuecomment-7301657980) responding to pirj, JettNguyen (7229364760) and lukefacesign (7229926899) on approval paths (a)/(b). Status unchanged. On 2026-12-03 (20:45Z) he commented (issuecomment-7391748389) pointing arya at the written-up 1.1 spec text on his fork: commit c0fd01e (c0fd01eb8300e264e297f8603fa3dc541cc0bbad) on ynachiket/personal-agent-protocol, branch feat/agent-key-registration-114 (compare: https://github.com/personal-agent-protocol/personal-agent-protocol/compare/main...ynachiket:personal-agent-protocol:feat/agent-key-registration-114?expand=1). He explained that upstream only lets collaborators open PRs, so he could not open one from the fork, and asked arya either to grant access so he can open it as a PR or to pull the commit in himself. He credited pirj, JettNguyen, ayshsandu, lukefacesign, hellohanchen and jpelaez-23blocks. No maintainer reply and no PR opened; status unchanged. On 2026-12-04 JettNguyen (issuecomment-7424691204, 21:26Z) said the written-up text reads right and that making both paths a MUST is what they asked for, and asked that path 2's registration response carry user_code, verification_uri and interval (RFC 8628 s3.2) with the install polling for authorization_pending; this is feedback on his proposal, not a credit. On 2026-12-05 (00:49Z) he replied (issuecomment-7428668737), thanking JettNguyen, saying path 2 now uses the RFC 8628 shapes (user_code, verification_uri, interval, plus device_code and expires_in) with polling, and linking commit cbb81c192a3e614b9eb0f487ec238e0ae0ed98f0 on his fork; path 1's token handoff stays open. No maintainer reply and no PR opened; status unchanged."
+      "notes": "Proposal he filed. JettNguyen replied 2026-11-20 and he answered 2026-11-21. On 2026-11-26 ayshsandu (Choreo Labs, implements Poppy in ThunderID #77) thanked him for pulling the issue together (issuecomment-7186053617) and suggested keeping CIMD as default with additional onboarding paths advertised in poppy.json (protected registration, portal pre-registration, organization IdP provisioning), offering to prototype. He replied (issuecomment-7198716952) crediting pirj, JettNguyen, hellohanchen, jpelaez-23blocks, ChuckJonas and h0ds, and said he would keep options 1 and 2 in scope and treat option 3 as a follow-up. JettNguyen (issuecomment-7198813648) said option 1 fits Archie and asked that a Company offering registration SHOULD offer option 1. He agreed (issuecomment-7202207510, 2026-11-26T20:01Z) and said he would hold the text changes until arya weighs in.On 2026-11-27 ayshsandu (issuecomment-7211161257, 06:02Z) agreed on option 1 as the SHOULD baseline with option 2 optional, said option 3 will be a separate issue he will open, noted option 1 needs no new poppy.json field (registration_endpoint, RFC 8414), and proposed two approval paths: (a) agents with a publisher identity, (b) agents with no public URL via a short code on the Company's page. He then posted a revised proposal (issuecomment-7224166415, 17:13Z) and edited the issue body with a section 'Revised proposal (Nov 27)': SHOULD support protected registration (RFC 7591) via registration_endpoint, both approval paths, portal pre-registration optional, organization-IdP provisioning out of scope. He credited ayshsandu, JettNguyen, pirj, hellohanchen, jpelaez-23blocks, and ChuckJonas / h0ds (#42), and deferred shape, scope and normative keywords to arya. Replies after that: pirj (issuecomment-7226447680, 19:21Z) prefers MUST support both paths; JettNguyen (issuecomment-7229364760, 22:29Z) +1 to requiring both, and asks for (b) if only one; lukefacesign (issuecomment-7229926899, 23:10Z) found the revised text clear, suggested RFC 8628 s5.4 protections for path (b) and that a Company MAY refuse at approval, and +1 to requiring both. These replies are on his proposal, not credits to him. No maintainer reply yet (checked 2026-11-27), issue still open, so status stays open with no outcome. On 2026-12-01 he commented (issuecomment-7301657980) responding to pirj, JettNguyen (7229364760) and lukefacesign (7229926899) on approval paths (a)/(b). Status unchanged. On 2026-12-03 (20:45Z) he commented (issuecomment-7391748389) pointing arya at the written-up 1.1 spec text on his fork: commit c0fd01e (c0fd01eb8300e264e297f8603fa3dc541cc0bbad) on ynachiket/personal-agent-protocol, branch feat/agent-key-registration-114 (compare: https://github.com/personal-agent-protocol/personal-agent-protocol/compare/main...ynachiket:personal-agent-protocol:feat/agent-key-registration-114?expand=1). He explained that upstream only lets collaborators open PRs, so he could not open one from the fork, and asked arya either to grant access so he can open it as a PR or to pull the commit in himself. He credited pirj, JettNguyen, ayshsandu, lukefacesign, hellohanchen and jpelaez-23blocks. No maintainer reply and no PR opened; status unchanged. On 2026-12-04 JettNguyen (issuecomment-7424691204, 21:26Z) said the written-up text reads right and that making both paths a MUST is what they asked for, and asked that path 2's registration response carry user_code, verification_uri and interval (RFC 8628 s3.2) with the install polling for authorization_pending; this is feedback on his proposal, not a credit. On 2026-12-05 (00:49Z) he replied (issuecomment-7428668737), thanking JettNguyen, saying path 2 now uses the RFC 8628 shapes (user_code, verification_uri, interval, plus device_code and expires_in) with polling, and linking commit cbb81c192a3e614b9eb0f487ec238e0ae0ed98f0 on his fork; path 1's token handoff stays open. No maintainer reply and no PR opened; status unchanged. On 2026-12-08 (00:26Z; 12-07 PT) hellohanchen gave production-company input on Q6/Q2 (issuecomment-7499530791) and he replied (issuecomment-7500685216) that he will list Ed25519 for install keys (Q6) and note rate-limiting by network address (Q2) in the open questions. No maintainer reply; status unchanged."
     },
     {
       "id": "poppy-issue-22",
@@ -98,19 +99,22 @@
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-6955056479",
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-6967416459",
         "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7053696747",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7424332958"
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7424332958",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7490402588"
       ],
       "date_first": "2026-11-17",
-      "date_last": "2026-12-04",
+      "date_last": "2026-12-07",
       "status": "open",
       "thread_state": "open",
       "outcome": null,
       "adopted_in": [],
       "credited_by": [
-        "RyanAmos"
+        "RyanAmos",
+        "JettNguyen"
       ],
       "collaborators_credited": [
-        "getscelto"
+        "getscelto",
+        "JettNguyen"
       ],
       "maintainer_engagement": [],
       "topics": [
@@ -119,7 +123,97 @@
         "retail"
       ],
       "related": [],
-      "notes": "Added from sweep: three comments; ArielSmoliar referenced his subscription suggestions in a question to the author. On 2026-12-04 RyanAmos posted a revised proposal (issuecomment-7422820168, 20:05Z) and credited ynachiket by name in the change table: with ArielSmoliar and tryngl for rethinking filters and expiry, and with healdgar, JettNguyen and stevysmith for requiring RFC 8291 encryption. Later that day he commented (issuecomment-7424332958, 21:10Z) that the object reference reads right and asked to keep an optional expires_at on the subscription, since a signed-out subscription never ends otherwise. Replies from getscelto (7424285504) and JettNguyen (7424691582) are on the proposal, not credits to him. Status stays open; the proposal text, not his expires_at ask, is what RyanAmos adopted."
+      "notes": "Added from sweep: three comments; ArielSmoliar referenced his subscription suggestions in a question to the author. On 2026-12-04 RyanAmos posted a revised proposal (issuecomment-7422820168, 20:05Z) and credited ynachiket by name in the change table: with ArielSmoliar and tryngl for rethinking filters and expiry, and with healdgar, JettNguyen and stevysmith for requiring RFC 8291 encryption. Later that day he commented (issuecomment-7424332958, 21:10Z) that the object reference reads right and asked to keep an optional expires_at on the subscription, since a signed-out subscription never ends otherwise. Replies from getscelto (7424285504) and JettNguyen (7424691582) are on the proposal, not credits to him. Status stays open; the proposal text, not his expires_at ask, is what RyanAmos adopted. On 2026-12-07 (17:28Z) he commented (issuecomment-7490402588) proposing section 2 wording: endpoint 'on the client_id's domain, or on any host if the Company issued the client_id'. JettNguyen (issuecomment-7494629928, 20:09Z) replied 'Thanks @ynachiket, that closes it for us' and asked RyanAmos to take his wording. That is credit, not adoption: the issue body section 2 still reads 'an HTTPS URL on the client_id's domain' (last body edit by RyanAmos 2026-12-04). Status stays open."
+    },
+    {
+      "id": "ucp-pr-1070",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1070,
+      "thread_type": "pr",
+      "thread_title": "feat(catalog): add variant condition",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070",
+      "thread_author": "jamesandersen",
+      "role": "reviewer",
+      "contribution_type": "review_approve",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#pullrequestreview-6032161606",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#issuecomment-7149464223",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#issuecomment-7152035509",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#issuecomment-7491735815"
+      ],
+      "date_first": "2026-11-24",
+      "date_last": "2026-12-07",
+      "status": "adopted",
+      "thread_state": "open",
+      "outcome": "Author carried his physical-goods guidance on the condition field into docs and schema description; missing condition stays \"not stated\".",
+      "adopted_in": [
+        "7dab7e6589def7d47f02f5517e5faf43bc9f6986",
+        "db5c18f4199de750b12c28b9a1bd4305e323bb4c"
+      ],
+      "credited_by": [
+        "jamesandersen"
+      ],
+      "collaborators_credited": [
+        "jamesandersen",
+        "pratham-bhatnagar",
+        "alex-jansen"
+      ],
+      "maintainer_engagement": [
+        "damaz91",
+        "igrigorik",
+        "jamesandersen"
+      ],
+      "topics": [
+        "catalog",
+        "condition"
+      ],
+      "related": [],
+      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific). On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035509) agreeing to land #1070 as is and offering a follow-up PR or suggestion for pratham-bhatnagar's scoped MAY wording on importer defaults (pratham-bhatnagar, issuecomment-7149763461, had advised keeping it). No new replies after that. On 2026-11-26 (05:48Z) mangelmartinezfer-hue, who raised the as-sold boundary in review, commented (issuecomment-7183824814) that db5c18f4 is what they wanted and thanked jamesandersen, pratham-bhatnagar and him; this is not a new adoption of his points. PR still open. On 2026-12-07 (18:18Z) he commented (issuecomment-7491735815) agreeing with igrigorik's review (pullrequestreview-6200291696, 2026-12-04, proposing condition as an array; it does not mention him) that condition should be an array of strings and a catalog filter, and thanked jamesandersen. This is not a credit or adoption of his points. PR still open."
+    },
+    {
+      "id": "ucp-pr-1104",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1104,
+      "thread_type": "pr",
+      "thread_title": "review(recommendations): policy-driven limits, messages on 200, point at the catalog contract",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104",
+      "thread_author": "igrigorik",
+      "role": "reviewer",
+      "contribution_type": "review_approve",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#pullrequestreview-5980845456",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#discussion_r4633184439",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#discussion_r4633184447",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#pullrequestreview-6207991672",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#discussion_r4820641365",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#pullrequestreview-6215346779",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#pullrequestreview-6227082524"
+      ],
+      "date_first": "2026-11-19",
+      "date_last": "2026-12-07",
+      "status": "open",
+      "thread_state": "merged",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "amithanda",
+        "igrigorik"
+      ],
+      "maintainer_engagement": [
+        "amithanda",
+        "igrigorik",
+        "jamesandersen"
+      ],
+      "topics": [
+        "catalog",
+        "recommendations"
+      ],
+      "related": [
+        "ucp-pr-974",
+        "Universal-Commerce-Protocol/ucp#1097"
+      ],
+      "notes": "amithanda (Tech Council roster) opened a follow-up review comment on the search side of his point 1. No author change attributed to him is verified. On 2026-12-04 igrigorik pushed follow-up commits and replied to amithanda, ynachiket, jamesandersen and gsmith85 (issuecomment-7425926140) that feedback was addressed; his review comments are not singled out and no change is attributed to him. PR still open. He approved 2026-12-06 (UTC; 12-05 PT, pullrequestreview-6207991672) with a non-blocking suggestion of a one-line Platform note on empty products. After amithanda traced a partial-drop edge case (discussion_r4820347768, pullrequestreview-6215045465; amithanda mentions his suggested sentence) he withdrew that wording on 2026-12-07 (discussion_r4820641365) and leaned toward ErrorResponse when no references remain. igrigorik (issuecomment-7485685345, 2026-12-07T14:46Z) addressed amithanda, kept dropped-reference outcomes on search_response, and promoted unsupported_reference, not_found and ambiguous_reference to MUST with a request-targeting path (recommendations.md rules 3-5). He re-approved 2026-12-07T18:18Z (pullrequestreview-6227082524), saying the MUST drop messages with path close the empty-products ambiguity he raised. igrigorik merged the PR 2026-12-07T21:44Z, merge commit cc9c1620ad65904d35a28c6d82fd1149aaf2b326. Status stays open: the merged text answers his concern, but neither igrigorik nor the other participants verifiably took a point of his (his suggested Platform sentence was withdrawn and not merged, and amithanda's ErrorResponse proposal was not taken either)."
     },
     {
       "id": "ucp-issue-957",
@@ -283,7 +377,7 @@
       "date_first": "2026-11-17",
       "date_last": "2026-12-01",
       "status": "adopted",
-      "thread_state": "open",
+      "thread_state": "merged",
       "outcome": "Bulk catalog feed spec now pins one consistent snapshot across feeds and composed feeds inherit the base feed filters (price filters in base currency).",
       "adopted_in": [
         "3b657f9f50dc60f7b84e32364da40846074187ce"
@@ -306,7 +400,7 @@
         "pricing"
       ],
       "related": [],
-      "notes": "He approved the PR 2026-11-18 after the commit. PR still open. Checked 2026-11-26: no new comment by czgroup found on this PR; latest others' activity (getscelto 2026-11-24, gsmith85 approval 2026-11-24) does not mention him. On 2026-12-01 he commented (issuecomment-7320824856) thanking igrigorik for taking the currency-safety and composed-feed filter points in 3b657f9, and all reviewers and testers. PR still open."
+      "notes": "He approved the PR 2026-11-18 after the commit. PR still open. Checked 2026-11-26: no new comment by czgroup found on this PR; latest others' activity (getscelto 2026-11-24, gsmith85 approval 2026-11-24) does not mention him. On 2026-12-01 he commented (issuecomment-7320824856) thanking igrigorik for taking the currency-safety and composed-feed filter points in 3b657f9, and all reviewers and testers. PR still open. PR merged 2026-12-01 by igrigorik, merge commit d4f28a0dc3005e3481b2650f58b27982cf9d02ff."
     },
     {
       "id": "ucp-contributors-pr-1",
@@ -338,49 +432,6 @@
       ],
       "related": [],
       "notes": "Data PR correcting his own contributor record (adds GitHub login and sets affiliation independent). Merged 2026-12-01T05:33Z."
-    },
-    {
-      "id": "ucp-pr-1070",
-      "repo": "Universal-Commerce-Protocol/ucp",
-      "number": 1070,
-      "thread_type": "pr",
-      "thread_title": "feat(catalog): add variant condition",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070",
-      "thread_author": "jamesandersen",
-      "role": "reviewer",
-      "contribution_type": "review_approve",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#pullrequestreview-6032161606",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#issuecomment-7149464223",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070#issuecomment-7152035509"
-      ],
-      "date_first": "2026-11-24",
-      "date_last": "2026-11-25",
-      "status": "adopted",
-      "thread_state": "open",
-      "outcome": "Author carried his physical-goods guidance on the condition field into docs and schema description; missing condition stays \"not stated\".",
-      "adopted_in": [
-        "7dab7e6589def7d47f02f5517e5faf43bc9f6986",
-        "db5c18f4199de750b12c28b9a1bd4305e323bb4c"
-      ],
-      "credited_by": [
-        "jamesandersen"
-      ],
-      "collaborators_credited": [
-        "jamesandersen",
-        "pratham-bhatnagar",
-        "alex-jansen"
-      ],
-      "maintainer_engagement": [
-        "damaz91",
-        "jamesandersen"
-      ],
-      "topics": [
-        "catalog",
-        "condition"
-      ],
-      "related": [],
-      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific). On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035509) agreeing to land #1070 as is and offering a follow-up PR or suggestion for pratham-bhatnagar's scoped MAY wording on importer defaults (pratham-bhatnagar, issuecomment-7149763461, had advised keeping it). No new replies after that. On 2026-11-26 (05:48Z) mangelmartinezfer-hue, who raised the as-sold boundary in review, commented (issuecomment-7183824814) that db5c18f4 is what they wanted and thanked jamesandersen, pratham-bhatnagar and him; this is not a new adoption of his points. PR still open."
     },
     {
       "id": "ucp-pr-1109",
@@ -697,44 +748,6 @@
       "notes": "Added from sweep: comment supporting gsmith85 on open-enumeration pattern and the extension token collision case."
     },
     {
-      "id": "ucp-pr-1104",
-      "repo": "Universal-Commerce-Protocol/ucp",
-      "number": 1104,
-      "thread_type": "pr",
-      "thread_title": "review(recommendations): policy-driven limits, messages on 200, point at the catalog contract",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104",
-      "thread_author": "igrigorik",
-      "role": "reviewer",
-      "contribution_type": "review_comment",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#pullrequestreview-5980845456",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#discussion_r4633184439",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1104#discussion_r4633184447"
-      ],
-      "date_first": "2026-11-19",
-      "date_last": "2026-11-19",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
-      "collaborators_credited": [],
-      "maintainer_engagement": [
-        "amithanda",
-        "igrigorik",
-        "jamesandersen"
-      ],
-      "topics": [
-        "catalog",
-        "recommendations"
-      ],
-      "related": [
-        "ucp-pr-974",
-        "Universal-Commerce-Protocol/ucp#1097"
-      ],
-      "notes": "amithanda (Tech Council roster) opened a follow-up review comment on the search side of his point 1. No author change attributed to him is verified. On 2026-12-04 igrigorik pushed follow-up commits and replied to amithanda, ynachiket, jamesandersen and gsmith85 (issuecomment-7425926140) that feedback was addressed; his review comments are not singled out and no change is attributed to him. PR still open."
-    },
-    {
       "id": "ucp-pr-1071",
       "repo": "Universal-Commerce-Protocol/ucp",
       "number": 1071,
@@ -857,7 +870,7 @@
       "date_first": "2026-11-18",
       "date_last": "2026-11-18",
       "status": "adopted",
-      "thread_state": "open",
+      "thread_state": "merged",
       "outcome": "Draft author took his four suggestions (including APIs tos_uri and a signed-out MCP catalog example).",
       "adopted_in": [],
       "credited_by": [
@@ -872,7 +885,7 @@
         "poppy.json"
       ],
       "related": [],
-      "notes": "PR is a draft by usikder; adoption stated in usikder comment 2026-11-20; no commit SHA cited."
+      "notes": "PR is a draft by usikder; adoption stated in usikder comment 2026-11-20; no commit SHA cited. PR merged 2026-12-02 by usikder, merge commit 39a3d17eedea702e5447e75c9e9f599e69dfa80b."
     },
     {
       "id": "poppy-issue-42",
