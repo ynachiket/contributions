@@ -4,31 +4,31 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-07T18:38:00-08:00",
+  "generated_at": "2026-12-08T18:45:00-08:00",
   "summary": {
-    "total": 38,
+    "total": 39,
     "by_contribution_type": {
+      "review_comment": 4,
       "issue_opened": 5,
       "comment": 19,
       "review_approve": 4,
-      "authored_pr": 7,
-      "review_comment": 3
+      "authored_pr": 7
     },
     "by_status": {
+      "pending": 3,
       "open": 16,
       "adopted": 10,
       "draft": 2,
       "merged": 4,
-      "closed": 4,
-      "pending": 2
+      "closed": 4
     },
     "by_thread_type": {
-      "issue": 16,
-      "pr": 22
+      "pr": 23,
+      "issue": 16
     },
     "by_repo": {
+      "Universal-Commerce-Protocol/ucp": 23,
       "personal-agent-protocol/personal-agent-protocol": 12,
-      "Universal-Commerce-Protocol/ucp": 22,
       "Universal-Commerce-Protocol/conformance": 2,
       "igrigorik/ucp-contributors": 1,
       "Universal-Commerce-Protocol/samples": 1
@@ -36,6 +36,42 @@
     "merged_prs": 4
   },
   "contributions": [
+    {
+      "id": "ucp-pr-1216",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1216,
+      "thread_type": "pr",
+      "thread_title": "feat!: revise `common.ask` for multipart + optional history; introduce Operator extension",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216",
+      "thread_author": "igrigorik",
+      "role": "reviewer",
+      "contribution_type": "review_comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#pullrequestreview-6252814883",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#discussion_r4850490007"
+      ],
+      "date_first": "2026-12-09",
+      "date_last": "2026-12-09",
+      "status": "pending",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "amithanda",
+        "getscelto"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "ask",
+        "operator",
+        "extensions"
+      ],
+      "related": [
+        "ucp-pr-1092"
+      ],
+      "notes": "PR opened by igrigorik 2026-12-09T00:25Z as the replacement for #1092. His review (COMMENTED, 2026-12-09T01:53Z, 5:53 PM PT on 2026-12-08) says it carries #1092 forward and closes the two points he raised there: a stable entry id shared by the immediate answer and the history read, and per-entry links[] with the resource GID in id. One inline comment on docs/specification/common/extensions/ask-operator.md asks whether the Business should keep expires_at ahead of a queued or active handoff, or send escalation_unavailable before it lapses (late-reply case from getscelto). No replies yet. Adoption not recorded: the PR body shares entry IDs between the immediate answer and the history read, but neither igrigorik nor another maintainer names him or says a point of his was taken; the closure claim is his own."
+    },
     {
       "id": "poppy-issue-114",
       "repo": "personal-agent-protocol/personal-agent-protocol",
@@ -168,7 +204,7 @@
         "condition"
       ],
       "related": [],
-      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific). On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035509) agreeing to land #1070 as is and offering a follow-up PR or suggestion for pratham-bhatnagar's scoped MAY wording on importer defaults (pratham-bhatnagar, issuecomment-7149763461, had advised keeping it). No new replies after that. On 2026-11-26 (05:48Z) mangelmartinezfer-hue, who raised the as-sold boundary in review, commented (issuecomment-7183824814) that db5c18f4 is what they wanted and thanked jamesandersen, pratham-bhatnagar and him; this is not a new adoption of his points. PR still open. On 2026-12-07 (18:18Z) he commented (issuecomment-7491735815) agreeing with igrigorik's review (pullrequestreview-6200291696, 2026-12-04, proposing condition as an array; it does not mention him) that condition should be an array of strings and a catalog filter, and thanked jamesandersen. This is not a credit or adoption of his points. PR still open."
+      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific). On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035509) agreeing to land #1070 as is and offering a follow-up PR or suggestion for pratham-bhatnagar's scoped MAY wording on importer defaults (pratham-bhatnagar, issuecomment-7149763461, had advised keeping it). No new replies after that. On 2026-11-26 (05:48Z) mangelmartinezfer-hue, who raised the as-sold boundary in review, commented (issuecomment-7183824814) that db5c18f4 is what they wanted and thanked jamesandersen, pratham-bhatnagar and him; this is not a new adoption of his points. PR still open. On 2026-12-07 (18:18Z) he commented (issuecomment-7491735815) agreeing with igrigorik's review (pullrequestreview-6200291696, 2026-12-04, proposing condition as an array; it does not mention him) that condition should be an array of strings and a catalog filter, and thanked jamesandersen. This is not a credit or adoption of his points. PR still open. On 2026-12-08 (04:47Z) pratham-bhatnagar (issuecomment-7506293335) wrote 'Agree with @ynachiket' on the `used` wording: with composition, `used` should only mean previously used, with refurbishment stated separately. This is agreement from another contributor, not a credit or adoption (no new commits), so credited_by is unchanged. PR still open."
     },
     {
       "id": "ucp-pr-1104",
@@ -251,7 +287,7 @@
       "related": [
         "ucp-pr-1072"
       ],
-      "notes": "Added from sweep: comment recommending reuse of common/types/legal_identification.json from #1072. On 2026-12-04 gbhuoo (issuecomment-7404462785) agreed with his #1072 reuse and proposed cn.uscc, and KomalSrinivasan (issuecomment-7406278985) proposed in.gstin; gbhuoo's comment names him as agreeing. He replied (issuecomment-7424333387, 21:10Z) agreeing both belong as entries in the #1072 legal_identification registry and asking williammacarini to add them. No maintainer reply; status unchanged."
+      "notes": "Added from sweep: comment recommending reuse of common/types/legal_identification.json from #1072. On 2026-12-04 gbhuoo (issuecomment-7404462785) agreed with his #1072 reuse and proposed cn.uscc, and KomalSrinivasan (issuecomment-7406278985) proposed in.gstin; gbhuoo's comment names him as agreeing. He replied (issuecomment-7424333387, 21:10Z) agreeing both belong as entries in the #1072 legal_identification registry and asking williammacarini to add them. No maintainer reply; status unchanged. On 2026-12-08 KomalSrinivasan referenced his #957 note on #1072 (issuecomment-7522318010) with proposed in.gstin text. No maintainer reply; status unchanged."
     },
     {
       "id": "ucp-issue-1063",
@@ -676,7 +712,7 @@
         "ucp-pr-1069",
         "ucp-pr-1020"
       ],
-      "notes": "Draft, stacked on #1069 (base is its branch; retarget to main after #1069 lands). Single new commit 56f698b on top of #1069's commits. Opened 2026-11-24T22:52Z after jamesandersen asked for a separate PR. Not merged."
+      "notes": "Draft, stacked on #1069 (base is its branch; retarget to main after #1069 lands). Single new commit 56f698b on top of #1069's commits. Opened 2026-11-24T22:52Z after jamesandersen asked for a separate PR. Not merged. On 2026-12-08 gsmith85 set the milestone to 2027-03-30. Still draft and open."
     },
     {
       "id": "poppy-issue-68",
@@ -818,8 +854,10 @@
         "operator",
         "extensions"
       ],
-      "related": [],
-      "notes": "Reply: https://github.com/Universal-Commerce-Protocol/ucp/pull/1092#issuecomment-6955956383"
+      "related": [
+        "ucp-pr-1216"
+      ],
+      "notes": "Reply: https://github.com/Universal-Commerce-Protocol/ucp/pull/1092#issuecomment-6955956383 On 2026-12-08 (PT afternoon) igrigorik commented (issuecomment-7535904963) 'Great feedback folks...' and opened #1216 to continue there; the comment does not name him. PR still open. Continued in ucp-pr-1216, where he reviewed on 2026-12-09 (UTC). No adoption recorded."
     },
     {
       "id": "ucp-pr-1020",
@@ -1104,7 +1142,7 @@
       "related": [
         "ucp-issue-957"
       ],
-      "notes": "The Page cites commit 2999106 for the first adoption; both 2999106 and 37a2916 resolve in the repo with identical message and timestamp, and the author comment cites 37a2916. PR still open. williammacarini also reused the type in ucp#957."
+      "notes": "The Page cites commit 2999106 for the first adoption; both 2999106 and 37a2916 resolve in the repo with identical message and timestamp, and the author comment cites 37a2916. PR still open. williammacarini also reused the type in ucp#957. On 2026-12-08 (15:46Z) KomalSrinivasan (issuecomment-7522318010) addressed williammacarini 'following ynachiket's note on #957' and proposed text for in.gstin entries, with gbhuoo's cn.uscc in the same registry list. No new commits on #1072; not an adoption of his points on this PR."
     },
     {
       "id": "poppy-issue-69",
