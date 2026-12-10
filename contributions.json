@@ -4,7 +4,7 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-08T18:45:00-08:00",
+  "generated_at": "2026-12-09T18:25:00-08:00",
   "summary": {
     "total": 39,
     "by_contribution_type": {
@@ -15,9 +15,9 @@
       "authored_pr": 7
     },
     "by_status": {
-      "pending": 3,
+      "pending": 2,
       "open": 16,
-      "adopted": 10,
+      "adopted": 11,
       "draft": 2,
       "merged": 4,
       "closed": 4
@@ -52,16 +52,21 @@
       ],
       "date_first": "2026-12-09",
       "date_last": "2026-12-09",
-      "status": "pending",
+      "status": "adopted",
       "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
+      "outcome": "igrigorik answered his inline expires_at question with 'Good flag, addressed' and a commit that tells the Business to account for support hours when setting expires_at and to recommend a not_found notice when a follow-up references an ID it can no longer resolve.",
+      "adopted_in": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#discussion_r4863655507",
+        "b1a7cf278782f6f3fbc3050cb3818c591ec31fac"
+      ],
       "credited_by": [],
       "collaborators_credited": [
         "amithanda",
         "getscelto"
       ],
-      "maintainer_engagement": [],
+      "maintainer_engagement": [
+        "igrigorik"
+      ],
       "topics": [
         "ask",
         "operator",
@@ -70,7 +75,49 @@
       "related": [
         "ucp-pr-1092"
       ],
-      "notes": "PR opened by igrigorik 2026-12-09T00:25Z as the replacement for #1092. His review (COMMENTED, 2026-12-09T01:53Z, 5:53 PM PT on 2026-12-08) says it carries #1092 forward and closes the two points he raised there: a stable entry id shared by the immediate answer and the history read, and per-entry links[] with the resource GID in id. One inline comment on docs/specification/common/extensions/ask-operator.md asks whether the Business should keep expires_at ahead of a queued or active handoff, or send escalation_unavailable before it lapses (late-reply case from getscelto). No replies yet. Adoption not recorded: the PR body shares entry IDs between the immediate answer and the history read, but neither igrigorik nor another maintainer names him or says a point of his was taken; the closure claim is his own."
+      "notes": "PR opened by igrigorik 2026-12-09T00:25Z as the replacement for #1092. His review (COMMENTED, 2026-12-09T01:53Z, 5:53 PM PT on 2026-12-08) says it carries #1092 forward and closes the two points he raised there: a stable entry id shared by the immediate answer and the history read, and per-entry links[] with the resource GID in id. One inline comment on docs/specification/common/extensions/ask-operator.md asks whether the Business should keep expires_at ahead of a queued or active handoff, or send escalation_unavailable before it lapses (late-reply case from getscelto). Adoption of the inline point: on 2026-12-09 (21:07Z) igrigorik replied on that thread (discussion_r4863655507) 'Good flag, addressed' and linked commit b1a7cf2 (docs/specification/common/extensions/ask-operator.md: account for operator availability when setting expiry). He also submitted a second, empty COMMENTED review (6269263521) with the reply; it is his, not Nachi's. The entry-ID and links[] closures from the first review are still not credited to Nachi: the PR body shares entry IDs, but nobody names him for them. frmoretto commented (issuecomment-7540424302, 2026-12-09T04:32Z) praising the split into entry model plus Operator and the 'a link to the order is a pointer, not a receipt' line; it is on the PR, not a credit to Nachi."
+    },
+    {
+      "id": "ucp-pr-1069",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1069,
+      "thread_type": "pr",
+      "thread_title": "feat(catalog): add product brand and variant mpn, clarify barcodes",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1069",
+      "thread_author": "jamesandersen",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1069#issuecomment-6859840168",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1069#issuecomment-7144866729",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1069#issuecomment-7559958347"
+      ],
+      "date_first": "2026-11-13",
+      "date_last": "2026-12-09",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": "Maintainer-author asked him to open his brand.url suggestion as a separate PR to keep this one light; he opened it as ucp#1154.",
+      "adopted_in": [],
+      "credited_by": [
+        "jamesandersen"
+      ],
+      "collaborators_credited": [
+        "jamesandersen"
+      ],
+      "maintainer_engagement": [
+        "damaz91",
+        "jamesandersen"
+      ],
+      "topics": [
+        "catalog",
+        "brand",
+        "barcodes"
+      ],
+      "related": [
+        "ucp-pr-1154",
+        "ucp-pr-1020"
+      ],
+      "notes": "On 2026-11-24 he asked jamesandersen whether to keep this PR as is and send brand.url separately (issuecomment-7144866729). jamesandersen's review at 2026-11-24T21:25Z thanked him for the brand.url suggestion (\"a good example of why brand is an object\") and asked him to open the separate PR; no commit adopting it here. Follow-up: ucp#1154 (draft). On 2026-12-09 (17:28Z) he commented (issuecomment-7559958347) asking jamesandersen whether brand has an Enhancement Proposal issue, since the contributing guide requires one for core schema fields and he found none (only #595, #682/#550 for context), and offering to file one covering this PR and #1154. Also linked from #1154 and #1101. No reply yet."
     },
     {
       "id": "poppy-issue-114",
@@ -159,7 +206,7 @@
         "retail"
       ],
       "related": [],
-      "notes": "Added from sweep: three comments; ArielSmoliar referenced his subscription suggestions in a question to the author. On 2026-12-04 RyanAmos posted a revised proposal (issuecomment-7422820168, 20:05Z) and credited ynachiket by name in the change table: with ArielSmoliar and tryngl for rethinking filters and expiry, and with healdgar, JettNguyen and stevysmith for requiring RFC 8291 encryption. Later that day he commented (issuecomment-7424332958, 21:10Z) that the object reference reads right and asked to keep an optional expires_at on the subscription, since a signed-out subscription never ends otherwise. Replies from getscelto (7424285504) and JettNguyen (7424691582) are on the proposal, not credits to him. Status stays open; the proposal text, not his expires_at ask, is what RyanAmos adopted. On 2026-12-07 (17:28Z) he commented (issuecomment-7490402588) proposing section 2 wording: endpoint 'on the client_id's domain, or on any host if the Company issued the client_id'. JettNguyen (issuecomment-7494629928, 20:09Z) replied 'Thanks @ynachiket, that closes it for us' and asked RyanAmos to take his wording. That is credit, not adoption: the issue body section 2 still reads 'an HTTPS URL on the client_id's domain' (last body edit by RyanAmos 2026-12-04). Status stays open."
+      "notes": "Added from sweep: three comments; ArielSmoliar referenced his subscription suggestions in a question to the author. On 2026-12-04 RyanAmos posted a revised proposal (issuecomment-7422820168, 20:05Z) and credited ynachiket by name in the change table: with ArielSmoliar and tryngl for rethinking filters and expiry, and with healdgar, JettNguyen and stevysmith for requiring RFC 8291 encryption. Later that day he commented (issuecomment-7424332958, 21:10Z) that the object reference reads right and asked to keep an optional expires_at on the subscription, since a signed-out subscription never ends otherwise. Replies from getscelto (7424285504) and JettNguyen (7424691582) are on the proposal, not credits to him. Status stays open; the proposal text, not his expires_at ask, is what RyanAmos adopted. On 2026-12-07 (17:28Z) he commented (issuecomment-7490402588) proposing section 2 wording: endpoint 'on the client_id's domain, or on any host if the Company issued the client_id'. JettNguyen (issuecomment-7494629928, 20:09Z) replied 'Thanks @ynachiket, that closes it for us' and asked RyanAmos to take his wording. That is credit, not adoption: the issue body section 2 still reads 'an HTTPS URL on the client_id's domain' (last body edit by RyanAmos 2026-12-04). Status stays open. 2026-12-09 (19:36Z) musawirali (issuecomment-7563381524) thanked getscelto for offering a catch-up read on the store endpoint and asked RyanAmos for a section 2 catch-up read plus poppy.disclosures.changed and poppy.terms.changed events; not addressed to ynachiket, no change."
     },
     {
       "id": "ucp-pr-1070",
@@ -287,7 +334,7 @@
       "related": [
         "ucp-pr-1072"
       ],
-      "notes": "Added from sweep: comment recommending reuse of common/types/legal_identification.json from #1072. On 2026-12-04 gbhuoo (issuecomment-7404462785) agreed with his #1072 reuse and proposed cn.uscc, and KomalSrinivasan (issuecomment-7406278985) proposed in.gstin; gbhuoo's comment names him as agreeing. He replied (issuecomment-7424333387, 21:10Z) agreeing both belong as entries in the #1072 legal_identification registry and asking williammacarini to add them. No maintainer reply; status unchanged. On 2026-12-08 KomalSrinivasan referenced his #957 note on #1072 (issuecomment-7522318010) with proposed in.gstin text. No maintainer reply; status unchanged."
+      "notes": "Added from sweep: comment recommending reuse of common/types/legal_identification.json from #1072. On 2026-12-04 gbhuoo (issuecomment-7404462785) agreed with his #1072 reuse and proposed cn.uscc, and KomalSrinivasan (issuecomment-7406278985) proposed in.gstin; gbhuoo's comment names him as agreeing. He replied (issuecomment-7424333387, 21:10Z) agreeing both belong as entries in the #1072 legal_identification registry and asking williammacarini to add them. No maintainer reply; status unchanged. On 2026-12-08 KomalSrinivasan referenced his #957 note on #1072 (issuecomment-7522318010) with proposed in.gstin text. No maintainer reply; status unchanged. 2026-12-09: williammacarini's commit 4eadb4a on #1072 added in.gstin, cn.uscc and it.codice_fiscale to the registry and credited him with frmoretto, KomalSrinivasan and gbhuoo (see ucp-pr-1072)."
     },
     {
       "id": "ucp-issue-1063",
@@ -592,47 +639,6 @@
       ],
       "related": [],
       "notes": "Added from sweep: comment backing the proposed split between payment handler kinds. On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035189) summarising the payment-action expiry rules pratham-bhatnagar and getscelto agreed (amount-bound action, expires_at, return to ready_for_complete, old action MUST NOT settle) and asked rosew and jose-adyen whether the deferred/pay-now split should land first. Those two had referred to his split (issuecomment-7149762664, issuecomment-7149965841), but neither credits him by name beyond that; no new replies after his comment."
-    },
-    {
-      "id": "ucp-pr-1069",
-      "repo": "Universal-Commerce-Protocol/ucp",
-      "number": 1069,
-      "thread_type": "pr",
-      "thread_title": "feat(catalog): add product brand and variant mpn, clarify barcodes",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1069",
-      "thread_author": "jamesandersen",
-      "role": "commenter",
-      "contribution_type": "comment",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1069#issuecomment-6859840168",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1069#issuecomment-7144866729"
-      ],
-      "date_first": "2026-11-13",
-      "date_last": "2026-11-24",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": "Maintainer-author asked him to open his brand.url suggestion as a separate PR to keep this one light; he opened it as ucp#1154.",
-      "adopted_in": [],
-      "credited_by": [
-        "jamesandersen"
-      ],
-      "collaborators_credited": [
-        "jamesandersen"
-      ],
-      "maintainer_engagement": [
-        "damaz91",
-        "jamesandersen"
-      ],
-      "topics": [
-        "catalog",
-        "brand",
-        "barcodes"
-      ],
-      "related": [
-        "ucp-pr-1154",
-        "ucp-pr-1020"
-      ],
-      "notes": "On 2026-11-24 he asked jamesandersen whether to keep this PR as is and send brand.url separately (issuecomment-7144866729). jamesandersen's review at 2026-11-24T21:25Z thanked him for the brand.url suggestion (\"a good example of why brand is an object\") and asked him to open the separate PR; no commit adopting it here. Follow-up: ucp#1154 (draft)."
     },
     {
       "id": "ucp-conformance-pr-130",
@@ -970,7 +976,7 @@
         "self-hosted"
       ],
       "related": [],
-      "notes": "Partial outcome. PS384 requirement came from the maintainer, not from him."
+      "notes": "Partial outcome. PS384 requirement came from the maintainer, not from him. 2026-12-09 (14:46Z) pirj replied (issuecomment-7554812400) to maielamin about IoT devices and trust; not addressed to ynachiket, no change."
     },
     {
       "id": "poppy-issue-107",
@@ -1126,7 +1132,8 @@
       "outcome": "Payer tax ID number became write-only, the identity shape was extracted as a shared type, and an optional masked last_digits hint (max 4 chars) was added.",
       "adopted_in": [
         "37a2916a8bcf542b9cdbb5f6bc0697dbbd19a1da",
-        "5cf8bdbd556aa1d1010a09e0e16337b579b3fa2e"
+        "5cf8bdbd556aa1d1010a09e0e16337b579b3fa2e",
+        "4eadb4a8ec5488ebb212872c74d62a1916f0623b"
       ],
       "credited_by": [
         "williammacarini"
@@ -1142,7 +1149,7 @@
       "related": [
         "ucp-issue-957"
       ],
-      "notes": "The Page cites commit 2999106 for the first adoption; both 2999106 and 37a2916 resolve in the repo with identical message and timestamp, and the author comment cites 37a2916. PR still open. williammacarini also reused the type in ucp#957. On 2026-12-08 (15:46Z) KomalSrinivasan (issuecomment-7522318010) addressed williammacarini 'following ynachiket's note on #957' and proposed text for in.gstin entries, with gbhuoo's cn.uscc in the same registry list. No new commits on #1072; not an adoption of his points on this PR."
+      "notes": "The Page cites commit 2999106 for the first adoption; both 2999106 and 37a2916 resolve in the repo with identical message and timestamp, and the author comment cites 37a2916. PR still open. williammacarini also reused the type in ucp#957. On 2026-12-08 (15:46Z) KomalSrinivasan (issuecomment-7522318010) addressed williammacarini 'following ynachiket's note on #957' and proposed text for in.gstin entries, with gbhuoo's cn.uscc in the same registry list. No new commits on #1072; not an adoption of his points on this PR. On 2026-12-09 (14:58Z) williammacarini (issuecomment-7555201433) thanked frmoretto, KomalSrinivasan, gbhuoo and ynachiket 'for pulling it together from #957' and said commit 4eadb4a adds it.codice_fiscale, in.gstin and cn.uscc to the non-exhaustive legal_identification.type list, adds checkout-docs text on one party holding several numbers of a type, and treats placeholder numbers (e.g. SAT's XAXX010101000) as no identification. The registry entries are the ones he asked to be added on #957; the GSTIN per-state wording is Komal's point. PR still open."
     },
     {
       "id": "poppy-issue-69",
