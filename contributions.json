@@ -4,18 +4,18 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-09T18:25:00-08:00",
+  "generated_at": "2026-12-14T18:23:04-08:00",
   "summary": {
-    "total": 39,
+    "total": 40,
     "by_contribution_type": {
       "review_comment": 4,
       "issue_opened": 5,
-      "comment": 19,
+      "comment": 20,
       "review_approve": 4,
       "authored_pr": 7
     },
     "by_status": {
-      "pending": 2,
+      "pending": 3,
       "open": 16,
       "adopted": 11,
       "draft": 2,
@@ -24,10 +24,10 @@
     },
     "by_thread_type": {
       "pr": 23,
-      "issue": 16
+      "issue": 17
     },
     "by_repo": {
-      "Universal-Commerce-Protocol/ucp": 23,
+      "Universal-Commerce-Protocol/ucp": 24,
       "personal-agent-protocol/personal-agent-protocol": 12,
       "Universal-Commerce-Protocol/conformance": 2,
       "igrigorik/ucp-contributors": 1,
@@ -48,10 +48,17 @@
       "contribution_type": "review_comment",
       "contribution_urls": [
         "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#pullrequestreview-6252814883",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#discussion_r4850490007"
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#discussion_r4850490007",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#pullrequestreview-6323785967",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#pullrequestreview-6323786168",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#pullrequestreview-6323786352",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#pullrequestreview-6323787909",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#discussion_r4907568169",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#discussion_r4907568389",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#discussion_r4907568530"
       ],
       "date_first": "2026-12-09",
-      "date_last": "2026-12-09",
+      "date_last": "2026-12-14",
       "status": "adopted",
       "thread_state": "open",
       "outcome": "igrigorik answered his inline expires_at question with 'Good flag, addressed' and a commit that tells the Business to account for support hours when setting expires_at and to recommend a not_found notice when a follow-up references an ID it can no longer resolve.",
@@ -75,7 +82,39 @@
       "related": [
         "ucp-pr-1092"
       ],
-      "notes": "PR opened by igrigorik 2026-12-09T00:25Z as the replacement for #1092. His review (COMMENTED, 2026-12-09T01:53Z, 5:53 PM PT on 2026-12-08) says it carries #1092 forward and closes the two points he raised there: a stable entry id shared by the immediate answer and the history read, and per-entry links[] with the resource GID in id. One inline comment on docs/specification/common/extensions/ask-operator.md asks whether the Business should keep expires_at ahead of a queued or active handoff, or send escalation_unavailable before it lapses (late-reply case from getscelto). Adoption of the inline point: on 2026-12-09 (21:07Z) igrigorik replied on that thread (discussion_r4863655507) 'Good flag, addressed' and linked commit b1a7cf2 (docs/specification/common/extensions/ask-operator.md: account for operator availability when setting expiry). He also submitted a second, empty COMMENTED review (6269263521) with the reply; it is his, not Nachi's. The entry-ID and links[] closures from the first review are still not credited to Nachi: the PR body shares entry IDs, but nobody names him for them. frmoretto commented (issuecomment-7540424302, 2026-12-09T04:32Z) praising the split into entry model plus Operator and the 'a link to the order is a pointer, not a receipt' line; it is on the PR, not a credit to Nachi."
+      "notes": "PR opened by igrigorik 2026-12-09T00:25Z as the replacement for #1092. His review (COMMENTED, 2026-12-09T01:53Z, 5:53 PM PT on 2026-12-08) says it carries #1092 forward and closes the two points he raised there: a stable entry id shared by the immediate answer and the history read, and per-entry links[] with the resource GID in id. One inline comment on docs/specification/common/extensions/ask-operator.md asks whether the Business should keep expires_at ahead of a queued or active handoff, or send escalation_unavailable before it lapses (late-reply case from getscelto). Adoption of the inline point: on 2026-12-09 (21:07Z) igrigorik replied on that thread (discussion_r4863655507) 'Good flag, addressed' and linked commit b1a7cf2 (docs/specification/common/extensions/ask-operator.md: account for operator availability when setting expiry). He also submitted a second, empty COMMENTED review (6269263521) with the reply; it is his, not Nachi's. The entry-ID and links[] closures from the first review are still not credited to Nachi: the PR body shares entry IDs, but nobody names him for them. frmoretto commented (issuecomment-7540424302, 2026-12-09T04:32Z) praising the split into entry model plus Operator and the 'a link to the order is a pointer, not a receipt' line; it is on the PR, not a credit to Nachi. On 2026-12-14 (02:03:58-02:04:17Z) he submitted a second review round (four COMMENTED reviews: 6323785967, 6323786168, 6323786352 carrying one inline comment each on docs/specification/common/extensions/ask-operator.md, and 6323787909 with the summary). Content: +1 to in_reply_to as an optional field on the Operator request (adding a refund-operator case with two open invitations), keeping the idempotency-key-to-id mapping past the 24h window while a handoff is still open (lost-ack retry), and sending a short agent-authored query after account linking rather than relying on a read as a resume signal; suggestions are SHOULD/MAY apart from one narrow MUST NOT against treating a reply as consent to a superseded offer. No reply or adoption yet."
+    },
+    {
+      "id": "ucp-issue-1232",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1232,
+      "thread_type": "issue",
+      "thread_title": "[Proposal]: Loyalty memberships capability: program discovery before buyer authentication",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/1232",
+      "thread_author": "leonardaronsonmeta",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1232#issuecomment-7685163387"
+      ],
+      "date_first": "2026-12-14",
+      "date_last": "2026-12-14",
+      "status": "pending",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "leonardaronsonmeta"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "loyalty",
+        "memberships",
+        "discovery"
+      ],
+      "related": [],
+      "notes": "On 2026-12-14 (02:04Z) he commented from the storefront side on the open questions of the proposed read-only dev.ucp.shopping.memberships capability: mark id Omitted on Loyalty Program and use the reverse-domain map key as the program identifier; add optional structured threshold fields next to description (precedent: amount.json, duration.json, payment_schedule.json); state that discovery does not imply membership or member pricing; make enrollment_conditions[].type an open string with examples. Cross-referenced #1009, #1004, #384/#1047, #1095. Only other comment is from ucp-automation[bot]; no reply yet."
     },
     {
       "id": "ucp-pr-1069",
