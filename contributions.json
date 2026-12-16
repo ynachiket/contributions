@@ -4,7 +4,7 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-14T18:23:04-08:00",
+  "generated_at": "2026-12-15T18:27:43-08:00",
   "summary": {
     "total": 40,
     "by_contribution_type": {
@@ -16,11 +16,11 @@
     },
     "by_status": {
       "pending": 3,
-      "open": 16,
+      "open": 15,
       "adopted": 11,
       "draft": 2,
       "merged": 4,
-      "closed": 4
+      "closed": 5
     },
     "by_thread_type": {
       "pr": 23,
@@ -882,8 +882,8 @@
       ],
       "date_first": "2026-11-14",
       "date_last": "2026-11-18",
-      "status": "open",
-      "thread_state": "open",
+      "status": "closed",
+      "thread_state": "closed",
       "outcome": "Author replied that links[] already covers the use case he raised and updated the example; no new field was added.",
       "adopted_in": [],
       "credited_by": [],
@@ -902,7 +902,7 @@
       "related": [
         "ucp-pr-1216"
       ],
-      "notes": "Reply: https://github.com/Universal-Commerce-Protocol/ucp/pull/1092#issuecomment-6955956383 On 2026-12-08 (PT afternoon) igrigorik commented (issuecomment-7535904963) 'Great feedback folks...' and opened #1216 to continue there; the comment does not name him. PR still open. Continued in ucp-pr-1216, where he reviewed on 2026-12-09 (UTC). No adoption recorded."
+      "notes": "Reply: https://github.com/Universal-Commerce-Protocol/ucp/pull/1092#issuecomment-6955956383 On 2026-12-08 (PT afternoon) igrigorik commented (issuecomment-7535904963) 'Great feedback folks...' and opened #1216 to continue there; the comment does not name him. Continued in ucp-pr-1216, where he reviewed on 2026-12-09 (UTC). On 2026-12-15 (18:54:43Z) igrigorik closed the PR unmerged (issuecomment-7746218235): 'Closing in favor of updated shape in #1216 — lets continue there.' The comment does not name him, so no credit. The work continues in #1216 (ucp-pr-1216). No adoption recorded in this thread; status closed to match the thread, as with ucp-pr-974. His own activity dates are unchanged."
     },
     {
       "id": "ucp-pr-1020",
