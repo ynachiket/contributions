@@ -4,7 +4,7 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-16T18:20:41-08:00",
+  "generated_at": "2026-12-17T18:25:04-08:00",
   "summary": {
     "total": 40,
     "by_contribution_type": {
@@ -58,13 +58,15 @@
         "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#discussion_r4907568530"
       ],
       "date_first": "2026-12-09",
-      "date_last": "2026-12-14",
+      "date_last": "2026-12-17",
       "status": "adopted",
       "thread_state": "open",
-      "outcome": "igrigorik answered his inline expires_at question with 'Good flag, addressed' and a commit that tells the Business to account for support hours when setting expires_at and to recommend a not_found notice when a follow-up references an ID it can no longer resolve.",
+      "outcome": "igrigorik answered his inline expires_at question with 'Good flag, addressed' and a commit that tells the Business to account for support hours when setting expires_at and to recommend a not_found notice when a follow-up references an ID it can no longer resolve. On 2026-12-17 igrigorik replied 'Addressed, ptal at latest version.' in the same inline thread where Nachi suggested the Platform send a short agent-authored query after account linking; commit 98be1c6 adds that to ask-operator.md.",
       "adopted_in": [
         "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#discussion_r4863655507",
-        "b1a7cf278782f6f3fbc3050cb3818c591ec31fac"
+        "b1a7cf278782f6f3fbc3050cb3818c591ec31fac",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1216#discussion_r4967182140",
+        "98be1c6f98964b22adc5e298e705b6d522e51288"
       ],
       "credited_by": [],
       "collaborators_credited": [
@@ -82,7 +84,47 @@
       "related": [
         "ucp-pr-1092"
       ],
-      "notes": "PR opened by igrigorik 2026-12-09T00:25Z as the replacement for #1092. His review (COMMENTED, 2026-12-09T01:53Z, 5:53 PM PT on 2026-12-08) says it carries #1092 forward and closes the two points he raised there: a stable entry id shared by the immediate answer and the history read, and per-entry links[] with the resource GID in id. One inline comment on docs/specification/common/extensions/ask-operator.md asks whether the Business should keep expires_at ahead of a queued or active handoff, or send escalation_unavailable before it lapses (late-reply case from getscelto). Adoption of the inline point: on 2026-12-09 (21:07Z) igrigorik replied on that thread (discussion_r4863655507) 'Good flag, addressed' and linked commit b1a7cf2 (docs/specification/common/extensions/ask-operator.md: account for operator availability when setting expiry). He also submitted a second, empty COMMENTED review (6269263521) with the reply; it is his, not Nachi's. The entry-ID and links[] closures from the first review are still not credited to Nachi: the PR body shares entry IDs, but nobody names him for them. frmoretto commented (issuecomment-7540424302, 2026-12-09T04:32Z) praising the split into entry model plus Operator and the 'a link to the order is a pointer, not a receipt' line; it is on the PR, not a credit to Nachi. On 2026-12-14 (02:03:58-02:04:17Z) he submitted a second review round (four COMMENTED reviews: 6323785967, 6323786168, 6323786352 carrying one inline comment each on docs/specification/common/extensions/ask-operator.md, and 6323787909 with the summary). Content: +1 to in_reply_to as an optional field on the Operator request (adding a refund-operator case with two open invitations), keeping the idempotency-key-to-id mapping past the 24h window while a handoff is still open (lost-ack retry), and sending a short agent-authored query after account linking rather than relying on a read as a resume signal; suggestions are SHOULD/MAY apart from one narrow MUST NOT against treating a reply as consent to a superseded offer. No reply or adoption yet."
+      "notes": "PR opened by igrigorik 2026-12-09T00:25Z as the replacement for #1092. His review (COMMENTED, 2026-12-09T01:53Z, 5:53 PM PT on 2026-12-08) says it carries #1092 forward and closes the two points he raised there: a stable entry id shared by the immediate answer and the history read, and per-entry links[] with the resource GID in id. One inline comment on docs/specification/common/extensions/ask-operator.md asks whether the Business should keep expires_at ahead of a queued or active handoff, or send escalation_unavailable before it lapses (late-reply case from getscelto). Adoption of the inline point: on 2026-12-09 (21:07Z) igrigorik replied on that thread (discussion_r4863655507) 'Good flag, addressed' and linked commit b1a7cf2 (docs/specification/common/extensions/ask-operator.md: account for operator availability when setting expiry). He also submitted a second, empty COMMENTED review (6269263521) with the reply; it is his, not Nachi's. The entry-ID and links[] closures from the first review are still not credited to Nachi: the PR body shares entry IDs, but nobody names him for them. frmoretto commented (issuecomment-7540424302, 2026-12-09T04:32Z) praising the split into entry model plus Operator and the 'a link to the order is a pointer, not a receipt' line; it is on the PR, not a credit to Nachi. On 2026-12-14 (02:03:58-02:04:17Z) he submitted a second review round (four COMMENTED reviews: 6323785967, 6323786168, 6323786352 carrying one inline comment each on docs/specification/common/extensions/ask-operator.md, and 6323787909 with the summary). Content: +1 to in_reply_to as an optional field on the Operator request (adding a refund-operator case with two open invitations), keeping the idempotency-key-to-id mapping past the 24h window while a handoff is still open (lost-ack retry), and sending a short agent-authored query after account linking rather than relying on a read as a resume signal; suggestions are SHOULD/MAY apart from one narrow MUST NOT against treating a reply as consent to a superseded offer.  Update 2026-12-17: igrigorik (18:33:21Z, discussion_r4967182140, review 6397711743) replied 'Addressed, ptal at latest version.' in jamesandersen's thread (root discussion_r4892888575), where James asked whether an authenticated read is enough to resume a handoff after the Buyer links their account and Nachi replied on 2026-12-14 (discussion_r4907568530) that the Platform SHOULD send an agent-authored query on the same conversation id. Commit 98be1c6 (17:45:32Z, 'separate support work from commerce authority') adds to ask-operator.md: 'A history read with the new credential shows what the caller can now read; it does not restart work. Instead, the Platform sends an agent-authored query on the same id with that credential'. Counted as an adoption of the account-linking point on content match; the reply is addressed to James's question and neither it nor igrigorik's summary comment (issuecomment-7816599164, 18:32:54Z, 'Thanks all', mentions follow-up commits on resuming history) names Nachi, so credited_by is unchanged. His in_reply_to and idempotency-retention points got no reply, and the commits since 2026-12-14 do not verifiably address them."
+    },
+    {
+      "id": "poppy-issue-22",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 22,
+      "thread_type": "issue",
+      "thread_title": "Extensions proposal: Push notifications extension - let a Company tell the Personal Agent something happened",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22",
+      "thread_author": "RyanAmos",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-6955056479",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-6967416459",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7053696747",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7424332958",
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7490402588"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-12-17",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [
+        "RyanAmos",
+        "JettNguyen"
+      ],
+      "collaborators_credited": [
+        "getscelto",
+        "JettNguyen"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "notifications",
+        "extensions",
+        "retail"
+      ],
+      "related": [],
+      "notes": "Added from sweep: three comments; ArielSmoliar referenced his subscription suggestions in a question to the author. On 2026-12-04 RyanAmos posted a revised proposal (issuecomment-7422820168, 20:05Z) and credited ynachiket by name in the change table: with ArielSmoliar and tryngl for rethinking filters and expiry, and with healdgar, JettNguyen and stevysmith for requiring RFC 8291 encryption. Later that day he commented (issuecomment-7424332958, 21:10Z) that the object reference reads right and asked to keep an optional expires_at on the subscription, since a signed-out subscription never ends otherwise. Replies from getscelto (7424285504) and JettNguyen (7424691582) are on the proposal, not credits to him. Status stays open; the proposal text, not his expires_at ask, is what RyanAmos adopted. On 2026-12-07 (17:28Z) he commented (issuecomment-7490402588) proposing section 2 wording: endpoint 'on the client_id's domain, or on any host if the Company issued the client_id'. JettNguyen (issuecomment-7494629928, 20:09Z) replied 'Thanks @ynachiket, that closes it for us' and asked RyanAmos to take his wording. That is credit, not adoption: the issue body section 2 still reads 'an HTTPS URL on the client_id's domain' (last body edit by RyanAmos 2026-12-04). Status stays open. 2026-12-09 (19:36Z) musawirali (issuecomment-7563381524) thanked getscelto for offering a catch-up read on the store endpoint and asked RyanAmos for a section 2 catch-up read plus poppy.disclosures.changed and poppy.terms.changed events; not addressed to ynachiket, no change. 2026-12-17 (20:25:24Z) RyanAmos commented (issuecomment-7819798442) mentioning ynachiket in two sections. On expires_at he wants to keep expiry with the agent, not add a field, and will say a subscription has no expiry (his 2026-12-04 expires_at ask is not taken). On the endpoint domain (with JettNguyen, tied to #114) he agreed and plans to word it 'an HTTPS URL. When the client_id is a URL, it MUST be on the client_id's domain.' He says he has not changed the proposal yet; the issue body (last edited 2026-12-04) section 2 still reads 'an HTTPS URL on the client_id's domain'. Planned wording is not adoption, so status stays open and adopted_in is empty. Later comments by silverstein (7819991595) and getscelto (7824275029) do not mention ynachiket."
     },
     {
       "id": "ucp-issue-1232",
@@ -206,46 +248,6 @@
       ],
       "related": [],
       "notes": "Proposal he filed. JettNguyen replied 2026-11-20 and he answered 2026-11-21. On 2026-11-26 ayshsandu (Choreo Labs, implements Poppy in ThunderID #77) thanked him for pulling the issue together (issuecomment-7186053617) and suggested keeping CIMD as default with additional onboarding paths advertised in poppy.json (protected registration, portal pre-registration, organization IdP provisioning), offering to prototype. He replied (issuecomment-7198716952) crediting pirj, JettNguyen, hellohanchen, jpelaez-23blocks, ChuckJonas and h0ds, and said he would keep options 1 and 2 in scope and treat option 3 as a follow-up. JettNguyen (issuecomment-7198813648) said option 1 fits Archie and asked that a Company offering registration SHOULD offer option 1. He agreed (issuecomment-7202207510, 2026-11-26T20:01Z) and said he would hold the text changes until arya weighs in.On 2026-11-27 ayshsandu (issuecomment-7211161257, 06:02Z) agreed on option 1 as the SHOULD baseline with option 2 optional, said option 3 will be a separate issue he will open, noted option 1 needs no new poppy.json field (registration_endpoint, RFC 8414), and proposed two approval paths: (a) agents with a publisher identity, (b) agents with no public URL via a short code on the Company's page. He then posted a revised proposal (issuecomment-7224166415, 17:13Z) and edited the issue body with a section 'Revised proposal (Nov 27)': SHOULD support protected registration (RFC 7591) via registration_endpoint, both approval paths, portal pre-registration optional, organization-IdP provisioning out of scope. He credited ayshsandu, JettNguyen, pirj, hellohanchen, jpelaez-23blocks, and ChuckJonas / h0ds (#42), and deferred shape, scope and normative keywords to arya. Replies after that: pirj (issuecomment-7226447680, 19:21Z) prefers MUST support both paths; JettNguyen (issuecomment-7229364760, 22:29Z) +1 to requiring both, and asks for (b) if only one; lukefacesign (issuecomment-7229926899, 23:10Z) found the revised text clear, suggested RFC 8628 s5.4 protections for path (b) and that a Company MAY refuse at approval, and +1 to requiring both. These replies are on his proposal, not credits to him. No maintainer reply yet (checked 2026-11-27), issue still open, so status stays open with no outcome. On 2026-12-01 he commented (issuecomment-7301657980) responding to pirj, JettNguyen (7229364760) and lukefacesign (7229926899) on approval paths (a)/(b). Status unchanged. On 2026-12-03 (20:45Z) he commented (issuecomment-7391748389) pointing arya at the written-up 1.1 spec text on his fork: commit c0fd01e (c0fd01eb8300e264e297f8603fa3dc541cc0bbad) on ynachiket/personal-agent-protocol, branch feat/agent-key-registration-114 (compare: https://github.com/personal-agent-protocol/personal-agent-protocol/compare/main...ynachiket:personal-agent-protocol:feat/agent-key-registration-114?expand=1). He explained that upstream only lets collaborators open PRs, so he could not open one from the fork, and asked arya either to grant access so he can open it as a PR or to pull the commit in himself. He credited pirj, JettNguyen, ayshsandu, lukefacesign, hellohanchen and jpelaez-23blocks. No maintainer reply and no PR opened; status unchanged. On 2026-12-04 JettNguyen (issuecomment-7424691204, 21:26Z) said the written-up text reads right and that making both paths a MUST is what they asked for, and asked that path 2's registration response carry user_code, verification_uri and interval (RFC 8628 s3.2) with the install polling for authorization_pending; this is feedback on his proposal, not a credit. On 2026-12-05 (00:49Z) he replied (issuecomment-7428668737), thanking JettNguyen, saying path 2 now uses the RFC 8628 shapes (user_code, verification_uri, interval, plus device_code and expires_in) with polling, and linking commit cbb81c192a3e614b9eb0f487ec238e0ae0ed98f0 on his fork; path 1's token handoff stays open. No maintainer reply and no PR opened; status unchanged. On 2026-12-08 (00:26Z; 12-07 PT) hellohanchen gave production-company input on Q6/Q2 (issuecomment-7499530791) and he replied (issuecomment-7500685216) that he will list Ed25519 for install keys (Q6) and note rate-limiting by network address (Q2) in the open questions. No maintainer reply; status unchanged."
-    },
-    {
-      "id": "poppy-issue-22",
-      "repo": "personal-agent-protocol/personal-agent-protocol",
-      "number": 22,
-      "thread_type": "issue",
-      "thread_title": "Extensions proposal: Push notifications extension - let a Company tell the Personal Agent something happened",
-      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22",
-      "thread_author": "RyanAmos",
-      "role": "commenter",
-      "contribution_type": "comment",
-      "contribution_urls": [
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-6955056479",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-6967416459",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7053696747",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7424332958",
-        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7490402588"
-      ],
-      "date_first": "2026-11-17",
-      "date_last": "2026-12-07",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [
-        "RyanAmos",
-        "JettNguyen"
-      ],
-      "collaborators_credited": [
-        "getscelto",
-        "JettNguyen"
-      ],
-      "maintainer_engagement": [],
-      "topics": [
-        "notifications",
-        "extensions",
-        "retail"
-      ],
-      "related": [],
-      "notes": "Added from sweep: three comments; ArielSmoliar referenced his subscription suggestions in a question to the author. On 2026-12-04 RyanAmos posted a revised proposal (issuecomment-7422820168, 20:05Z) and credited ynachiket by name in the change table: with ArielSmoliar and tryngl for rethinking filters and expiry, and with healdgar, JettNguyen and stevysmith for requiring RFC 8291 encryption. Later that day he commented (issuecomment-7424332958, 21:10Z) that the object reference reads right and asked to keep an optional expires_at on the subscription, since a signed-out subscription never ends otherwise. Replies from getscelto (7424285504) and JettNguyen (7424691582) are on the proposal, not credits to him. Status stays open; the proposal text, not his expires_at ask, is what RyanAmos adopted. On 2026-12-07 (17:28Z) he commented (issuecomment-7490402588) proposing section 2 wording: endpoint 'on the client_id's domain, or on any host if the Company issued the client_id'. JettNguyen (issuecomment-7494629928, 20:09Z) replied 'Thanks @ynachiket, that closes it for us' and asked RyanAmos to take his wording. That is credit, not adoption: the issue body section 2 still reads 'an HTTPS URL on the client_id's domain' (last body edit by RyanAmos 2026-12-04). Status stays open. 2026-12-09 (19:36Z) musawirali (issuecomment-7563381524) thanked getscelto for offering a catch-up read on the store endpoint and asked RyanAmos for a section 2 catch-up read plus poppy.disclosures.changed and poppy.terms.changed events; not addressed to ynachiket, no change."
     },
     {
       "id": "ucp-pr-1070",
