@@ -4,31 +4,31 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-17T18:25:04-08:00",
+  "generated_at": "2026-12-18T18:23:04-08:00",
   "summary": {
-    "total": 40,
+    "total": 42,
     "by_contribution_type": {
+      "comment": 22,
       "review_comment": 4,
       "issue_opened": 5,
-      "comment": 20,
       "review_approve": 4,
       "authored_pr": 7
     },
     "by_status": {
-      "pending": 3,
-      "open": 15,
+      "pending": 5,
       "adopted": 11,
+      "open": 15,
       "draft": 2,
       "merged": 4,
       "closed": 5
     },
     "by_thread_type": {
-      "pr": 23,
+      "pr": 25,
       "issue": 17
     },
     "by_repo": {
-      "Universal-Commerce-Protocol/ucp": 24,
-      "personal-agent-protocol/personal-agent-protocol": 12,
+      "Universal-Commerce-Protocol/ucp": 25,
+      "personal-agent-protocol/personal-agent-protocol": 13,
       "Universal-Commerce-Protocol/conformance": 2,
       "igrigorik/ucp-contributors": 1,
       "Universal-Commerce-Protocol/samples": 1
@@ -36,6 +36,70 @@
     "merged_prs": 4
   },
   "contributions": [
+    {
+      "id": "ucp-pr-1261",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1261,
+      "thread_type": "pr",
+      "thread_title": "feat(identity-linking): add browser sessions",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1261",
+      "thread_author": "gsmith85",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1261#issuecomment-7848394238"
+      ],
+      "date_first": "2026-12-18",
+      "date_last": "2026-12-18",
+      "status": "pending",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "gsmith85"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "identity-linking",
+        "browser-sessions",
+        "csrf",
+        "origin-checks"
+      ],
+      "related": [],
+      "notes": "On 2026-12-18 (17:36Z) he commented with two gaps: (1) Step 3 has no normative Origin / Sec-Fetch-Site check (SameSite is same-site, not same-origin, so a sibling subdomain could POST with the __Host-ucp_bsc binding cookie); suggested MUST reject when Origin is absent, null or not the endpoint origin, and SHOULD reject when Sec-Fetch-Site is present and not same-origin, following the existing consume-and-clear failure rules; (2) split-origin storefronts: 'Origin checks (platforms)' can only confirm designation from the profile origin, permalink config.endpoint origin or a continue_url origin, so a www origin may not be confirmable; asked gsmith85 whether split-origin designation is intentionally deferred and offered to draft wording. No reply on the conversation yet; later inline review comments by jingyli and a review cover other points and do not mention him. No commits since his comment."
+    },
+    {
+      "id": "poppy-pr-153",
+      "repo": "personal-agent-protocol/personal-agent-protocol",
+      "number": 153,
+      "thread_type": "pr",
+      "thread_title": "Implementation feedback endpoint (draft 1.1, section 3.5)",
+      "thread_url": "https://github.com/personal-agent-protocol/personal-agent-protocol/pull/153",
+      "thread_author": "arya",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/pull/153#issuecomment-7848390751"
+      ],
+      "date_first": "2026-12-18",
+      "date_last": "2026-12-18",
+      "status": "pending",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [],
+      "maintainer_engagement": [],
+      "topics": [
+        "feedback-endpoint",
+        "interop",
+        "jwt",
+        "verification"
+      ],
+      "related": [],
+      "notes": "On 2026-12-18 (17:36Z) he commented with two section 3.5 interop gaps: (1) deferred verification vs the 5-minute exp: a Company that returns 202 and verifies later should check exp against receipt time and keep that time; (2) aud on a shared provider endpoint: a shared endpoint MUST check that aud identifies a Company it serves before routing or attributing, and MAY reject with invalid_request (400). Later comments by getscelto and ybkim95 raise other points and do not mention or reply to him. No commits since his comment (last commit 8175bf9 at 13:22Z, before it)."
+    },
     {
       "id": "ucp-pr-1216",
       "repo": "Universal-Commerce-Protocol/ucp",
@@ -359,7 +423,10 @@
       "thread_state": "open",
       "outcome": null,
       "adopted_in": [],
-      "credited_by": [],
+      "credited_by": [
+        "AlexBerdonces",
+        "privilegemendes"
+      ],
       "collaborators_credited": [
         "gbhuoo",
         "KomalSrinivasan"
@@ -375,7 +442,7 @@
       "related": [
         "ucp-pr-1072"
       ],
-      "notes": "Added from sweep: comment recommending reuse of common/types/legal_identification.json from #1072. On 2026-12-04 gbhuoo (issuecomment-7404462785) agreed with his #1072 reuse and proposed cn.uscc, and KomalSrinivasan (issuecomment-7406278985) proposed in.gstin; gbhuoo's comment names him as agreeing. He replied (issuecomment-7424333387, 21:10Z) agreeing both belong as entries in the #1072 legal_identification registry and asking williammacarini to add them. No maintainer reply; status unchanged. On 2026-12-08 KomalSrinivasan referenced his #957 note on #1072 (issuecomment-7522318010) with proposed in.gstin text. No maintainer reply; status unchanged. 2026-12-09: williammacarini's commit 4eadb4a on #1072 added in.gstin, cn.uscc and it.codice_fiscale to the registry and credited him with frmoretto, KomalSrinivasan and gbhuoo (see ucp-pr-1072)."
+      "notes": "Added from sweep: comment recommending reuse of common/types/legal_identification.json from #1072. On 2026-12-04 gbhuoo (issuecomment-7404462785) agreed with his #1072 reuse and proposed cn.uscc, and KomalSrinivasan (issuecomment-7406278985) proposed in.gstin; gbhuoo's comment names him as agreeing. He replied (issuecomment-7424333387, 21:10Z) agreeing both belong as entries in the #1072 legal_identification registry and asking williammacarini to add them. No maintainer reply; status unchanged. On 2026-12-08 KomalSrinivasan referenced his #957 note on #1072 (issuecomment-7522318010) with proposed in.gstin text. No maintainer reply; status unchanged. 2026-12-09: williammacarini's commit 4eadb4a on #1072 added in.gstin, cn.uscc and it.codice_fiscale to the registry and credited him with frmoretto, KomalSrinivasan and gbhuoo (see ucp-pr-1072). On 2026-12-18 AlexBerdonces (issuecomment-7838592455, 11:09Z) and privilegemendes (issuecomment-7843376470, 14:29Z) credited him for suggesting legal_identification (#1072) for the bill-to party, in discussion of a future shared bill-to type across Checkout, Order and Booking. Neither is a maintainer or the thread author and nothing is merged; status and outcome unchanged."
     },
     {
       "id": "ucp-issue-1063",
