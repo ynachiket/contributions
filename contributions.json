@@ -4,7 +4,7 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-18T18:23:04-08:00",
+  "generated_at": "2026-12-21T18:24:09-08:00",
   "summary": {
     "total": 42,
     "by_contribution_type": {
@@ -15,9 +15,9 @@
       "authored_pr": 7
     },
     "by_status": {
-      "pending": 5,
-      "adopted": 11,
-      "open": 15,
+      "adopted": 14,
+      "pending": 4,
+      "open": 13,
       "draft": 2,
       "merged": 4,
       "closed": 5
@@ -51,11 +51,16 @@
       ],
       "date_first": "2026-12-18",
       "date_last": "2026-12-18",
-      "status": "pending",
+      "status": "adopted",
       "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
+      "outcome": "Author adopted his Step 3 Origin point as defense-in-depth: Referrer-Policy: same-origin promoted to MUST in Step 1 and a Step 3 precondition added to reject absent, null or cross-origin Origin; split-origin designation deferred.",
+      "adopted_in": [
+        "6d5fb71353377d890a9439742901d7203a15aa18",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1261#issuecomment-7907097499"
+      ],
+      "credited_by": [
+        "gsmith85"
+      ],
       "collaborators_credited": [
         "gsmith85"
       ],
@@ -67,7 +72,7 @@
         "origin-checks"
       ],
       "related": [],
-      "notes": "On 2026-12-18 (17:36Z) he commented with two gaps: (1) Step 3 has no normative Origin / Sec-Fetch-Site check (SameSite is same-site, not same-origin, so a sibling subdomain could POST with the __Host-ucp_bsc binding cookie); suggested MUST reject when Origin is absent, null or not the endpoint origin, and SHOULD reject when Sec-Fetch-Site is present and not same-origin, following the existing consume-and-clear failure rules; (2) split-origin storefronts: 'Origin checks (platforms)' can only confirm designation from the profile origin, permalink config.endpoint origin or a continue_url origin, so a www origin may not be confirmable; asked gsmith85 whether split-origin designation is intentionally deferred and offered to draft wording. No reply on the conversation yet; later inline review comments by jingyli and a review cover other points and do not mention him. No commits since his comment."
+      "notes": "On 2026-12-18 (17:36Z) he commented with two gaps: (1) Step 3 has no normative Origin / Sec-Fetch-Site check (SameSite is same-site, not same-origin, so a sibling subdomain could POST with the __Host-ucp_bsc binding cookie); suggested MUST reject when Origin is absent, null or not the endpoint origin, and SHOULD reject when Sec-Fetch-Site is present and not same-origin, following the existing consume-and-clear failure rules; (2) split-origin storefronts: 'Origin checks (platforms)' can only confirm designation from the profile origin, permalink config.endpoint origin or a continue_url origin, so a www origin may not be confirmable; asked gsmith85 whether split-origin designation is intentionally deferred and offered to draft wording. No reply on the conversation yet; later inline review comments by jingyli and a review cover other points and do not mention him. No commits since his comment. On 2026-12-21 (09:06Z) gsmith85 replied (issuecomment-7907097499) thanking him for the review from a multi-origin storefront angle. Point 1 (Step 3 Origin check): 'Adopted as defense-in-depth'; Step 1 Referrer-Policy: same-origin promoted from SHOULD to MUST and a Step 3 precondition added requiring the business to reject absent, null or cross-origin Origin; Sec-Fetch-Site skipped because an exact Origin match on POST implies same-origin. Commit 6d5fb71 (2026-12-21T08:04Z, 'docs(identity-linking): address review feedback on browser sessions'). Point 2 (split-origin designation): 'Intentionally deferred for this release', with the note 'Other origins cannot use this flow in this version.' and an Out of Scope bullet, so only point 1 is adopted. Later niranjanmanjunath inline comment (discussion_r5008138952, 2026-12-21T21:22Z) on implicit continue_url origin designation is 'related to @ynachiket's origin-designation point'; it is a relation by another reviewer, not a credit or adoption. Other new activity (frostyhand, Shay-Deng review, other niranjanmanjunath comments) does not mention him. PR still open, not draft, not merged. date_last stays his own last activity."
     },
     {
       "id": "poppy-pr-153",
@@ -169,10 +174,12 @@
       ],
       "date_first": "2026-11-17",
       "date_last": "2026-12-17",
-      "status": "open",
+      "status": "adopted",
       "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
+      "outcome": "RyanAmos wrote the endpoint-domain rule into the proposal: the endpoint must be on the client_id's domain only when the client_id is a URL.",
+      "adopted_in": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/22#issuecomment-7927150527"
+      ],
       "credited_by": [
         "RyanAmos",
         "JettNguyen"
@@ -188,7 +195,7 @@
         "retail"
       ],
       "related": [],
-      "notes": "Added from sweep: three comments; ArielSmoliar referenced his subscription suggestions in a question to the author. On 2026-12-04 RyanAmos posted a revised proposal (issuecomment-7422820168, 20:05Z) and credited ynachiket by name in the change table: with ArielSmoliar and tryngl for rethinking filters and expiry, and with healdgar, JettNguyen and stevysmith for requiring RFC 8291 encryption. Later that day he commented (issuecomment-7424332958, 21:10Z) that the object reference reads right and asked to keep an optional expires_at on the subscription, since a signed-out subscription never ends otherwise. Replies from getscelto (7424285504) and JettNguyen (7424691582) are on the proposal, not credits to him. Status stays open; the proposal text, not his expires_at ask, is what RyanAmos adopted. On 2026-12-07 (17:28Z) he commented (issuecomment-7490402588) proposing section 2 wording: endpoint 'on the client_id's domain, or on any host if the Company issued the client_id'. JettNguyen (issuecomment-7494629928, 20:09Z) replied 'Thanks @ynachiket, that closes it for us' and asked RyanAmos to take his wording. That is credit, not adoption: the issue body section 2 still reads 'an HTTPS URL on the client_id's domain' (last body edit by RyanAmos 2026-12-04). Status stays open. 2026-12-09 (19:36Z) musawirali (issuecomment-7563381524) thanked getscelto for offering a catch-up read on the store endpoint and asked RyanAmos for a section 2 catch-up read plus poppy.disclosures.changed and poppy.terms.changed events; not addressed to ynachiket, no change. 2026-12-17 (20:25:24Z) RyanAmos commented (issuecomment-7819798442) mentioning ynachiket in two sections. On expires_at he wants to keep expiry with the agent, not add a field, and will say a subscription has no expiry (his 2026-12-04 expires_at ask is not taken). On the endpoint domain (with JettNguyen, tied to #114) he agreed and plans to word it 'an HTTPS URL. When the client_id is a URL, it MUST be on the client_id's domain.' He says he has not changed the proposal yet; the issue body (last edited 2026-12-04) section 2 still reads 'an HTTPS URL on the client_id's domain'. Planned wording is not adoption, so status stays open and adopted_in is empty. Later comments by silverstein (7819991595) and getscelto (7824275029) do not mention ynachiket."
+      "notes": "Added from sweep: three comments; ArielSmoliar referenced his subscription suggestions in a question to the author. On 2026-12-04 RyanAmos posted a revised proposal (issuecomment-7422820168, 20:05Z) and credited ynachiket by name in the change table: with ArielSmoliar and tryngl for rethinking filters and expiry, and with healdgar, JettNguyen and stevysmith for requiring RFC 8291 encryption. Later that day he commented (issuecomment-7424332958, 21:10Z) that the object reference reads right and asked to keep an optional expires_at on the subscription, since a signed-out subscription never ends otherwise. Replies from getscelto (7424285504) and JettNguyen (7424691582) are on the proposal, not credits to him. Status stays open; the proposal text, not his expires_at ask, is what RyanAmos adopted. On 2026-12-07 (17:28Z) he commented (issuecomment-7490402588) proposing section 2 wording: endpoint 'on the client_id's domain, or on any host if the Company issued the client_id'. JettNguyen (issuecomment-7494629928, 20:09Z) replied 'Thanks @ynachiket, that closes it for us' and asked RyanAmos to take his wording. That is credit, not adoption: the issue body section 2 still reads 'an HTTPS URL on the client_id's domain' (last body edit by RyanAmos 2026-12-04). Status stays open. 2026-12-09 (19:36Z) musawirali (issuecomment-7563381524) thanked getscelto for offering a catch-up read on the store endpoint and asked RyanAmos for a section 2 catch-up read plus poppy.disclosures.changed and poppy.terms.changed events; not addressed to ynachiket, no change. 2026-12-17 (20:25:24Z) RyanAmos commented (issuecomment-7819798442) mentioning ynachiket in two sections. On expires_at he wants to keep expiry with the agent, not add a field, and will say a subscription has no expiry (his 2026-12-04 expires_at ask is not taken). On the endpoint domain (with JettNguyen, tied to #114) he agreed and plans to word it 'an HTTPS URL. When the client_id is a URL, it MUST be on the client_id's domain.' He says he has not changed the proposal yet; the issue body (last edited 2026-12-04) section 2 still reads 'an HTTPS URL on the client_id's domain'. Planned wording is not adoption, so status stays open and adopted_in is empty. Later comments by silverstein (7819991595) and getscelto (7824275029) do not mention ynachiket. 2026-12-21: RyanAmos edited the issue body (21:26Z) and said so (issuecomment-7927150527, 21:27Z), listing 'endpoint must be on the client_id's domain only when the client_id is a URL'. Body section 2 now reads 'an HTTPS URL. When the client_id is a URL, it MUST be on the client_id's domain.' This writes in the wording RyanAmos agreed on 2026-12-17 in response to his 2026-12-07 endpoint-domain point (issuecomment-7490402588), which kept the domain rule only for a URL client_id; the exact text differs (it drops his 'any host if the Company issued the client_id' clause) but the substance is the same, so status is now adopted. The new comment does not name him. His expires_at ask is still not taken. Later silverstein comments (7927569647, 7929807614) are about multi-account follow-up and do not mention him."
     },
     {
       "id": "ucp-issue-1232",
@@ -339,7 +346,8 @@
         "db5c18f4199de750b12c28b9a1bd4305e323bb4c"
       ],
       "credited_by": [
-        "jamesandersen"
+        "jamesandersen",
+        "amithanda"
       ],
       "collaborators_credited": [
         "jamesandersen",
@@ -356,7 +364,7 @@
         "condition"
       ],
       "related": [],
-      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific). On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035509) agreeing to land #1070 as is and offering a follow-up PR or suggestion for pratham-bhatnagar's scoped MAY wording on importer defaults (pratham-bhatnagar, issuecomment-7149763461, had advised keeping it). No new replies after that. On 2026-11-26 (05:48Z) mangelmartinezfer-hue, who raised the as-sold boundary in review, commented (issuecomment-7183824814) that db5c18f4 is what they wanted and thanked jamesandersen, pratham-bhatnagar and him; this is not a new adoption of his points. PR still open. On 2026-12-07 (18:18Z) he commented (issuecomment-7491735815) agreeing with igrigorik's review (pullrequestreview-6200291696, 2026-12-04, proposing condition as an array; it does not mention him) that condition should be an array of strings and a catalog filter, and thanked jamesandersen. This is not a credit or adoption of his points. PR still open. On 2026-12-08 (04:47Z) pratham-bhatnagar (issuecomment-7506293335) wrote 'Agree with @ynachiket' on the `used` wording: with composition, `used` should only mean previously used, with refurbishment stated separately. This is agreement from another contributor, not a credit or adoption (no new commits), so credited_by is unchanged. PR still open. On 2026-12-16 (04:33Z) jamesandersen (issuecomment-7759328512) thanked igrigorik, him and pratham-bhatnagar by name for working through the condition model, citing 35ee1728d7a56594ad594a309435cfd7641d202d (04:29Z), which makes condition a non-empty list of distinct labels so used and refurbished can coexist. This is a credit (credited_by already lists jamesandersen), not a new adoption: the array was igrigorik's proposal, which he agreed with, and the comment does not tie a specific point to him, so adopted_in is unchanged. Later activity not naming him: igrigorik (issuecomment-7760463997, 2026-12-16 05:34Z) proposed a secondhand label and a PR description update; commit 11485bf9b1c1e295002b67cc7482f66c859e63f0 (17:22Z) defines secondhand; igrigorik approved (pullrequestreview-6382212246, 23:23Z). PR still open."
+      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific). On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035509) agreeing to land #1070 as is and offering a follow-up PR or suggestion for pratham-bhatnagar's scoped MAY wording on importer defaults (pratham-bhatnagar, issuecomment-7149763461, had advised keeping it). No new replies after that. On 2026-11-26 (05:48Z) mangelmartinezfer-hue, who raised the as-sold boundary in review, commented (issuecomment-7183824814) that db5c18f4 is what they wanted and thanked jamesandersen, pratham-bhatnagar and him; this is not a new adoption of his points. PR still open. On 2026-12-07 (18:18Z) he commented (issuecomment-7491735815) agreeing with igrigorik's review (pullrequestreview-6200291696, 2026-12-04, proposing condition as an array; it does not mention him) that condition should be an array of strings and a catalog filter, and thanked jamesandersen. This is not a credit or adoption of his points. PR still open. On 2026-12-08 (04:47Z) pratham-bhatnagar (issuecomment-7506293335) wrote 'Agree with @ynachiket' on the `used` wording: with composition, `used` should only mean previously used, with refurbishment stated separately. This is agreement from another contributor, not a credit or adoption (no new commits), so credited_by is unchanged. PR still open. On 2026-12-16 (04:33Z) jamesandersen (issuecomment-7759328512) thanked igrigorik, him and pratham-bhatnagar by name for working through the condition model, citing 35ee1728d7a56594ad594a309435cfd7641d202d (04:29Z), which makes condition a non-empty list of distinct labels so used and refurbished can coexist. This is a credit (credited_by already lists jamesandersen), not a new adoption: the array was igrigorik's proposal, which he agreed with, and the comment does not tie a specific point to him, so adopted_in is unchanged. Later activity not naming him: igrigorik (issuecomment-7760463997, 2026-12-16 05:34Z) proposed a secondhand label and a PR description update; commit 11485bf9b1c1e295002b67cc7482f66c859e63f0 (17:22Z) defines secondhand; igrigorik approved (pullrequestreview-6382212246, 23:23Z). PR still open. On 2026-12-21 (20:03Z) amithanda approved (pullrequestreview-6447664142): 'LGTM, thanks @jamesandersen for iterating through the condition model with @igrigorik, @ynachiket, @pratham-bhatnagar, @alex-jansen, and @mangelmartinezfer-hue.' This is a credit (a group thanks naming him) from an approving reviewer, not a new adoption; amithanda is added to credited_by and adopted_in is unchanged. amithanda's inline question (discussion_r5006915932) is about unrecognized filter labels and does not mention him. PR still open."
     },
     {
       "id": "ucp-pr-1104",
@@ -440,9 +448,10 @@
         "tax-id"
       ],
       "related": [
-        "ucp-pr-1072"
+        "ucp-pr-1072",
+        "ucp-issue-1291"
       ],
-      "notes": "Added from sweep: comment recommending reuse of common/types/legal_identification.json from #1072. On 2026-12-04 gbhuoo (issuecomment-7404462785) agreed with his #1072 reuse and proposed cn.uscc, and KomalSrinivasan (issuecomment-7406278985) proposed in.gstin; gbhuoo's comment names him as agreeing. He replied (issuecomment-7424333387, 21:10Z) agreeing both belong as entries in the #1072 legal_identification registry and asking williammacarini to add them. No maintainer reply; status unchanged. On 2026-12-08 KomalSrinivasan referenced his #957 note on #1072 (issuecomment-7522318010) with proposed in.gstin text. No maintainer reply; status unchanged. 2026-12-09: williammacarini's commit 4eadb4a on #1072 added in.gstin, cn.uscc and it.codice_fiscale to the registry and credited him with frmoretto, KomalSrinivasan and gbhuoo (see ucp-pr-1072). On 2026-12-18 AlexBerdonces (issuecomment-7838592455, 11:09Z) and privilegemendes (issuecomment-7843376470, 14:29Z) credited him for suggesting legal_identification (#1072) for the bill-to party, in discussion of a future shared bill-to type across Checkout, Order and Booking. Neither is a maintainer or the thread author and nothing is merged; status and outcome unchanged."
+      "notes": "Added from sweep: comment recommending reuse of common/types/legal_identification.json from #1072. On 2026-12-04 gbhuoo (issuecomment-7404462785) agreed with his #1072 reuse and proposed cn.uscc, and KomalSrinivasan (issuecomment-7406278985) proposed in.gstin; gbhuoo's comment names him as agreeing. He replied (issuecomment-7424333387, 21:10Z) agreeing both belong as entries in the #1072 legal_identification registry and asking williammacarini to add them. No maintainer reply; status unchanged. On 2026-12-08 KomalSrinivasan referenced his #957 note on #1072 (issuecomment-7522318010) with proposed in.gstin text. No maintainer reply; status unchanged. 2026-12-09: williammacarini's commit 4eadb4a on #1072 added in.gstin, cn.uscc and it.codice_fiscale to the registry and credited him with frmoretto, KomalSrinivasan and gbhuoo (see ucp-pr-1072). On 2026-12-18 AlexBerdonces (issuecomment-7838592455, 11:09Z) and privilegemendes (issuecomment-7843376470, 14:29Z) credited him for suggesting legal_identification (#1072) for the bill-to party, in discussion of a future shared bill-to type across Checkout, Order and Booking. Neither is a maintainer or the thread author and nothing is merged; status and outcome unchanged. On 2026-12-20 (17:36Z) privilegemendes, co-authored with AlexBerdonces, opened UCP issue #1291 '[Proposal]: Bill-to party for Checkout, Order and Booking' (https://github.com/Universal-Commerce-Protocol/ucp/issues/1291); its Motivation says 'On #957, @ynachiket suggested a bill-to party carrying legal_identification[] from #1072.' He has not commented on #1291, so it has no entry of its own; it is recorded here as a related thread and credit. New #957 comments (AlexBerdonces 7882754822, privilegemendes 7890768784, getscelto 7922325434) do not name him. Status unchanged (no maintainer reply, nothing merged)."
     },
     {
       "id": "ucp-issue-1063",
@@ -847,13 +856,19 @@
       ],
       "date_first": "2026-11-06",
       "date_last": "2026-11-22",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
+      "status": "adopted",
+      "thread_state": "closed",
+      "outcome": "Closed as completed by arya, who agreed the 1.0 UCP extension answers the three questions he raised.",
+      "adopted_in": [
+        "https://github.com/personal-agent-protocol/personal-agent-protocol/issues/68#issuecomment-7918495717"
+      ],
+      "credited_by": [
+        "arya"
+      ],
       "collaborators_credited": [],
-      "maintainer_engagement": [],
+      "maintainer_engagement": [
+        "arya"
+      ],
       "topics": [
         "checkout",
         "payments",
@@ -862,7 +877,7 @@
       "related": [
         "poppy-issue-69"
       ],
-      "notes": "Five comments, last a draft guide update after getscelto worked example. No maintainer reply."
+      "notes": "Five comments, last a draft guide update after getscelto worked example. On 2026-12-21 (16:10Z) arya (Poppy's main committer) closed the issue as completed with issuecomment-7918495717: 'Thanks @ynachiket, you're right that the 1.0 UCP extension answers the three questions (UCP 4, UCP 6), and thanks @getscelto for the worked example.' Recorded as maintainer credit and adoption of his point; status adopted, thread_state closed. date_last stays his own last activity (2026-11-22)."
     },
     {
       "id": "ucp-pr-1111",
