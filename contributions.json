@@ -4,7 +4,7 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-21T18:24:09-08:00",
+  "generated_at": "2026-12-22T18:24:35-08:00",
   "summary": {
     "total": 42,
     "by_contribution_type": {
@@ -36,6 +36,46 @@
     "merged_prs": 4
   },
   "contributions": [
+    {
+      "id": "ucp-pr-1071",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1071,
+      "thread_type": "pr",
+      "thread_title": "feat(catalog): add stable key to product options",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1071",
+      "thread_author": "jamesandersen",
+      "role": "reviewer",
+      "contribution_type": "review_approve",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1071#issuecomment-7936446540",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1071#issuecomment-6830583925",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1071#pullrequestreview-5980846363"
+      ],
+      "date_first": "2026-11-12",
+      "date_last": "2026-12-22",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "igrigorik",
+        "gsmith85",
+        "alex-jansen",
+        "jamesandersen"
+      ],
+      "maintainer_engagement": [
+        "damaz91",
+        "jamesandersen",
+        "uddhav"
+      ],
+      "topics": [
+        "catalog",
+        "options"
+      ],
+      "related": [],
+      "notes": "Approved by him 2026-11-19 and by uddhav 2026-11-20; still open. gsmith85 approved 2026-11-25 (not mentioning him); still open. On 2026-12-03 the author (jamesandersen) pushed e450edf6 adding detail_product_option in response to a gsmith85 comment; it does not mention him. PR still open, no credit recorded. On 2026-12-22 (04:00Z) he commented (issuecomment-7936446540) thanking igrigorik for the shared taxonomy_reference.json proposal, gsmith85 and alex-jansen for weighing in, and jamesandersen for driving this. He gave +1 to Option A (taxonomy: [{id, value}] on Product, Variant, ProductOption, OptionValue), saying it removes the need for a UCP-owned size_system field for the sizing case he raised earlier, provided two details are documented: (1) say explicitly that taxonomy is multi-entry on options and values (suggested wording and an illustrative JSON example); (2) add non-normative id naming guidance (well-known names, otherwise reverse-domain or URI form). He offered to contribute a sizing example and check search_filters.categories alignment once jamesandersen confirms Option A. No replies, reviews or new commits since; PR still open, not merged. No credit or adoption recorded."
+    },
     {
       "id": "ucp-pr-1261",
       "repo": "Universal-Commerce-Protocol/ucp",
@@ -339,8 +379,8 @@
       "date_first": "2026-11-24",
       "date_last": "2026-12-07",
       "status": "adopted",
-      "thread_state": "open",
-      "outcome": "Author carried his physical-goods guidance on the condition field into docs and schema description; missing condition stays \"not stated\".",
+      "thread_state": "merged",
+      "outcome": "Author carried his physical-goods guidance on the condition field into docs and schema description; missing condition stays \"not stated\". Merged by igrigorik on 2026-12-22 with that guidance.",
       "adopted_in": [
         "7dab7e6589def7d47f02f5517e5faf43bc9f6986",
         "db5c18f4199de750b12c28b9a1bd4305e323bb4c"
@@ -364,7 +404,7 @@
         "condition"
       ],
       "related": [],
-      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific). On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035509) agreeing to land #1070 as is and offering a follow-up PR or suggestion for pratham-bhatnagar's scoped MAY wording on importer defaults (pratham-bhatnagar, issuecomment-7149763461, had advised keeping it). No new replies after that. On 2026-11-26 (05:48Z) mangelmartinezfer-hue, who raised the as-sold boundary in review, commented (issuecomment-7183824814) that db5c18f4 is what they wanted and thanked jamesandersen, pratham-bhatnagar and him; this is not a new adoption of his points. PR still open. On 2026-12-07 (18:18Z) he commented (issuecomment-7491735815) agreeing with igrigorik's review (pullrequestreview-6200291696, 2026-12-04, proposing condition as an array; it does not mention him) that condition should be an array of strings and a catalog filter, and thanked jamesandersen. This is not a credit or adoption of his points. PR still open. On 2026-12-08 (04:47Z) pratham-bhatnagar (issuecomment-7506293335) wrote 'Agree with @ynachiket' on the `used` wording: with composition, `used` should only mean previously used, with refurbishment stated separately. This is agreement from another contributor, not a credit or adoption (no new commits), so credited_by is unchanged. PR still open. On 2026-12-16 (04:33Z) jamesandersen (issuecomment-7759328512) thanked igrigorik, him and pratham-bhatnagar by name for working through the condition model, citing 35ee1728d7a56594ad594a309435cfd7641d202d (04:29Z), which makes condition a non-empty list of distinct labels so used and refurbished can coexist. This is a credit (credited_by already lists jamesandersen), not a new adoption: the array was igrigorik's proposal, which he agreed with, and the comment does not tie a specific point to him, so adopted_in is unchanged. Later activity not naming him: igrigorik (issuecomment-7760463997, 2026-12-16 05:34Z) proposed a secondhand label and a PR description update; commit 11485bf9b1c1e295002b67cc7482f66c859e63f0 (17:22Z) defines secondhand; igrigorik approved (pullrequestreview-6382212246, 23:23Z). PR still open. On 2026-12-21 (20:03Z) amithanda approved (pullrequestreview-6447664142): 'LGTM, thanks @jamesandersen for iterating through the condition model with @igrigorik, @ynachiket, @pratham-bhatnagar, @alex-jansen, and @mangelmartinezfer-hue.' This is a credit (a group thanks naming him) from an approving reviewer, not a new adoption; amithanda is added to credited_by and adopted_in is unchanged. amithanda's inline question (discussion_r5006915932) is about unrecognized filter labels and does not mention him. PR still open."
+      "notes": "Added from sweep: not on the Page. Adoption stated by jamesandersen on 2026-11-24. His thanks comment (issuecomment-7149464223) is dated 2026-11-25T01:21Z (2026-11-24 US Pacific). On 2026-11-25 (03:34Z) he commented again (issuecomment-7152035509) agreeing to land #1070 as is and offering a follow-up PR or suggestion for pratham-bhatnagar's scoped MAY wording on importer defaults (pratham-bhatnagar, issuecomment-7149763461, had advised keeping it). No new replies after that. On 2026-11-26 (05:48Z) mangelmartinezfer-hue, who raised the as-sold boundary in review, commented (issuecomment-7183824814) that db5c18f4 is what they wanted and thanked jamesandersen, pratham-bhatnagar and him; this is not a new adoption of his points. PR still open. On 2026-12-07 (18:18Z) he commented (issuecomment-7491735815) agreeing with igrigorik's review (pullrequestreview-6200291696, 2026-12-04, proposing condition as an array; it does not mention him) that condition should be an array of strings and a catalog filter, and thanked jamesandersen. This is not a credit or adoption of his points. PR still open. On 2026-12-08 (04:47Z) pratham-bhatnagar (issuecomment-7506293335) wrote 'Agree with @ynachiket' on the `used` wording: with composition, `used` should only mean previously used, with refurbishment stated separately. This is agreement from another contributor, not a credit or adoption (no new commits), so credited_by is unchanged. PR still open. On 2026-12-16 (04:33Z) jamesandersen (issuecomment-7759328512) thanked igrigorik, him and pratham-bhatnagar by name for working through the condition model, citing 35ee1728d7a56594ad594a309435cfd7641d202d (04:29Z), which makes condition a non-empty list of distinct labels so used and refurbished can coexist. This is a credit (credited_by already lists jamesandersen), not a new adoption: the array was igrigorik's proposal, which he agreed with, and the comment does not tie a specific point to him, so adopted_in is unchanged. Later activity not naming him: igrigorik (issuecomment-7760463997, 2026-12-16 05:34Z) proposed a secondhand label and a PR description update; commit 11485bf9b1c1e295002b67cc7482f66c859e63f0 (17:22Z) defines secondhand; igrigorik approved (pullrequestreview-6382212246, 23:23Z). PR still open. On 2026-12-21 (20:03Z) amithanda approved (pullrequestreview-6447664142): 'LGTM, thanks @jamesandersen for iterating through the condition model with @igrigorik, @ynachiket, @pratham-bhatnagar, @alex-jansen, and @mangelmartinezfer-hue.' This is a credit (a group thanks naming him) from an approving reviewer, not a new adoption; amithanda is added to credited_by and adopted_in is unchanged. amithanda's inline question (discussion_r5006915932) is about unrecognized filter labels and does not mention him. PR still open. On 2026-12-22 (21:11Z) igrigorik commented (issuecomment-7967861165) answering amithanda on OR logic for filter arrays and ending 'Ty all, merging!' (does not name him), then merged the PR at 21:12Z as 7358f35d075dcd28e4a4898d528c2897965160bf (no new commits on the branch since Dec 16). Related issue #586 (condition of items) was closed as completed by igrigorik one second later. Merge is not a new adoption of his points, so status, credited_by and adopted_in are unchanged; his own date_last stays 2026-12-07 since the merge was not his activity. Thread is now merged."
     },
     {
       "id": "ucp-pr-1104",
@@ -911,40 +951,6 @@
       ],
       "related": [],
       "notes": "Added from sweep: comment supporting gsmith85 on open-enumeration pattern and the extension token collision case."
-    },
-    {
-      "id": "ucp-pr-1071",
-      "repo": "Universal-Commerce-Protocol/ucp",
-      "number": 1071,
-      "thread_type": "pr",
-      "thread_title": "feat(catalog): add stable key to product options",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1071",
-      "thread_author": "jamesandersen",
-      "role": "reviewer",
-      "contribution_type": "review_approve",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1071#issuecomment-6830583925",
-        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1071#pullrequestreview-5980846363"
-      ],
-      "date_first": "2026-11-12",
-      "date_last": "2026-11-19",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
-      "collaborators_credited": [],
-      "maintainer_engagement": [
-        "damaz91",
-        "jamesandersen",
-        "uddhav"
-      ],
-      "topics": [
-        "catalog",
-        "options"
-      ],
-      "related": [],
-      "notes": "Approved by him 2026-11-19 and by uddhav 2026-11-20; still open. gsmith85 approved 2026-11-25 (not mentioning him); still open. On 2026-12-03 the author (jamesandersen) pushed e450edf6 adding detail_product_option in response to a gsmith85 comment; it does not mention him. PR still open, no credit recorded."
     },
     {
       "id": "ucp-pr-1092",
