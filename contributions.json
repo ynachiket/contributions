@@ -4,30 +4,30 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-22T18:24:35-08:00",
+  "generated_at": "2026-12-23T18:28:07-08:00",
   "summary": {
-    "total": 42,
+    "total": 43,
     "by_contribution_type": {
-      "comment": 22,
+      "comment": 23,
+      "review_approve": 4,
       "review_comment": 4,
       "issue_opened": 5,
-      "review_approve": 4,
       "authored_pr": 7
     },
     "by_status": {
-      "adopted": 14,
       "pending": 4,
-      "open": 13,
+      "adopted": 16,
+      "open": 12,
       "draft": 2,
       "merged": 4,
       "closed": 5
     },
     "by_thread_type": {
-      "pr": 25,
+      "pr": 26,
       "issue": 17
     },
     "by_repo": {
-      "Universal-Commerce-Protocol/ucp": 25,
+      "Universal-Commerce-Protocol/ucp": 26,
       "personal-agent-protocol/personal-agent-protocol": 13,
       "Universal-Commerce-Protocol/conformance": 2,
       "igrigorik/ucp-contributors": 1,
@@ -36,6 +36,41 @@
     "merged_prs": 4
   },
   "contributions": [
+    {
+      "id": "ucp-pr-1294",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1294,
+      "thread_type": "pr",
+      "thread_title": "feat(identity-linking): add agent-to-human browser handoff",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1294",
+      "thread_author": "gsmith85",
+      "role": "commenter",
+      "contribution_type": "comment",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1294#issuecomment-8006037308"
+      ],
+      "date_first": "2026-12-23",
+      "date_last": "2026-12-23",
+      "status": "pending",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "gsmith85"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "identity-linking",
+        "browser-sessions",
+        "handoff",
+        "error-handling"
+      ],
+      "related": [
+        "ucp-pr-1261"
+      ],
+      "notes": "On 2026-12-23 (19:32Z) he commented thanking gsmith85, saying stacking on #1261's Step 3 Origin check works well and the /complete bounce is a clean fix for the SameSite problem. He raised one gap in redirect-mode failure handling: every redirect-mode failure page (Step 1 GET 400, /complete 400, POST including 409) lands on the human buyer, and the platform is no longer in the loop to offer a retry. Suggested wording: each such failure page SHOULD include a plain, non-auto-activating link to a fixed same-origin location chosen by the business (e.g. {origin}/ or its sign-in page); the link MUST NOT contain or echo code, state, continue_to, redirect_uri or any request-supplied value and MUST NOT point to redirect_uri; the page MUST NOT disclose the authorizing account's identity or why a code failed. Only comment on the PR; no reviews, review comments, replies or new commits since (last commit fc991cff, 2026-12-21). PR open, not merged."
+    },
     {
       "id": "ucp-pr-1071",
       "repo": "Universal-Commerce-Protocol/ucp",
@@ -53,11 +88,17 @@
       ],
       "date_first": "2026-11-12",
       "date_last": "2026-12-22",
-      "status": "open",
+      "status": "adopted",
       "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
+      "outcome": "Author agreed to Option A (UCP standardizes how a vocabulary is referenced, not the option vocabulary) and pushed a shared {id, value} taxonomy model; at head 9d02772 the catalog spec states a node can carry several references from the same or different vocabularies, adds non-normative id naming guidance (established name, else reverse-domain or URI) and a sizing example (com.example.sizing / shoe_size). Both details he asked for are now documented; PR still open.",
+      "adopted_in": [
+        "dcc3650612e8b3cbdc4f21342fae04a45cc5a8e6",
+        "9d02772636195bab22a7c2a4dea85e9fc7f77f5d",
+        "https://github.com/Universal-Commerce-Protocol/ucp/pull/1071#issuecomment-8007712719"
+      ],
+      "credited_by": [
+        "jamesandersen"
+      ],
       "collaborators_credited": [
         "igrigorik",
         "gsmith85",
@@ -74,7 +115,7 @@
         "options"
       ],
       "related": [],
-      "notes": "Approved by him 2026-11-19 and by uddhav 2026-11-20; still open. gsmith85 approved 2026-11-25 (not mentioning him); still open. On 2026-12-03 the author (jamesandersen) pushed e450edf6 adding detail_product_option in response to a gsmith85 comment; it does not mention him. PR still open, no credit recorded. On 2026-12-22 (04:00Z) he commented (issuecomment-7936446540) thanking igrigorik for the shared taxonomy_reference.json proposal, gsmith85 and alex-jansen for weighing in, and jamesandersen for driving this. He gave +1 to Option A (taxonomy: [{id, value}] on Product, Variant, ProductOption, OptionValue), saying it removes the need for a UCP-owned size_system field for the sizing case he raised earlier, provided two details are documented: (1) say explicitly that taxonomy is multi-entry on options and values (suggested wording and an illustrative JSON example); (2) add non-normative id naming guidance (well-known names, otherwise reverse-domain or URI form). He offered to contribute a sizing example and check search_filters.categories alignment once jamesandersen confirms Option A. No replies, reviews or new commits since; PR still open, not merged. No credit or adoption recorded."
+      "notes": "Approved by him 2026-11-19 and by uddhav 2026-11-20; still open. gsmith85 approved 2026-11-25 (not mentioning him); still open. On 2026-12-03 the author (jamesandersen) pushed e450edf6 adding detail_product_option in response to a gsmith85 comment; it does not mention him. PR still open, no credit recorded. On 2026-12-22 (04:00Z) he commented (issuecomment-7936446540) thanking igrigorik for the shared taxonomy_reference.json proposal, gsmith85 and alex-jansen for weighing in, and jamesandersen for driving this. He gave +1 to Option A (taxonomy: [{id, value}] on Product, Variant, ProductOption, OptionValue), saying it removes the need for a UCP-owned size_system field for the sizing case he raised earlier, provided two details are documented: (1) say explicitly that taxonomy is multi-entry on options and values (suggested wording and an illustrative JSON example); (2) add non-normative id naming guidance (well-known names, otherwise reverse-domain or URI form). He offered to contribute a sizing example and check search_filters.categories alignment once jamesandersen confirms Option A. No replies, reviews or new commits since; PR still open, not merged. No credit or adoption recorded. On 2026-12-23 (20:28Z) jamesandersen replied (issuecomment-8007712719) thanking igrigorik, gsmith85, alex-jansen and ynachiket for the feedback and agreeing with Option A; he pushed the shared {id, value} model (dcc3650) and taxonomy filtering in a separate commit (9d02772). Checked at head 9d02772 (docs/specification/shopping/catalog/index.md, Taxonomy Reference and Product Option): 'A node can carry several references, from different vocabularies or from the same vocabulary'; naming guidance 'Use an established vocabulary name where one exists ... Otherwise use a reverse-domain name or a URI controlled by the vocabulary owner'; sizing example (option Size, taxonomy com.example.sizing/shoe_size, values us_m_9, us_w_10_5). Status adopted because both conditions of his +1 are in the pushed text; the credit is a collective thanks naming him among four, not specific to his two points. PR still open, not merged. date_last stays his own last activity (2026-12-22)."
     },
     {
       "id": "ucp-pr-1261",
@@ -129,13 +170,17 @@
       ],
       "date_first": "2026-12-18",
       "date_last": "2026-12-18",
-      "status": "pending",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
+      "status": "adopted",
+      "thread_state": "closed",
+      "outcome": "His point 1 landed on main: spec 3.5 now says a Company verifying before attributing checks that the report had not expired when the Company received it (commit 1dccb1c, 'Check exp against when the Company received the report.'). His point 2 (aud on a shared provider endpoint) was not adopted; the aud change in that commit follows usikder's review comments instead.",
+      "adopted_in": [
+        "1dccb1cfef25649b0a4a4407f0d303513c9ab1bd"
+      ],
       "credited_by": [],
       "collaborators_credited": [],
-      "maintainer_engagement": [],
+      "maintainer_engagement": [
+        "arya"
+      ],
       "topics": [
         "feedback-endpoint",
         "interop",
@@ -143,7 +188,7 @@
         "verification"
       ],
       "related": [],
-      "notes": "On 2026-12-18 (17:36Z) he commented with two section 3.5 interop gaps: (1) deferred verification vs the 5-minute exp: a Company that returns 202 and verifies later should check exp against receipt time and keep that time; (2) aud on a shared provider endpoint: a shared endpoint MUST check that aud identifies a Company it serves before routing or attributing, and MAY reject with invalid_request (400). Later comments by getscelto and ybkim95 raise other points and do not mention or reply to him. No commits since his comment (last commit 8175bf9 at 13:22Z, before it)."
+      "notes": "On 2026-12-18 (17:36Z) he commented with two section 3.5 interop gaps: (1) deferred verification vs the 5-minute exp: a Company that returns 202 and verifies later should check exp against receipt time and keep that time; (2) aud on a shared provider endpoint: a shared endpoint MUST check that aud identifies a Company it serves before routing or attributing, and MAY reject with invalid_request (400). Later comments by getscelto and ybkim95 raise other points and do not mention or reply to him. No commits since his comment (last commit 8175bf9 at 13:22Z, before it). On 2026-12-23 (21:19:50Z) arya closed #153 (closed, not merged; head force-pushed to 1dccb1c) and commented (issuecomment-8009264554) 'Merged here 1dccb1cfef25649b0a4a4407f0d303513c9ab1bd'; that commit (2026-12-23T21:17:15Z, 'Implementation feedback (draft 1.1, section 3.5) (#238)') is on main. Adoption of point 1 rests on the commit text and spec wording matching his suggestion (he was the only one to raise it); neither the commit nor arya's comment names him, so credited_by is empty. Point 2 is not adopted: the aud change follows usikder's comments (discussion_r5035247492, discussion_r5035247514). date_last stays his own last activity."
     },
     {
       "id": "ucp-pr-1216",
