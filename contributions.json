@@ -4,7 +4,7 @@
     "github": "ynachiket",
     "capacity": "independent"
   },
-  "generated_at": "2026-12-23T18:28:07-08:00",
+  "generated_at": "2026-12-24T18:31:05-08:00",
   "summary": {
     "total": 43,
     "by_contribution_type": {
@@ -36,6 +36,41 @@
     "merged_prs": 4
   },
   "contributions": [
+    {
+      "id": "ucp-issue-1108",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "number": 1108,
+      "thread_type": "issue",
+      "thread_title": "[Proposal]: Optional match reason on catalog search results",
+      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108",
+      "thread_author": "ynachiket",
+      "role": "proposer",
+      "contribution_type": "issue_opened",
+      "contribution_urls": [
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108#issuecomment-7138691442",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108#issuecomment-7152034826",
+        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108#issuecomment-8046838887"
+      ],
+      "date_first": "2026-11-17",
+      "date_last": "2026-12-24",
+      "status": "open",
+      "thread_state": "open",
+      "outcome": null,
+      "adopted_in": [],
+      "credited_by": [],
+      "collaborators_credited": [
+        "pratham-bhatnagar",
+        "nghub"
+      ],
+      "maintainer_engagement": [],
+      "topics": [
+        "catalog",
+        "search"
+      ],
+      "related": [],
+      "notes": "Proposal he filed; pratham-bhatnagar answered his questions (issuecomment-7135128423) and on 2026-11-24 he replied with a revised shape (issuecomment-7138691442, match goes on the product). On 2026-11-25 pratham-bhatnagar replied (issuecomment-7149761978): the revised shape works for them (Business-side generator); they proposed tagged matched entries (path/option/term), that reason SHOULD NOT restate price/availability, and placement in core catalog search rather than the #1097 extension. Agreement from a participant, not an adoption by a maintainer or thread author, so status stays open. The thread has comments, so the Page's \"no comments yet\" is stale. On 2026-11-25 (03:34Z) he commented again (issuecomment-7152034826) adopting pratham-bhatnagar's tagged matched entries and the no-price/availability rule, and asked igrigorik, damaz91 and amithanda whether optional match belongs in core catalog search or the #1097 extension; no maintainer reply yet. On 2026-12-24 (05:04Z) nghub commented (issuecomment-8021360392): tagged entries and keeping price/stock out of reason make sense; raised that a product can match every filter without one variant matching all (suggested \"The path and option entries in matched MUST all hold for at least one variant returned with the product.\") and that a missing entry does not tell the Platform a filter was not applied (suggested a short doc note, reporting rule proposed separately; cites #1309 and #1310). On 2026-12-24 (21:27Z) he replied (issuecomment-8046838887), thanking nghub and pratham-bhatnagar, agreeing on same-variant conjunction (all path/option entries apply together to at least one returned variant; product-level entries hold on the product; single-SKU products hold for the product itself, MUST vs SHOULD left to the Shopping TC) and proposing the doc note that omitting an entry from matched means only that the Business did not report it. Still no maintainer reply on placement (core catalog search vs #1097 extension) and no PR opened. Agreement from participants, not an adoption by a maintainer or thread author, so status stays open."
+    },
     {
       "id": "ucp-pr-1294",
       "repo": "Universal-Commerce-Protocol/ucp",
@@ -774,39 +809,6 @@
         "ucp-conformance-pr-136"
       ],
       "notes": "PR still open. Commits cited in parag2507 comments of 2026-11-19, 11-21 and 11-22. His 2026-11-25T01:21Z UTC note (issuecomment-7149465046) reports Flyingmiata-droid's independent 19/19 run against conformance#136."
-    },
-    {
-      "id": "ucp-issue-1108",
-      "repo": "Universal-Commerce-Protocol/ucp",
-      "number": 1108,
-      "thread_type": "issue",
-      "thread_title": "[Proposal]: Optional match reason on catalog search results",
-      "thread_url": "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108",
-      "thread_author": "ynachiket",
-      "role": "proposer",
-      "contribution_type": "issue_opened",
-      "contribution_urls": [
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108#issuecomment-7138691442",
-        "https://github.com/Universal-Commerce-Protocol/ucp/issues/1108#issuecomment-7152034826"
-      ],
-      "date_first": "2026-11-17",
-      "date_last": "2026-11-25",
-      "status": "open",
-      "thread_state": "open",
-      "outcome": null,
-      "adopted_in": [],
-      "credited_by": [],
-      "collaborators_credited": [
-        "pratham-bhatnagar"
-      ],
-      "maintainer_engagement": [],
-      "topics": [
-        "catalog",
-        "search"
-      ],
-      "related": [],
-      "notes": "Proposal he filed; pratham-bhatnagar answered his questions (issuecomment-7135128423) and on 2026-11-24 he replied with a revised shape (issuecomment-7138691442, match goes on the product). On 2026-11-25 pratham-bhatnagar replied (issuecomment-7149761978): the revised shape works for them (Business-side generator); they proposed tagged matched entries (path/option/term), that reason SHOULD NOT restate price/availability, and placement in core catalog search rather than the #1097 extension. Agreement from a participant, not an adoption by a maintainer or thread author, so status stays open. The thread has comments, so the Page's \"no comments yet\" is stale. On 2026-11-25 (03:34Z) he commented again (issuecomment-7152034826) adopting pratham-bhatnagar's tagged matched entries and the no-price/availability rule, and asked igrigorik, damaz91 and amithanda whether optional match belongs in core catalog search or the #1097 extension; no maintainer reply yet."
     },
     {
       "id": "ucp-pr-1075",
